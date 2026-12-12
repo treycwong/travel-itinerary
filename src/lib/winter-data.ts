@@ -672,7 +672,7 @@ export const itineraryData: ItineraryDay[] = [
       {
         time: "7:15 AM",
         description:
-          "Tram to Újezd (~25 min). Bring breakfast with you. Almost nothing is open this early on Christmas morning.",
+          "Tram to Švandovo divadlo (Kinského náměstí, the main Kinsky Garden entrance), ~25 min. Bring breakfast with you. Almost nothing is open this early on Christmas morning.",
         tags: ["Transport"],
       },
       {
@@ -682,14 +682,16 @@ export const itineraryData: ItineraryDay[] = [
         tags: ["Free"],
       },
       {
-        time: "8:45 AM",
-        description: "Tram 22 to Pohořelec.",
-        tags: ["Transport"],
+        time: "8:30 AM",
+        description:
+          "Walk up through Kinsky Garden, the Hunger Wall gate and the Petřín paths to Strahov (~25–30 min, uphill). Castle views on the way. Backup: walk 5 min down to Újezd and take tram 22 to Pohořelec.",
+        location: "Hunger Wall, Petřín",
+        tags: ["Free"],
       },
       {
         time: "9:00 AM",
         description:
-          "Strahov Monastery courtyard and viewpoint. The library is closed today; you visited it on Dec 23.",
+          "Strahov Monastery courtyard and viewpoint. Free, no ticket needed. The library is closed today; you visited it on Dec 23.",
         location: "Strahov Monastery",
         tags: ["Free"],
       },
