@@ -495,6 +495,7 @@ export const itineraryData: ItineraryDay[] = [
       "The 72 h pass activated at ~5:20 PM runs until ~5:20 PM on Dec 25. After that, buy single tickets in the app.",
       "Havlíčkovy sady (Grébovka) is dark and unlit at night in December. Go on a morning walk instead if you have time.",
       "Money: 50 CZK ≈ RM 9.20 · 100 CZK ≈ RM 18.40.",
+      "Zubr: it's a Moravian beer (from Přerov) and rarely on tap in Prague. Grab a couple of bottles at Billa/Albert tonight or tomorrow to enjoy at Czech Inn. Shops are shut Dec 24–26.",
     ],
   },
   {
@@ -799,6 +800,13 @@ export const itineraryData: ItineraryDay[] = [
         description:
           "Walk down Wenceslas Square to the Christmas market. Dinner at the stalls under the lights. Duck into the Lucerna Passage (off the square, Štěpánská/Vodičkova) for David Černý #5: St. Wenceslas riding an upside-down dead horse.",
         location: "Wenceslas Square",
+        tags: ["Food"],
+      },
+      {
+        time: "8:00 PM",
+        description:
+          "Pilsner Urquell at U Pinkasů (since 1843), the first pub in Prague to pour it, at the bottom of Wenceslas Square. Christmas Day hours may be shorter, so check before going.",
+        location: "U Pinkasů, Jungmannovo náměstí 16, Praha",
         tags: ["Food"],
       },
     ],
