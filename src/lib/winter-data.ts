@@ -575,8 +575,15 @@ export const itineraryData: ItineraryDay[] = [
         tags: ["Free"],
       },
       {
-        time: "7:00 PM",
-        description: "Dinner: Pivovar Národní, Havelská Koruna or Lokal.",
+        time: "5:40 PM",
+        description: "Metro A from Můstek to Náměstí Míru (2 stops, ~5 min).",
+        tags: ["Transport"],
+      },
+      {
+        time: "6:00 PM",
+        description:
+          "Christmas market dinner at Náměstí Míru in front of the lit-up St. Ludmila Church. A local Vinohrady market with a more varied menu than Old Town. Stalls close at 8 PM. It's also close to Czech Inn, so the ride home is short.",
+        location: "Náměstí Míru Christmas Market",
         tags: ["Food"],
       },
     ],
@@ -584,6 +591,7 @@ export const itineraryData: ItineraryDay[] = [
       "Klementinum tours are sold out. Strahov Library replaces it, and today is your only chance: it's closed on Dec 24 & 25.",
       "Strahov Library: last entry ~4:30 PM. Pay the small photo fee if you want pictures.",
       "Letná Park is in the opposite direction from Petřín. Skip it today, or swap it in instead of Petřín.",
+      "Backup dinners if you'd rather sit down: Pivovar Národní, Havelská Koruna or Lokal.",
     ],
   },
   {
