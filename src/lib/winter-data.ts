@@ -121,6 +121,7 @@ export const itineraryData: ItineraryDay[] = [
       },
     ],
     tips: [
+      "Optional if you're not jet-lagged: St. Stephen's Cathedral hosts paid Advent concerts until Dec 23. Check stephanskirche.at for tonight's programme.",
       "Maria-Theresien-Platz market moved to Day 2. It sits right outside the Kunsthistorisches Museum, so it fits better after the museum.",
       "Buy a Spar/Billa bottle of water and snacks on the way back. Supermarkets close by ~7–8 PM and all day Sunday.",
       "Vienna City Card (7-day, from Dec 17) gives unlimited trams, U-Bahn and buses until Dec 23. That covers every Vienna ride through your Dec 22 trip to the Hauptbahnhof.",
@@ -190,6 +191,7 @@ export const itineraryData: ItineraryDay[] = [
       },
     ],
     tips: [
+      "Optional free carol concert: St. Othmar (3rd district), 7 PM tonight. Traditional & contemporary Christmas songs. To go, do a quick Maria-Theresien-Platz lap at 5, eat early at Spittelberg, and take the U3 toward Landstraße by 6:20. Arrive early; check the church website first.",
       "Order: KHM at 10 AM opening, Albertina in the afternoon. It's open late on Fridays, so the evening markets are never squeezed.",
       "Vienna Flexi Pass (5 attractions) is booked from Dec 18, 9:00 AM: KHM, Albertina, Mozarthaus, Schönbrunn and Belvedere. Have the QR ready at each entrance.",
       "The Hofburg Imperial Apartments / Sisi Museum aren't on your Flexi Pass, so today is exteriors only.",
@@ -354,6 +356,9 @@ export const itineraryData: ItineraryDay[] = [
         time: "6:30 PM",
         description: "Dinner, then early night. Tomorrow starts at 6 AM. Lay out clothes and charge power banks.",
       },
+    ],
+    tips: [
+      "Optional free concert: candlelit Advent music at the Augustinerkirche (by the Albertina), 5 PM. After the Belvedere, take tram D to the Opera by ~4:45. Alternative: choir concert at Peterskirche at 3 PM (would cut the Belvedere short). Check dates on the church websites.",
     ],
   },
   {
