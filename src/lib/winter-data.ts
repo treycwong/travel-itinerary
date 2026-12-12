@@ -1,280 +1,851 @@
+export type ActivityTag =
+  | "Booked"
+  | "Paid"
+  | "Vienna Pass"
+  | "City Card"
+  | "Free"
+  | "Optional"
+  | "Transport"
+  | "Food";
+
+export type Activity = {
+  time: string;
+  description: string;
+  location?: string;
+  url?: string;
+  tags?: ActivityTag[];
+};
+
 export type ItineraryDay = {
   dayNumber: number;
   date: string;
   title: string;
-  activities: {
-    time: string;
-    description: string;
-    location?: string;
-    url?: string;
-  }[];
+  city?: string;
+  activities: Activity[];
+  /** Planner tips shown at the bottom of the day */
+  tips?: string[];
   notes?: string;
 };
 
-export const accommodations = [
+export type GuideSection = {
+  title: string;
+  items: { name: string; detail?: string }[];
+};
+
+export const accommodations: {
+  city: string;
+  dates: string;
+  name: string;
+  url?: string;
+}[] = [
   {
     city: "Vienna",
-    dates: "Dec 17-21, Dec 26",
-    name: "Wombats City Hostel Vienna Naschmarkt",
+    dates: "Dec 17 – 22",
+    name: "Wombat's City Hostel Vienna Naschmarkt",
     url: "https://www.wombats-hostels.com/vienna/naschmarkt",
   },
   {
     city: "Prague",
-    dates: "Dec 21-26",
+    dates: "Dec 22 – 26",
     name: "Czech Inn, Vinohrady",
     url: "https://czech-inn.com/",
+  },
+  {
+    city: "Vienna",
+    dates: "Dec 26 – 27",
+    name: "Ibis Vienna",
   },
 ];
 
 export const tripDetails = {
-  title: "10-Day Winter Trip: Vienna & Prague",
+  title: "11-Day Winter Trip: Vienna & Prague",
   dates: "December 17 – December 27, 2026",
   budget: "RM 12,000",
   flight: "Emirates (Arrival in VIE 12:15 PM | Departure from VIE 9:45 PM)",
-  startDate: "2026-12-17T12:15:00Z", // Approximate landing time in UTC/Local depending on interpretation
+  startDate: "2026-12-17T12:15:00+01:00",
 };
 
 export const itineraryData: ItineraryDay[] = [
   {
     dayNumber: 1,
-    date: "Wednesday, Dec 17",
-    title: "Arrival & The Grand Welcome",
+    date: "Thursday, Dec 17",
+    title: "Arrival & MuseumsQuartier",
+    city: "Vienna",
     activities: [
       {
         time: "12:15 PM",
-        description: "Land at Vienna International Airport (VIE).",
+        description:
+          "Land at Vienna International Airport (VIE). Allow ~45 min for passport control and bags.",
         location: "Vienna International Airport",
       },
       {
-        time: "2:00 PM",
+        time: "1:15 PM",
         description:
-          "Transit to the city center and check in to Wombats City Hostel.",
-        location: "Wombats City Hostel Vienna",
+          "CAT (City Airport Train) to Wien Mitte (16 min), then U4 to Kettenbrückengasse. Activate your Vienna City Card on the first ride.",
+        tags: ["Transport", "Paid"],
       },
       {
-        time: "Evening",
+        time: "2:15 PM",
         description:
-          "Walk to the Rathausplatz Christmas Market. Grab a hot Käsekrainer (cheese-filled pork sausage) from a street vendor and enjoy the massive light displays against the Neo-Gothic City Hall.",
-        location: "Rathausplatz Christmas Market",
-        url: "https://www.wienerweihnachtstraum.at/en/christkindlmarkt-und-eistraum/",
+          "Check in or drop bags at Wombat's. Freshen up. Don't nap or the jet lag gets worse.",
+        location: "Wombat's Naschmarkt",
+        url: "https://www.wombats-hostels.com/vienna/naschmarkt",
       },
+      {
+        time: "3:00 PM",
+        description:
+          "MuseumsQuartier (12 min walk). Pick ONE for ~90 min on day one: mumok (modern art, 20% off with City Card, €14.40) or the Leopold Museum (Schiele & Klimt).",
+        location: "MuseumsQuartier",
+        url: "https://www.mqw.at/en",
+        tags: ["City Card", "Paid"],
+      },
+      {
+        time: "4:30 PM",
+        description:
+          "Walk through Volksgarten past the Theseus Temple as the light fades (sunset ~4 PM). The roses are dormant in winter, so it's a quick stroll through, not a stop.",
+        location: "Volksgarten",
+        tags: ["Free"],
+      },
+      {
+        time: "5:00 PM",
+        description:
+          "Rathausplatz Christmas Market under the lit-up City Hall. Make it dinner: a Käsekrainer, Lángos and your first Glühwein.",
+        location: "Rathausplatz",
+        url: "https://www.wienerweihnachtstraum.at/en/",
+        tags: ["Food"],
+      },
+      {
+        time: "7:30 PM",
+        description: "U2 / walk back to the hostel. Early night to reset your body clock.",
+      },
+    ],
+    tips: [
+      "Maria-Theresien-Platz market moved to Day 2. It sits right outside the Kunsthistorisches Museum, so it fits better after the museum.",
+      "Buy a Spar/Billa bottle of water and snacks on the way back. Supermarkets close by ~7–8 PM and all day Sunday.",
     ],
   },
   {
     dayNumber: 2,
-    date: "Thursday, Dec 18",
-    title: "Classical Aesthetics & Mozart",
+    date: "Friday, Dec 18",
+    title: "Old Masters & Imperial Vienna",
+    city: "Vienna",
     activities: [
       {
-        time: "Morning",
-        description:
-          "Visit the MAK (Museum of Applied Arts). A phenomenal space to study the evolution of functional design, typography, and spatial aesthetics.",
-        location: "MAK",
-        url: "https://www.mak.at/en",
+        time: "9:00 AM",
+        description: "Breakfast near the hostel, then walk to Maria-Theresien-Platz (12 min).",
+        tags: ["Food"],
       },
       {
-        time: "Afternoon",
+        time: "10:00 AM",
         description:
-          "Relax at Café Central. The soaring vaulted ceilings and marble columns provide excellent perspective lines for observational sketching. Order their rich hot chocolate or a fresh juice.",
-        location: "Café Central",
-        url: "https://www.cafecentral.wien/en/",
+          "Kunsthistorisches Museum at opening. Head straight to the Bruegel room and the Picture Gallery before the crowds. Allow 2.5 hours.",
+        location: "Kunsthistorisches Museum",
+        url: "https://www.khm.at/en/",
+        tags: ["Vienna Pass"],
       },
       {
-        time: "Evening",
+        time: "12:30 PM",
         description:
-          "Attend a live Mozart Concert at the acoustically perfect Musikverein (Golden Hall).",
-        location: "Musikverein",
-        url: "https://www.musikverein.at/en",
+          "Lunch at the Cupola Café inside the museum, one of the most beautiful café rooms in Vienna.",
+        location: "KHM Kuppelhalle Café",
+        tags: ["Food"],
       },
+      {
+        time: "1:30 PM",
+        description:
+          "Mozart Monument in the Burggarten (5 min walk). Peek into the Palmenhaus next to it.",
+        location: "Burggarten",
+        tags: ["Free"],
+      },
+      {
+        time: "1:50 PM",
+        description:
+          "Hofburg walk: Heldenplatz → In der Burg courtyard → Michaelerplatz. Exteriors only, ~40 min.",
+        location: "Hofburg",
+        tags: ["Free"],
+      },
+      {
+        time: "2:45 PM",
+        description:
+          "Albertina: Monet to Picasso, plus the Habsburg State Rooms. Open late on Fridays, so no rush. Allow ~2 hours.",
+        location: "Albertina",
+        url: "https://www.albertina.at/en/",
+        tags: ["Vienna Pass"],
+      },
+      {
+        time: "5:00 PM",
+        description:
+          "Walk back to Weihnachtsdorf Maria-Theresien-Platz (10 min), between the two museum facades lit up at night.",
+        location: "Maria-Theresien-Platz",
+        tags: ["Food"],
+      },
+      {
+        time: "6:15 PM",
+        description:
+          "Spittelberg Christmas Market (7 min walk). Narrow Biedermeier lanes and crafts. Dinner here.",
+        location: "Spittelberg",
+        tags: ["Food"],
+      },
+    ],
+    tips: [
+      "Order: KHM at 10 AM opening, Albertina in the afternoon. It's open late on Fridays, so the evening markets are never squeezed.",
+      "The Hofburg Imperial Apartments / Sisi Museum aren't on your Flexi Pass, so today is exteriors only.",
     ],
   },
   {
     dayNumber: 3,
-    date: "Friday, Dec 19",
-    title: "The Alpine Escape",
+    date: "Saturday, Dec 19",
+    title: "Mozart, Stadtpark & Musikverein",
+    city: "Vienna",
     activities: [
       {
-        time: "All Day",
-        description:
-          "Hallstatt Guided Bus Tour. Scenic drive through the Salzkammergut lake district, funicular ride up to the Skywalk for panoramic mountain views, and exploring the 16th-century Alpine houses.",
-        url: "https://www.klook.com/en-MY/activity/20876-hallstatt-day-tour-vienna/?spm=HotelAPI_HotelListing.SearchSuggest_LIST&clickId=a378bca799",
+        time: "8:30 AM",
+        description: "Breakfast at Café Museum (table reserved).",
+        location: "Café Museum",
+        tags: ["Booked", "Food"],
       },
+      {
+        time: "9:45 AM",
+        description:
+          "St. Stephen's Cathedral with a guided tour (walk 12 min from Café Museum). Allow ~75 min.",
+        location: "Stephansdom",
+        url: "https://www.stephanskirche.at/",
+        tags: ["Paid"],
+      },
+      {
+        time: "11:00 AM",
+        description: "St. Peter's Church (5 min walk). Baroque dome, ~20 min.",
+        location: "Peterskirche",
+        tags: ["Free"],
+      },
+      {
+        time: "11:20 AM",
+        description: "Gramola classical record shop on the Graben (next door).",
+        location: "Gramola, Graben",
+      },
+      {
+        time: "11:45 AM",
+        description:
+          "Mozarthaus Vienna, Mozart's apartment, directly behind the cathedral. Allow ~1 hour.",
+        location: "Mozarthaus Vienna",
+        url: "https://www.mozarthausvienna.at/en",
+        tags: ["Vienna Pass"],
+      },
+      {
+        time: "12:50 PM",
+        description:
+          "Down to the Danube Canal (8 min). Lunch / coffee: Fenster Café (Griechengasse) or cross the bridge to The Coffee Praterstraße.",
+        location: "Danube Canal",
+        tags: ["Food"],
+      },
+      {
+        time: "2:00 PM",
+        description:
+          "Stadtpark: golden Johann Strauss Monument. Beethoven statue on Beethovenplatz at the park's south edge.",
+        location: "Stadtpark",
+        tags: ["Free"],
+      },
+      {
+        time: "2:45 PM",
+        description:
+          "MAK, Museum of Applied Arts (across the Ring from Stadtpark). Closes 6 PM. Allow ~90 min. 20% off with City Card (€15).",
+        location: "MAK",
+        url: "https://www.mak.at/en",
+        tags: ["City Card", "Paid"],
+      },
+      {
+        time: "4:30 PM",
+        description:
+          "Walk to Karlsplatz (15 min). St. Charles Church, best just after dusk, inside by ~5 PM.",
+        location: "Karlskirche",
+        url: "https://www.karlskirche.at/",
+        tags: ["Paid"],
+      },
+      {
+        time: "5:30 PM",
+        description:
+          "ART ADVENT Christmas Market on Karlsplatz + Brahms Monument in Resselpark. Early market dinner here.",
+        location: "Karlsplatz",
+        tags: ["Food"],
+      },
+      {
+        time: "7:30 PM",
+        description: "Arrive Musikverein (3 min walk). Coat check, find seats.",
+        location: "Musikverein",
+      },
+      {
+        time: "8:00 PM",
+        description: "Camerata Clasica: Haydn, Mozart, Vivaldi (8–10 PM).",
+        location: "Musikverein",
+        url: "https://musikverein.at/konzert/?id=000e0b36",
+        tags: ["Booked", "Paid"],
+      },
+    ],
+    tips: [
+      "The whole day flows west → east → back south with no backtracking. Every stop is walkable.",
+      "Buy Sunday's snacks today. Austrian supermarkets are closed on Sundays.",
     ],
   },
   {
     dayNumber: 4,
-    date: "Saturday, Dec 20",
-    title: "Imperial Art & Traditional Fare",
+    date: "Sunday, Dec 20",
+    title: "Schönbrunn & Belvedere",
+    city: "Vienna",
     activities: [
       {
-        time: "Morning",
+        time: "8:30 AM",
         description:
-          "Visit the Upper Belvedere Palace right at opening time to view Gustav Klimt’s The Kiss before the weekend crowds arrive.",
-        location: "Upper Belvedere Palace",
-        url: "https://www.belvedere.at/en/visit/upper-belvedere",
+          "U4 from Kettenbrückengasse to Schönbrunn (~12 min). Grab breakfast on the way.",
+        tags: ["Transport"],
       },
       {
-        time: "Afternoon",
+        time: "9:00 AM",
         description:
-          "Browse the Naschmarkt, located right next to the hostel, for local spices and street food.",
-        location: "Naschmarkt",
+          "Gardens while they're empty: walk up to the Gloriette for the palace-and-city view (~20 min uphill), then back down.",
+        location: "Schönbrunn Gardens",
+        tags: ["Free"],
       },
       {
-        time: "Dinner",
+        time: "10:30 AM",
+        description: "Be at the palace entrance 15 min early for your slot.",
+      },
+      {
+        time: "10:45 AM",
+        description: "Schönbrunn Palace tour (~60 min).",
+        location: "Schönbrunn Palace",
+        url: "https://www.schoenbrunn.at/en/",
+        tags: ["Booked", "Vienna Pass"],
+      },
+      {
+        time: "12:00 PM",
+        description: "Palm House (€7, ~40 min), then a lap of the palace forecourt Christmas market.",
+        location: "Palmenhaus Schönbrunn",
+        tags: ["Paid"],
+      },
+      {
+        time: "1:15 PM",
+        description: "Lunch at Aufzug Café. Mostly coffee drinks, so pair with something filling.",
+        location: "Aufzug Café",
+        tags: ["Food"],
+      },
+      {
+        time: "2:30 PM",
+        description: "Transit to Belvedere (U4 → Karlsplatz → Tram D, ~30 min).",
+        tags: ["Transport"],
+      },
+      {
+        time: "3:00 PM",
         description:
-          "Treat yourself to a traditional Viennese dinner—either a massive Wiener Schnitzel or Tafelspitz (tender boiled beef in a copper pot).",
+          "Upper Belvedere: Klimt's The Kiss. Bag storage €2. Allow ~2 hours.",
+        location: "Upper Belvedere",
+        url: "https://www.belvedere.at/en",
+        tags: ["Vienna Pass"],
+      },
+      {
+        time: "5:00 PM",
+        description: "Belvedere Christmas market in front of the palace, lit up after dark.",
+        location: "Belvedere",
+        tags: ["Food"],
+      },
+      {
+        time: "6:30 PM",
+        description: "Dinner, then early night. Tomorrow starts at 6 AM. Lay out clothes and charge power banks.",
       },
     ],
   },
   {
     dayNumber: 5,
-    date: "Sunday, Dec 21",
-    title: "The Bohemian Train",
+    date: "Monday, Dec 21",
+    title: "Hallstatt Day Trip",
+    city: "Hallstatt",
     activities: [
       {
-        time: "Morning",
-        description:
-          "Check out and take the direct ÖBB Railjet train from Vienna to Prague (approx. 4.5 hours).",
-        url: "https://www.oebb.at/en/",
+        time: "6:00 AM",
+        description: "Wake up. Eat the breakfast you bought on Saturday.",
       },
       {
-        time: "Afternoon",
+        time: "6:50 AM",
+        description: "Leave the hostel. Walk to the State Opera (~12 min).",
+      },
+      {
+        time: "7:15 AM",
+        description: "Meet at Vienna State Opera. The bus leaves on time.",
+        location: "Wiener Staatsoper",
+        url: "https://www.klook.com/en-MY/activity/20876-hallstatt-day-tour-vienna/",
+        tags: ["Booked"],
+      },
+      {
+        time: "All Day",
         description:
-          "Arrive in Prague and check in to the Czech Inn in the trendy Vinohrady neighborhood.",
-        location: "Francouzská 240/76, 101 00 Praha 10-Vršovice, Czechia",
+          "Salzkammergut lake drive, Hallstatt village, Skywalk funicular (if included/running). Wear warm, waterproof shoes; lakeside paths can be icy.",
+        location: "Hallstatt",
       },
       {
         time: "Evening",
-        description:
-          "Walk across the iconic Charles Bridge at dusk. The looming Gothic statues against the winter sky create a moody, highly graphic atmosphere.",
-        location: "Charles Bridge",
+        description: "Back in Vienna. Easy dinner near the hostel, then pack for Prague.",
+        tags: ["Food"],
       },
     ],
   },
   {
     dayNumber: 6,
-    date: "Monday, Dec 22",
-    title: "Prague Art & Illustration Focus",
+    date: "Tuesday, Dec 22",
+    title: "Vienna → Prague",
+    city: "Prague",
     activities: [
       {
-        time: "Morning",
-        description:
-          "Visit the Mucha Foundation Art Museum. Study Alphonse Mucha’s intricate line work, dynamic compositions, and mastery of the Art Nouveau style.",
-        location: "Mucha Museum",
-        url: "https://www.mucha.cz/en/",
+        time: "8:30 AM",
+        description: "Breakfast at Café Sperl (classic Viennese, 8 min walk) or Phil.",
+        location: "Café Sperl",
+        tags: ["Food"],
       },
       {
-        time: "Afternoon",
-        description:
-          "Unwind at Café Louvre, an airy century-old cafe perfect for lingering over a sketchbook. They serve some of the thickest hot chocolate in Prague.",
-        location: "Café Louvre",
-        url: "https://www.cafelouvre.cz/en/",
+        time: "9:45 AM",
+        description: "Check out of Wombat's and leave bags. Last stroll through the Naschmarkt.",
+        location: "Naschmarkt",
       },
       {
-        time: "Evening",
+        time: "11:45 AM",
         description:
-          "Head to the Old Town Square, climb the Astronomical Clock tower for a bird's-eye view of the markets, and snack on a hot Trdelník (chimney cake).",
-        location: "Old Town Square",
+          "Collect bags. U1 to Wien Hauptbahnhof (~15 min). Buy the 3-day (72 h) ticket in the PID Lítačka app now, but activate it only in Prague.",
+        tags: ["Transport", "Paid"],
       },
+      {
+        time: "1:00 PM",
+        description: "FlixBus Vienna Central Station → Prague Main Station (arr. 5:20 PM).",
+        location: "Wien Hauptbahnhof",
+        tags: ["Booked", "Transport"],
+      },
+      {
+        time: "5:20 PM",
+        description:
+          "Arrive Praha hlavní nádraží. Activate the 72 h pass (+ a 23 CZK luggage ticket for a big suitcase). Tram to Czech Inn (~15 min).",
+        location: "Praha hlavní nádraží",
+        tags: ["Transport"],
+      },
+      {
+        time: "6:00 PM",
+        description: "Check in at Czech Inn.",
+        location: "Czech Inn, Francouzská 240/76",
+        url: "https://czech-inn.com/",
+      },
+      {
+        time: "7:00 PM",
+        description:
+          "Krymská street bars, Lya Beer café. Dinner and Pilsner Urquell at Pivnice Na Tržišti.",
+        location: "Krymská, Vršovice",
+        tags: ["Food"],
+      },
+    ],
+    tips: [
+      "The 72 h pass activated at ~5:20 PM runs until ~5:20 PM on Dec 25. After that, buy single tickets in the app.",
+      "Havlíčkovy sady (Grébovka) is dark and unlit at night in December. Go on a morning walk instead if you have time.",
+      "Money: 50 CZK ≈ RM 9.20 · 100 CZK ≈ RM 18.40.",
     ],
   },
   {
     dayNumber: 7,
-    date: "Tuesday, Dec 23",
-    title: "The Medieval Day Tour",
+    date: "Wednesday, Dec 23",
+    title: "Klementinum, Malá Strana & Petřín",
+    city: "Prague",
     activities: [
       {
-        time: "All Day",
-        description:
-          "Český Krumlov Guided Bus Tour. Explore this stunningly preserved, fairy-tale medieval town built around a dramatic horseshoe bend in the Vltava River.",
-        url: "https://www.klook.com/en-US/activity/108938-prague-to-cesky-krumlov-one-day-trip/?spm=Activity.SearchSuggest_LIST&clickId=52a8e82ec2",
+        time: "8:30 AM",
+        description: "Breakfast at Café Louvre (or Café Slavia, river views).",
+        location: "Café Louvre",
+        url: "https://www.cafelouvre.cz/en/",
+        tags: ["Food"],
       },
       {
-        time: "Dinner",
+        time: "10:00 AM",
         description:
-          "Return to Prague and head to U Fleků, a historic 500-year-old tavern with lively communal seating. The perfect spot to conquer a giant Vepřové Koleno (crispy slow-roasted pork knuckle).",
-        location: "U Fleků",
-        url: "https://ufleku.cz/en/",
+          "Klementinum guided tour (~50 min): Baroque Library, Meridian Hall, Astronomical Tower. Mornings have the fewest people.",
+        location: "Klementinum",
+        url: "https://www.prague.eu/clementinum",
+        tags: ["Paid"],
       },
+      {
+        time: "11:00 AM",
+        description: "Cross Charles Bridge (3 min away) before the midday crowds.",
+        location: "Charles Bridge",
+        tags: ["Free"],
+      },
+      {
+        time: "11:20 AM",
+        description: "Malá Strana lanes and Kampa Island along the river.",
+        location: "Kampa Island",
+        tags: ["Free"],
+      },
+      {
+        time: "12:30 PM",
+        description: "Lunch in Malá Strana.",
+        tags: ["Food"],
+      },
+      {
+        time: "1:45 PM",
+        description:
+          "Up Petřín Hill (funicular from Újezd if running, or a 25 min walk). Petřín Tower for the view before the ~4 PM sunset.",
+        location: "Petřín Tower",
+        tags: ["Paid"],
+      },
+      {
+        time: "3:00 PM",
+        description:
+          "Optional: walk 10 min along the ridge to Strahov Library. It's closed on Dec 24 & 25, so today is your only chance. Last entry ~4:30 PM.",
+        location: "Strahov Library",
+        url: "https://www.strahovskyklaster.cz/en",
+        tags: ["Optional", "Paid"],
+      },
+      {
+        time: "4:30 PM",
+        description: "Tram back to Old Town. Coffee at Kafe DAMU (Karlova) or Grounds Coffee.",
+        tags: ["Food"],
+      },
+      {
+        time: "5:30 PM",
+        description:
+          "Old Town Square: the Old Town Hall tower at night. Show your voucher at the \"priority\" checkout, then go to the 3rd floor of the tower. Watch the clock chime on the hour.",
+        location: "Old Town Hall Tower",
+        tags: ["Paid"],
+      },
+      {
+        time: "7:00 PM",
+        description: "Dinner: Pivovar Národní, Havelská Koruna or Lokal.",
+        tags: ["Food"],
+      },
+    ],
+    tips: [
+      "Book Klementinum now. Tours are capped at ~25 people and tickets for the week of Dec 21 are already on sale.",
+      "The Mirror Chapel is usually only open during evening concerts. If you want to see inside, book a concert there.",
+      "Letná Park is in the opposite direction from Petřín. Skip it today, or swap it in instead of Petřín.",
     ],
   },
   {
     dayNumber: 8,
-    date: "Wednesday, Dec 24",
-    title: "Christmas Eve Magic",
+    date: "Thursday, Dec 24",
+    title: "Christmas Eve",
+    city: "Prague",
     activities: [
       {
-        time: "Morning",
+        time: "9:30 AM",
         description:
-          "While the rest of Europe shuts down, Prague’s Christmas markets remain fully open. Perfect time for souvenir shopping.",
+          "Vyšehrad Fortress: ramparts, Vyšehrad Cemetery (Mucha, Dvořák), river views. Close to Czech Inn by tram. ~2 hours.",
+        location: "Vyšehrad",
+        tags: ["Free"],
       },
       {
-        time: "Afternoon",
+        time: "12:00 PM",
         description:
-          "Explore the massive Prague Castle complex. St. Vitus Cathedral's towering Gothic spires are spectacular in the winter.",
-        location: "Prague Castle",
-        url: "https://www.hrad.cz/en/prague-castle-for-visitors",
+          "Early lunch. Many restaurants close from mid-afternoon today.",
+        tags: ["Food"],
       },
       {
-        time: "Dinner",
+        time: "1:00 PM",
         description:
-          "Critical: Ensure you have a pre-booked restaurant reservation for tonight, as open spots will fill up quickly!",
+          "Old Town Square market. Craft stalls close at 2 PM, so do souvenir shopping now.",
+        location: "Old Town Square",
       },
+      {
+        time: "2:30 PM",
+        description:
+          "Optional: ice skating at Ovocný trh, or the National Gallery. Most museums close on Dec 24, so check before going.",
+        location: "Ovocný trh",
+        tags: ["Optional"],
+      },
+      {
+        time: "4:30 PM",
+        description:
+          "Christmas Mass at the Church of Our Lady before Týn. The tree lights on the square start animating hourly from 4:30 PM.",
+        location: "Týn Church",
+        tags: ["Free"],
+      },
+      {
+        time: "6:00 PM",
+        description:
+          "Christmas Eve dinner (book ahead!): Café Imperial, Červený Jelen, Mlýnec or U Fleků. Traditional: fish soup and fried carp with potato salad.",
+        tags: ["Food"],
+      },
+      {
+        time: "8:30 PM",
+        description: "Svařák (mulled wine) at the food stalls, open until 10 PM.",
+        location: "Old Town Square",
+        tags: ["Food"],
+      },
+      {
+        time: "9:00 PM",
+        description: "Open-air Christmas Mass and carols on the Old Town Square stage.",
+        location: "Old Town Square",
+        tags: ["Free"],
+      },
+      {
+        time: "12:00 AM",
+        description: "Optional: Midnight Mass at St. Vitus Cathedral or Strahov Basilica.",
+        tags: ["Optional", "Free"],
+      },
+    ],
+    tips: [
+      "Book the Christmas Eve dinner this week. It's the one meal you can't improvise.",
+      "Prague Castle's visitor buildings are fully closed today, so the castle stays on Dec 25.",
+      "Trams run a reduced holiday timetable tonight. Check live departures in the PID Lítačka app.",
     ],
   },
   {
     dayNumber: 9,
-    date: "Thursday, Dec 25",
-    title: "Christmas Day",
+    date: "Friday, Dec 25",
+    title: "Christmas Day: Petřín Sunrise & Prague Castle",
+    city: "Prague",
     activities: [
       {
-        time: "All Day",
+        time: "7:15 AM",
         description:
-          "A relaxed, slow-paced day. Spend time at the Old Town Square market eating local street food and soaking in the holiday energy. Wander through the Lesser Town (Malá Strana) for quieter, snow-dusted cobblestone streets.",
+          "Tram to Újezd (~25 min). Bring breakfast with you. Almost nothing is open this early on Christmas morning.",
+        tags: ["Transport"],
       },
+      {
+        time: "7:55 AM",
+        description: "Sunrise (~7:58 AM) in Kinsky Garden on Petřín's south slope.",
+        location: "Kinského zahrada",
+        tags: ["Free"],
+      },
+      {
+        time: "8:45 AM",
+        description: "Tram 22 to Pohořelec.",
+        tags: ["Transport"],
+      },
+      {
+        time: "9:00 AM",
+        description:
+          "Strahov Monastery courtyard and viewpoint. The library is closed today.",
+        location: "Strahov Monastery",
+        tags: ["Free"],
+      },
+      {
+        time: "10:00 AM",
+        description: "Walk via Loreta and Hradčany Square to the castle (~10 min). Allow time for security.",
+        location: "Hradčanské náměstí",
+      },
+      {
+        time: "10:30 AM",
+        description:
+          "Pick up your ticket at the 3rd courtyard next to St. Vitus. Look for the guide with the blue & white umbrella. Pickup window 10:00–12:00.",
+        location: "Prague Castle, 3rd courtyard",
+        url: "https://www.hrad.cz/en/prague-castle-for-visitors",
+        tags: ["Booked"],
+      },
+      {
+        time: "10:40 AM",
+        description:
+          "Old Royal Palace (30–40 min): Vladislav Hall, Bohemian Chancellery (Defenestration site). Then St. George's Basilica (15–20 min).",
+        location: "Old Royal Palace",
+        tags: ["Booked"],
+      },
+      {
+        time: "11:40 AM",
+        description: "Walk to the 1st courtyard and get a front spot for the noon Changing of the Guard with fanfare.",
+        location: "Prague Castle, 1st courtyard",
+        tags: ["Free"],
+      },
+      {
+        time: "12:20 PM",
+        description:
+          "Golden Lane (30–45 min): tiny 16th-century houses, Kafka's No. 22, armour corridor upstairs.",
+        location: "Golden Lane",
+        tags: ["Booked"],
+      },
+      {
+        time: "1:00 PM",
+        description:
+          "St. Vitus Cathedral (45–60 min): Mucha window, St. John of Nepomuk's silver tomb, St. Wenceslas Chapel. On Christmas Day it opens only around 1 PM.",
+        location: "St. Vitus Cathedral",
+        tags: ["Booked"],
+      },
+      {
+        time: "2:00 PM",
+        description: "Late lunch near the castle.",
+        tags: ["Food"],
+      },
+      {
+        time: "3:30 PM",
+        description:
+          "Eastern terrace overlook by the Old Castle Stairs at sunset (~4 PM), looking over Malá Strana and Old Town. Castle buildings close at 4 PM.",
+        location: "Old Castle Stairs",
+        tags: ["Free"],
+      },
+      {
+        time: "4:15 PM",
+        description: "Down the Old Castle Stairs to Malostranská, metro to Můstek.",
+        tags: ["Transport"],
+      },
+      {
+        time: "5:00 PM",
+        description: "Wenceslas Square market at night + dinner.",
+        location: "Wenceslas Square",
+        tags: ["Food"],
+      },
+    ],
+    tips: [
+      "Reordered so you pick up the ticket before noon. That avoids the post-guard-change rush and backtracking from the 1st courtyard.",
+      "St. Vitus opened only 1:00–3:30 PM on Christmas Day last year, so it's slotted at 1 PM. Check hrad.cz closer to the date.",
+      "Your 72 h pass expires ~5:20 PM today. Buy single tickets in the PID Lítačka app after that.",
     ],
   },
   {
     dayNumber: 10,
-    date: "Friday, Dec 26",
-    title: "Return to Vienna",
+    date: "Saturday, Dec 26",
+    title: "Prague → Vienna",
+    city: "Vienna",
     activities: [
       {
-        time: "Morning",
-        description: "Final Prague breakfast and check-out.",
-      },
-      {
-        time: "Afternoon",
-        description: "Take the scenic train back to Vienna.",
-        url: "https://www.oebb.at/en/",
-      },
-      {
-        time: "Evening",
+        time: "8:30 AM",
         description:
-          "Check back into Wombats City Hostel (or an airport hotel) for your final night in Europe.",
+          "Breakfast near Czech Inn. U Glaubiců (good and cheap) is in Malá Strana, ~25 min each way, so only go if you're up by 7:30.",
+        tags: ["Food"],
+      },
+      {
+        time: "10:00 AM",
+        description: "Check out of Czech Inn.",
+      },
+      {
+        time: "10:45 AM",
+        description:
+          "Tram to Praha hlavní nádraží. Single ticket + 23 CZK luggage ticket in the app. Be there by ~11:10.",
+        tags: ["Transport"],
+      },
+      {
+        time: "11:35 AM",
+        description: "FlixBus Prague Main Station → Vienna Erdberg (VIB), arr. 3:45 PM.",
+        location: "Praha hlavní nádraží",
+        tags: ["Booked", "Transport"],
+      },
+      {
+        time: "4:15 PM",
+        description: "Check in at Ibis.",
+      },
+      {
+        time: "6:30 PM",
+        description:
+          "Last dinner in Vienna: Schnitzel at Kaffee Alt Wien. Dec 26 is a public holiday (Stefanitag), so book or go early.",
+        location: "Kaffee Alt Wien",
+        tags: ["Food"],
       },
     ],
   },
   {
     dayNumber: 11,
-    date: "Saturday, Dec 27",
-    title: "Departure",
+    date: "Sunday, Dec 27",
+    title: "Hundertwasser & Departure",
+    city: "Vienna",
     activities: [
       {
-        time: "Morning/Afternoon",
+        time: "8:30 AM",
+        description: "Breakfast, then pack everything.",
+        tags: ["Food"],
+      },
+      {
+        time: "9:30 AM",
+        description: "Hundertwasser House (exterior) and Hundertwasser Village. Quiet this early.",
+        location: "Hundertwasserhaus",
+        tags: ["Free"],
+      },
+      {
+        time: "10:00 AM",
+        description: "Kunst Haus Wien – Museum Hundertwasser (5 min walk). ~90 min.",
+        location: "Kunst Haus Wien",
+        url: "https://www.kunsthauswien.com/en/",
+        tags: ["Paid"],
+      },
+      {
+        time: "11:45 AM",
+        description: "Back to Ibis. Check out by 12 PM and leave luggage.",
+      },
+      {
+        time: "12:30 PM",
         description:
-          "Store luggage at the hostel or train station. Use this free time to visit the Albertina Museum for world-class graphic arts or do some final shopping.",
-        location: "Albertina Museum",
-        url: "https://www.albertina.at/en/",
+          "Last coffee & cake: Café Demel (Kaiserschmarrn, Melange) or Café Landtmann.",
+        location: "Café Demel",
+        tags: ["Food"],
       },
       {
-        time: "6:30 PM",
-        description: "Head to Vienna International Airport (VIE).",
+        time: "2:30 PM",
+        description: "Final stroll: Graben, Kohlmarkt, Stephansplatz.",
+        tags: ["Free"],
       },
       {
-        time: "9:45 PM",
-        description: "Flight departs for Kuala Lumpur.",
+        time: "4:00 PM",
+        description: "Back to Ibis to collect luggage.",
       },
+      {
+        time: "4:30 PM",
+        description: "Depart for the airport (CAT from Wien Mitte, 16 min).",
+        tags: ["Transport"],
+      },
+    ],
+  },
+];
+
+export const travelGuide: GuideSection[] = [
+  {
+    title: "Getting Around Prague",
+    items: [
+      {
+        name: "PID Lítačka app",
+        detail:
+          "Cheapest fares, store tickets in advance, live departures. A ticket is valid 1 minute after you tap Activate, so do it before boarding.",
+      },
+      {
+        name: "Contactless backup",
+        detail:
+          "Every tram has an orange tap terminal by the middle doors. Valid immediately, no app or Wi-Fi needed.",
+      },
+      {
+        name: "Luggage ticket",
+        detail:
+          "Suitcase over 25 × 45 × 70 cm needs a 23 CZK luggage ticket. Needed on Dec 22 and Dec 26.",
+      },
+      { name: "Money", detail: "50 CZK ≈ RM 9.20 · 100 CZK ≈ RM 18.40" },
+    ],
+  },
+  {
+    title: "Christmas Market Food (Vienna)",
+    items: [
+      { name: "Kaiserschmarrn", detail: "Shredded caramelised pancake with plum compote" },
+      { name: "Käsekrainer & Bratwurst", detail: "Cheese-filled sausage in a roll with mustard & horseradish" },
+      { name: "Lángos", detail: "Fried flatbread with garlic, sour cream & cheese" },
+      { name: "Kartoffelpuffer", detail: "Crispy potato pancakes" },
+      { name: "Maroni & Schaumbecher", detail: "Roasted chestnuts; chocolate marshmallow cones" },
+      { name: "Glühwein & Punsch", detail: "Mug deposit is refundable, or keep the mug" },
+    ],
+  },
+  {
+    title: "Cafés & Food (Vienna)",
+    items: [
+      { name: "Café Museum", detail: "Historic café, breakfast reserved Dec 19" },
+      { name: "Café Central", detail: "Stunning architecture, long queue" },
+      { name: "Café Demel", detail: "Wiener Melange & Kaiserschmarrn" },
+      { name: "Aufzug Café", detail: "Vintage, Apfelstrudel" },
+      { name: "Kaffee Alt Wien", detail: "Schnitzel" },
+      { name: "Café Landtmann" },
+      { name: "Phil" },
+      { name: "GOTA Coffee Experts", detail: "Filter coffee" },
+      { name: "Jonas Reindl Coffee Roasters", detail: "Filter coffee" },
+    ],
+  },
+  {
+    title: "Cafés & Food (Prague)",
+    items: [
+      { name: "Café Louvre" },
+      { name: "Café Slavia" },
+      { name: "The Miners Coffee Old Town" },
+      { name: "Grounds Coffee – L4" },
+      { name: "Kafe DAMU" },
+      { name: "Pivovar Národní · Havelská Koruna · Lokal", detail: "Local restaurants" },
+      { name: "U Glaubiců", detail: "Good & cheap, Malá Strana" },
+    ],
+  },
+  {
+    title: "Supermarkets",
+    items: [
+      { name: "Spar · Billa · Okay Markt", detail: "Closed Sundays and holidays in Austria" },
     ],
   },
 ];

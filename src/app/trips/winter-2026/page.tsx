@@ -1,5 +1,11 @@
 import Link from "next/link";
-import { tripDetails, accommodations, itineraryData } from "@/lib/winter-data";
+import {
+  tripDetails,
+  accommodations,
+  itineraryData,
+  travelGuide,
+} from "@/lib/winter-data";
+import { TravelGuide } from "@/components/features/travel-guide";
 import { ItineraryDayCard } from "@/components/features/itinerary-day-card";
 import { Accordion } from "@/components/ui/accordion";
 import { Badge } from "@/components/ui/badge";
@@ -52,11 +58,11 @@ export default function Home() {
         {/* Accommodations Section */}
         <section className="space-y-4">
           <h2 className="text-2xl font-bold tracking-tight">Accommodations</h2>
-          <div className="grid sm:grid-cols-2 gap-4">
+          <div className="grid sm:grid-cols-3 gap-4">
             {accommodations.map((acc, index) => (
               <a
                 key={index}
-                href={acc.url}
+                href={acc.url ?? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(acc.name)}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex flex-col p-4 rounded-xl border bg-card hover:bg-secondary/40 transition-colors shadow-sm"
@@ -94,6 +100,12 @@ export default function Home() {
               <ItineraryDayCard key={day.dayNumber} day={day} />
             ))}
           </Accordion>
+        </section>
+
+        {/* Travel Guide Section */}
+        <section className="space-y-4">
+          <h2 className="text-2xl font-bold tracking-tight">Travel Guide</h2>
+          <TravelGuide sections={travelGuide} />
         </section>
       </main>
     </div>
