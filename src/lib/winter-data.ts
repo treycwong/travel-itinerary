@@ -53,7 +53,7 @@ export const accommodations: {
   {
     city: "Vienna",
     dates: "Dec 26 – 27",
-    name: "Ibis Vienna",
+    name: "ibis budget Wien Sankt Marx (Franzosengraben 15)",
   },
 ];
 
@@ -868,13 +868,13 @@ export const itineraryData: ItineraryDay[] = [
       {
         time: "4:15 PM",
         description:
-          "Check in at Ibis. Your City Card expired on Dec 23, so buy single Wiener Linien tickets in the WienMobil app for today and tomorrow.",
+          "Check in at ibis budget Wien Sankt Marx (Franzosengraben 15), a short walk from the Erdberg bus terminal. Your City Card expired on Dec 23, so buy single Wiener Linien tickets in the WienMobil app for today and tomorrow.",
       },
       {
         time: "6:30 PM",
         description:
-          "Last dinner in Vienna: Schnitzel at Kaffee Alt Wien. Dec 26 is a public holiday (Stefanitag), so book or go early.",
-        location: "Kaffee Alt Wien",
+          "Last dinner in Vienna at Salm Bräu: a brewery restaurant in a former monastery next to the Belvedere. Wiener Schnitzel or pork knuckle with their house-brewed lager. Tram 71 from St. Marx runs straight along Rennweg (~10 min). Open daily 11 AM–11 PM, but Dec 26 is a public holiday (Stefanitag), so call ahead (+43 1 799 599 2) or go early. Closer backup: Marx bier und mehr (Franzosengraben 3), on your hotel's street. Check whether it's open on the holiday.",
+        location: "Salm Bräu, Rennweg 8, 1030 Wien",
         tags: ["Food"],
       },
     ],
