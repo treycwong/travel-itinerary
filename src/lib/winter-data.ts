@@ -544,7 +544,9 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "11:45 AM",
-        description: "Early lunch in Malá Strana.",
+        description:
+          "Lunch at Lokál U Bílé kuželky, 3 min from Shakespeare and Sons. Order the svíčková (beef sirloin in creamy vegetable sauce with bread dumplings, cranberries and whipped cream), the house signature, with a tank Pilsner Urquell. Opens 11 AM; go early, it gets busy.",
+        location: "Lokál U Bílé kuželky, Míšeňská 12, Praha",
         tags: ["Food"],
       },
       {
@@ -665,12 +667,13 @@ export const itineraryData: ItineraryDay[] = [
       {
         time: "6:00 PM",
         description:
-          "Christmas Eve dinner (book ahead!): Café Imperial, Červený Jelen, Mlýnec or U Fleků. Traditional: fish soup and fried carp with potato salad.",
+          "Christmas market dinner on Old Town Square. Craft stalls are shut, but the food & drink stalls stay open until 10 PM. Try Prague ham carved off the spit, klobása sausage, potato pancakes (bramboráky) and trdelník, with a svařák (mulled wine) or hot apple cider under the tree.",
+        location: "Old Town Square",
         tags: ["Food"],
       },
       {
         time: "8:30 PM",
-        description: "Svařák (mulled wine) at the food stalls, open until 10 PM.",
+        description: "Warm up with another svařák and soak in the lights before the open-air mass.",
         location: "Old Town Square",
         tags: ["Food"],
       },
@@ -687,7 +690,7 @@ export const itineraryData: ItineraryDay[] = [
       },
     ],
     tips: [
-      "Book the Christmas Eve dinner this week. It's the one meal you can't improvise.",
+      "Most restaurants close on Christmas Eve afternoon. The market food stalls are your dinner. As a backup, buy snacks and water before noon, when shops close.",
       "Prague Castle's visitor buildings are fully closed today, so the castle stays on Dec 25.",
       "Trams run a reduced holiday timetable tonight. Check live departures in the PID Lítačka app.",
     ],
