@@ -624,7 +624,9 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "11:00 AM",
-        description: "Coffee break in Josefov or Old Town before lunch.",
+        description:
+          "Coffee and cake at Grand Café Orient, the world's only Cubist café, in Josef Gočár's House of the Black Madonna. Stick to coffee and cake to keep it budget-friendly; full meals add up. Bring some CZK just in case. Check Christmas Eve hours.",
+        location: "Grand Café Orient, Ovocný trh 19, Praha",
         tags: ["Food"],
       },
       {
@@ -638,6 +640,13 @@ export const itineraryData: ItineraryDay[] = [
         description:
           "Old Town Square market. Craft stalls close at 2 PM, so do souvenir shopping now.",
         location: "Old Town Square",
+      },
+      {
+        time: "1:45 PM",
+        description:
+          "Step inside St. Nicholas Church on the square: a white-and-gold Baroque interior with a huge crystal chandelier. ~15 min. Christmas Eve services may limit visiting hours. If it's closed, try again after the 4:30 PM mass or on Dec 25 evening.",
+        location: "St. Nicholas Church, Old Town Square, Praha",
+        tags: ["Free"],
       },
       {
         time: "2:15 PM",
