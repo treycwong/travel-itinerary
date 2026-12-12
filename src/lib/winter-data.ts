@@ -500,7 +500,7 @@ export const itineraryData: ItineraryDay[] = [
   {
     dayNumber: 7,
     date: "Wednesday, Dec 23",
-    title: "Klementinum, Malá Strana & Petřín",
+    title: "Charles Bridge, Petřín & Strahov Library",
     city: "Prague",
     activities: [
       {
@@ -511,56 +511,68 @@ export const itineraryData: ItineraryDay[] = [
         tags: ["Food"],
       },
       {
-        time: "10:00 AM",
+        time: "9:45 AM",
         description:
-          "Klementinum guided tour (~50 min): Baroque Library, Meridian Hall, Astronomical Tower. Mornings have the fewest people.",
+          "Walk through the Klementinum courtyards from Mariánské náměstí to Karlova Street. It's free, a nice shortcut, and leads you straight to the bridge.",
         location: "Klementinum",
-        url: "https://www.prague.eu/clementinum",
-        tags: ["Paid"],
+        tags: ["Free"],
       },
       {
-        time: "11:00 AM",
-        description: "Cross Charles Bridge (3 min away) before the midday crowds.",
+        time: "10:00 AM",
+        description: "Cross Charles Bridge before the midday crowds.",
         location: "Charles Bridge",
         tags: ["Free"],
       },
       {
-        time: "11:20 AM",
-        description: "Malá Strana lanes and Kampa Island along the river.",
+        time: "10:20 AM",
+        description: "Malá Strana lanes and Kampa Island along the river (~1 h 15 min).",
         location: "Kampa Island",
         tags: ["Free"],
       },
       {
-        time: "12:30 PM",
-        description: "Lunch in Malá Strana.",
+        time: "11:45 AM",
+        description: "Early lunch in Malá Strana.",
         tags: ["Food"],
       },
       {
-        time: "1:45 PM",
+        time: "12:45 PM",
         description:
-          "Up Petřín Hill (funicular from Újezd if running, or a 25 min walk). Petřín Tower for the view before the ~4 PM sunset.",
+          "Up Petřín Hill (funicular from Újezd if running, or a 25 min walk). Petřín Tower for the city view.",
         location: "Petřín Tower",
         tags: ["Paid"],
       },
       {
-        time: "3:00 PM",
+        time: "1:45 PM",
         description:
-          "Optional: walk 10 min along the ridge to Strahov Library. It's closed on Dec 24 & 25, so today is your only chance. Last entry ~4:30 PM.",
+          "Walk 10 min along the ridge to Strahov Monastery. Strahov Library: Theological and Philosophical Halls. Buy tickets at the door; no time slot needed. ~45 min. Quick look from the Strahov viewpoint on the way out.",
         location: "Strahov Library",
         url: "https://www.strahovskyklaster.cz/en",
-        tags: ["Optional", "Paid"],
+        tags: ["Paid"],
+      },
+      {
+        time: "2:45 PM",
+        description: "Tram 22 from Pohořelec down to Old Town (~25 min).",
+        tags: ["Transport"],
+      },
+      {
+        time: "3:30 PM",
+        description:
+          "Old Town Hall Tower & Astronomical Clock (Klook general ticket, Dec 23). Show your voucher at the \"priority\" checkout, then go to the 3rd floor of the tower. Rooftops and castle in daylight, then sunset (~4 PM) as the market lights come on. No re-entry.",
+        location: "Old Town Hall Tower",
+        tags: ["Booked"],
       },
       {
         time: "4:30 PM",
-        description: "Tram back to Old Town. Coffee at Kafe DAMU (Karlova) or Grounds Coffee.",
+        description:
+          "Christmas tree lights on Old Town Square start animating. Then coffee at Kafe DAMU (Karlova) or Grounds Coffee.",
+        location: "Old Town Square",
         tags: ["Food"],
       },
       {
-        time: "5:30 PM",
-        description:
-          "Old Town Hall Tower & Astronomical Clock (Klook general ticket, Dec 23). Show your voucher at the \"priority\" checkout, then go to the 3rd floor of the tower. No re-entry, so watch the clock chime on the hour from the square before or after.",
-        location: "Old Town Hall Tower",
-        tags: ["Booked"],
+        time: "5:00 PM",
+        description: "Back on the square to watch the Astronomical Clock chime on the hour.",
+        location: "Prague Astronomical Clock",
+        tags: ["Free"],
       },
       {
         time: "7:00 PM",
@@ -569,8 +581,8 @@ export const itineraryData: ItineraryDay[] = [
       },
     ],
     tips: [
-      "Book Klementinum now. Tours are capped at ~25 people and tickets for the week of Dec 21 are already on sale.",
-      "The Mirror Chapel is usually only open during evening concerts. If you want to see inside, book a concert there.",
+      "Klementinum tours are sold out. Strahov Library replaces it, and today is your only chance: it's closed on Dec 24 & 25.",
+      "Strahov Library: last entry ~4:30 PM. Pay the small photo fee if you want pictures.",
       "Letná Park is in the opposite direction from Petřín. Skip it today, or swap it in instead of Petřín.",
     ],
   },
@@ -669,7 +681,7 @@ export const itineraryData: ItineraryDay[] = [
       {
         time: "9:00 AM",
         description:
-          "Strahov Monastery courtyard and viewpoint. The library is closed today.",
+          "Strahov Monastery courtyard and viewpoint. The library is closed today; you visited it on Dec 23.",
         location: "Strahov Monastery",
         tags: ["Free"],
       },
