@@ -513,7 +513,7 @@ export const itineraryData: ItineraryDay[] = [
       {
         time: "9:25 AM",
         description:
-          "Franz Kafka's rotating head: the giant mirrored sculpture at Quadrio, 5 min from Café Louvre. It turns on the hour and every few minutes.",
+          "David Černý #1: Franz Kafka's rotating head, the giant mirrored sculpture at Quadrio, 5 min from Café Louvre. It turns on the hour and every few minutes. Then walk toward Old Town via Husova street and look up at the corner of Husova & Skořepka for Černý #2, the Hanging Man (Sigmund Freud dangling from a pole).",
         location: "Franz Kafka Statue, Quadrio",
         tags: ["Free"],
       },
@@ -532,14 +532,15 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "10:20 AM",
-        description: "Malá Strana lanes and Kampa Island along the river (~40 min).",
+        description:
+          "Malá Strana lanes and Kampa Island along the river (~40 min). Find David Černý #3: the giant bronze crawling babies with barcode faces outside Museum Kampa.",
         location: "Kampa Island",
         tags: ["Free"],
       },
       {
         time: "11:00 AM",
         description:
-          "Shakespeare and Sons, Prague's best-loved English bookstore, with two floors of new and used books, by the river next to Charles Bridge. Opens 11 AM.",
+          "Shakespeare and Sons, Prague's best-loved English bookstore, with two floors of new and used books, by the river next to Charles Bridge. Opens 11 AM. On the way, pop into the Franz Kafka Museum courtyard (Cihelná 2b, 2 min) for David Černý #4: \"Piss\", two mechanical figures peeing on a map of Czechia.",
         location: "Shakespeare and Sons, U Lužického semináře 10, Praha",
       },
       {
@@ -795,7 +796,8 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "6:00 PM",
-        description: "Walk down Wenceslas Square to the Christmas market. Dinner at the stalls under the lights.",
+        description:
+          "Walk down Wenceslas Square to the Christmas market. Dinner at the stalls under the lights. Duck into the Lucerna Passage (off the square, Štěpánská/Vodičkova) for David Černý #5: St. Wenceslas riding an upside-down dead horse.",
         location: "Wenceslas Square",
         tags: ["Food"],
       },
