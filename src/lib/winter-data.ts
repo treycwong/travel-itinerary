@@ -1,6 +1,6 @@
 export type ActivityTag =
   | "Booked"
-  | "Paid"
+  | "Not Booked"
   | "Vienna Pass"
   | "City Card"
   | "Free"
@@ -98,7 +98,7 @@ export const itineraryData: ItineraryDay[] = [
           "MuseumsQuartier (12 min walk). Pick ONE for ~90 min on day one: mumok (modern art, 20% off with City Card, €14.40) or the Leopold Museum (Schiele & Klimt).",
         location: "MuseumsQuartier",
         url: "https://www.mqw.at/en",
-        tags: ["City Card", "Paid"],
+        tags: ["City Card", "Not Booked"],
       },
       {
         time: "4:30 PM",
@@ -254,7 +254,7 @@ export const itineraryData: ItineraryDay[] = [
           "MAK, Museum of Applied Arts (across the Ring from Stadtpark). Closes 6 PM. Allow ~90 min. 20% off with City Card (€15).",
         location: "MAK",
         url: "https://www.mak.at/en",
-        tags: ["City Card", "Paid"],
+        tags: ["City Card", "Not Booked"],
       },
       {
         time: "4:30 PM",
@@ -262,7 +262,7 @@ export const itineraryData: ItineraryDay[] = [
           "Walk to Karlsplatz (15 min). St. Charles Church, best just after dusk, inside by ~5 PM. Show your Vienna City Card at the ticket desk for a discount.",
         location: "Karlskirche",
         url: "https://www.karlskirche.at/",
-        tags: ["City Card", "Paid"],
+        tags: ["City Card", "Not Booked"],
       },
       {
         time: "5:30 PM",
@@ -281,7 +281,7 @@ export const itineraryData: ItineraryDay[] = [
         description: "Camerata Clasica: Haydn, Mozart, Vivaldi (8–10 PM).",
         location: "Musikverein",
         url: "https://musikverein.at/konzert/?id=000e0b36",
-        tags: ["Booked", "Paid"],
+        tags: ["Booked", "Not Booked"],
       },
     ],
     tips: [
@@ -323,7 +323,7 @@ export const itineraryData: ItineraryDay[] = [
         time: "12:00 PM",
         description: "Palm House (€7, ~40 min), then a lap of the palace forecourt Christmas market.",
         location: "Palmenhaus Schönbrunn",
-        tags: ["Paid"],
+        tags: ["Not Booked"],
       },
       {
         time: "1:15 PM",
@@ -461,7 +461,7 @@ export const itineraryData: ItineraryDay[] = [
         time: "11:45 AM",
         description:
           "Collect bags. U1 to Wien Hauptbahnhof (~15 min). Buy the 3-day (72 h) ticket in the PID Lítačka app now, but activate it only in Prague.",
-        tags: ["Transport", "Paid"],
+        tags: ["Transport", "Not Booked"],
       },
       {
         time: "1:00 PM",
@@ -550,7 +550,7 @@ export const itineraryData: ItineraryDay[] = [
         description:
           "Option instead of Kampa: the Franz Kafka Museum, 3 min from Shakespeare and Sons. You'll still see David Černý's \"Piss\" sculpture in its courtyard either way.",
         location: "Franz Kafka Museum, Cihelná 2b, Praha",
-        tags: ["Optional", "Paid"],
+        tags: ["Optional", "Not Booked"],
       },
       {
         time: "11:00 AM",
@@ -570,7 +570,7 @@ export const itineraryData: ItineraryDay[] = [
         description:
           "Up Petřín Hill (funicular from Újezd if running, or a 25 min walk). Petřín Tower for the city view.",
         location: "Petřín Tower",
-        tags: ["Paid"],
+        tags: ["Not Booked"],
       },
       {
         time: "1:45 PM",
@@ -578,7 +578,7 @@ export const itineraryData: ItineraryDay[] = [
           "Walk 10 min along the ridge to Strahov Monastery. Strahov Library: Theological and Philosophical Halls. Buy tickets at the door; no time slot needed. ~45 min. Quick look from the Strahov viewpoint on the way out.",
         location: "Strahov Library",
         url: "https://www.strahovskyklaster.cz/en",
-        tags: ["Paid"],
+        tags: ["Not Booked"],
       },
       {
         time: "2:45 PM",
@@ -805,7 +805,7 @@ export const itineraryData: ItineraryDay[] = [
           "National Museum (open 10 AM–6 PM today). Focus on the special exhibition \"The Jewish Museum in Prague: 120 Years\", then the grand staircase and the domed Pantheon hall. If time allows, see the Kinsky Library maps & old travel guides exhibition. Basic ticket 360 CZK. Walk in, or buy online / at the ticket machine to skip the box office.",
         location: "National Museum, Václavské náměstí 68, Praha",
         url: "https://www.nm.cz/en",
-        tags: ["Paid"],
+        tags: ["Not Booked"],
       },
       {
         time: "6:00 PM",
@@ -901,7 +901,7 @@ export const itineraryData: ItineraryDay[] = [
         description: "Kunst Haus Wien – Museum Hundertwasser (5 min walk). ~90 min.",
         location: "Kunst Haus Wien",
         url: "https://www.kunsthauswien.com/en/",
-        tags: ["Paid"],
+        tags: ["Not Booked"],
       },
       {
         time: "11:45 AM",

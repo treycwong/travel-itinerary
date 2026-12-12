@@ -17,7 +17,7 @@ interface ItineraryDayCardProps {
 
 const tagStyles: Record<ActivityTag, string> = {
   Booked: "bg-primary text-primary-foreground border-primary",
-  Paid: "bg-secondary text-secondary-foreground",
+  "Not Booked": "bg-secondary text-secondary-foreground",
   "Vienna Pass": "bg-accent/15 text-accent border-accent/30",
   "City Card": "bg-accent/15 text-accent border-accent/30",
   Free: "bg-background text-muted-foreground",
