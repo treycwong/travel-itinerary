@@ -210,10 +210,10 @@ export const itineraryData: ItineraryDay[] = [
       {
         time: "9:45 AM",
         description:
-          "St. Stephen's Cathedral with a guided tour (walk 12 min from Café Museum). Allow ~75 min.",
+          "St. Stephen's Cathedral (walk 12 min from Café Museum). Entrance is free. Take your time inside, then walk around the outside to see the colourful tiled roof. Allow ~45–60 min.",
         location: "Stephansdom",
         url: "https://www.stephanskirche.at/",
-        tags: ["Paid"],
+        tags: ["Free"],
       },
       {
         time: "11:00 AM",
@@ -259,10 +259,10 @@ export const itineraryData: ItineraryDay[] = [
       {
         time: "4:30 PM",
         description:
-          "Walk to Karlsplatz (15 min). St. Charles Church, best just after dusk, inside by ~5 PM.",
+          "Walk to Karlsplatz (15 min). St. Charles Church, best just after dusk, inside by ~5 PM. Show your Vienna City Card at the ticket desk for a discount.",
         location: "Karlskirche",
         url: "https://www.karlskirche.at/",
-        tags: ["Paid"],
+        tags: ["City Card", "Paid"],
       },
       {
         time: "5:30 PM",
