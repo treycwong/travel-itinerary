@@ -512,6 +512,13 @@ export const itineraryData: ItineraryDay[] = [
         tags: ["Food"],
       },
       {
+        time: "8:30 AM",
+        description:
+          "Option instead of Café Louvre: breakfast at Globe Bookstore & Café, an English-language bookstore with a café, 5 min from Café Louvre. Check its opening hours first.",
+        location: "Globe Bookstore & Café, Pstrossova 6, Praha",
+        tags: ["Optional", "Food"],
+      },
+      {
         time: "9:25 AM",
         description:
           "David Černý #1: Franz Kafka's rotating head, the giant mirrored sculpture at Quadrio, 5 min from Café Louvre. It turns on the hour and every few minutes. Then walk toward Old Town via Husova street and look up at the corner of Husova & Skořepka for Černý #2, the Hanging Man (Sigmund Freud dangling from a pole).",
@@ -537,6 +544,13 @@ export const itineraryData: ItineraryDay[] = [
           "Malá Strana lanes and Kampa Island along the river (~40 min). Find David Černý #3: the giant bronze crawling babies with barcode faces outside Museum Kampa.",
         location: "Kampa Island",
         tags: ["Free"],
+      },
+      {
+        time: "10:20 AM",
+        description:
+          "Option instead of Kampa: the Franz Kafka Museum, 3 min from Shakespeare and Sons. You'll still see David Černý's \"Piss\" sculpture in its courtyard either way.",
+        location: "Franz Kafka Museum, Cihelná 2b, Praha",
+        tags: ["Optional", "Paid"],
       },
       {
         time: "11:00 AM",
@@ -609,8 +623,6 @@ export const itineraryData: ItineraryDay[] = [
       "Letná Park is in the opposite direction from Petřín. Skip it today, or swap it in instead of Petřín.",
       "Backup dinners if you'd rather sit down: Pivovar Národní, Havelská Koruna or Lokal.",
       "Bookstores: many shops close at noon on Dec 24 and stay shut Dec 25–26, so today is your bookstore day.",
-      "Book-lover alternative for breakfast: Globe Bookstore & Café (Pstrossova 6), 5 min from Café Louvre. Check its hours first.",
-      "Optional: the Franz Kafka Museum (Cihelná 2b) is a 3 min walk from Shakespeare and Sons if you'd rather swap out Kampa.",
     ],
   },
   {
