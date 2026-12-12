@@ -81,8 +81,9 @@ export const itineraryData: ItineraryDay[] = [
       {
         time: "1:15 PM",
         description:
-          "CAT (City Airport Train) to Wien Mitte (16 min), then U4 to Kettenbrückengasse. Activate your Vienna City Card on the first ride.",
-        tags: ["Transport", "Paid"],
+          "CAT Bus from the airport's CAT Bus Station to the city centre. This is the first leg of your round-trip ticket, so show the Klook QR voucher. Then continue by U-Bahn to Kettenbrückengasse. Your 7-day Vienna City Card starts today and covers unlimited public transport.",
+        location: "Vienna Airport CAT Bus Station",
+        tags: ["Booked", "Transport"],
       },
       {
         time: "2:15 PM",
@@ -122,6 +123,7 @@ export const itineraryData: ItineraryDay[] = [
     tips: [
       "Maria-Theresien-Platz market moved to Day 2. It sits right outside the Kunsthistorisches Museum, so it fits better after the museum.",
       "Buy a Spar/Billa bottle of water and snacks on the way back. Supermarkets close by ~7–8 PM and all day Sunday.",
+      "Vienna City Card (7-day, from Dec 17) gives unlimited trams, U-Bahn and buses until Dec 23. That covers every Vienna ride through your Dec 22 trip to the Hauptbahnhof.",
     ],
   },
   {
@@ -189,6 +191,7 @@ export const itineraryData: ItineraryDay[] = [
     ],
     tips: [
       "Order: KHM at 10 AM opening, Albertina in the afternoon. It's open late on Fridays, so the evening markets are never squeezed.",
+      "Vienna Flexi Pass (5 attractions) is booked from Dec 18, 9:00 AM: KHM, Albertina, Mozarthaus, Schönbrunn and Belvedere. Have the QR ready at each entrance.",
       "The Hofburg Imperial Apartments / Sisi Museum aren't on your Flexi Pass, so today is exteriors only.",
     ],
   },
@@ -364,27 +367,77 @@ export const itineraryData: ItineraryDay[] = [
         description: "Wake up. Eat the breakfast you bought on Saturday.",
       },
       {
-        time: "6:50 AM",
+        time: "6:40 AM",
         description: "Leave the hostel. Walk to the State Opera (~12 min).",
       },
       {
-        time: "7:15 AM",
-        description: "Meet at Vienna State Opera. The bus leaves on time.",
+        time: "7:00 AM",
+        description:
+          "Be at the Vienna State Opera meeting point. Klook asks you to arrive 15 min before departure.",
         location: "Wiener Staatsoper",
         url: "https://www.klook.com/en-MY/activity/20876-hallstatt-day-tour-vienna/",
         tags: ["Booked"],
       },
       {
-        time: "All Day",
-        description:
-          "Salzkammergut lake drive, Hallstatt village, Skywalk funicular (if included/running). Wear warm, waterproof shoes; lakeside paths can be icy.",
-        location: "Hallstatt",
+        time: "7:15 AM",
+        description: "Bus departs (~1 h 45 min). Good time to nap.",
+        tags: ["Transport"],
       },
       {
-        time: "Evening",
-        description: "Back in Vienna. Easy dinner near the hostel, then pack for Prague.",
+        time: "~9:00 AM",
+        description: "Rest stop (30 min). Coffee and toilets.",
+      },
+      {
+        time: "~9:30 AM",
+        description:
+          "Scenic drive through the Salzkammergut lake district (~1 h), a UNESCO World Heritage region. Sit on the right-hand side for the lake views.",
+        location: "Salzkammergut",
+      },
+      {
+        time: "~10:30 AM",
+        description:
+          "Hallstatt guided walk (~1 h): the old alleys, the market square, and the 16th-century Alpine houses, led by your English-speaking guide.",
+        location: "Hallstatt Marktplatz",
+      },
+      {
+        time: "~11:30 AM",
+        description:
+          "Hallstatt Lake stop (~25 min). In winter the boat ride is replaced by the Beinhaus (ossuary) with its painted skulls, next to the Catholic church.",
+        location: "Hallstatt Beinhaus",
+      },
+      {
+        time: "~12:00 PM",
+        description:
+          "Free time (~1 h 45 min). Have lunch first, then get the classic postcard view from the viewpoint at the north end of the village and browse the souvenir shops.",
+        location: "Hallstatt Viewpoint",
         tags: ["Food"],
       },
+      {
+        time: "~1:45 PM",
+        description: "Bus back toward Vienna (~2 h).",
+        tags: ["Transport"],
+      },
+      {
+        time: "~3:45 PM",
+        description: "Rest stop (30 min).",
+      },
+      {
+        time: "~4:15 PM",
+        description: "Final leg to Vienna (~2 h 15 min).",
+        tags: ["Transport"],
+      },
+      {
+        time: "8:30 PM",
+        description:
+          "Scheduled return at the Vienna State Opera. Dinner nearby or at Naschmarkt, then pack for Prague.",
+        location: "Wiener Staatsoper",
+        tags: ["Food"],
+      },
+    ],
+    tips: [
+      "Times marked ~ are worked out from Klook's segment durations. The guide's actual timing may shift.",
+      "Lakeside paths can be icy, so wear waterproof shoes with grip. Bring cash for the ossuary if it isn't covered, and for lunch.",
+      "The return is late, so pack most of your Prague bag on Sunday night.",
     ],
   },
   {
@@ -412,15 +465,16 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "1:00 PM",
-        description: "FlixBus Vienna Central Station → Prague Main Station (arr. 5:20 PM).",
-        location: "Wien Hauptbahnhof",
+        description:
+          "FlixBus 260 (towards Berlin Alexanderplatz), seat 17A, platform B3+4 / A4. Vienna Central Station → Prague Main Station, arriving 5:20 PM. Be at the platform by 12:45.",
+        location: "Südtiroler Platz 10, 1040 Wien",
         tags: ["Booked", "Transport"],
       },
       {
         time: "5:20 PM",
         description:
-          "Arrive Praha hlavní nádraží. Activate the 72 h pass (+ a 23 CZK luggage ticket for a big suitcase). Tram to Czech Inn (~15 min).",
-        location: "Praha hlavní nádraží",
+          "Arrive at Prague Main Station. Because of construction, the FlixBus stop has moved onto Opletalova Street. Activate the 72 h pass (+ a 23 CZK luggage ticket for a big suitcase). Tram to Czech Inn (~15 min).",
+        location: "Opletalova 1683/41, 110 00 Praha",
         tags: ["Transport"],
       },
       {
@@ -504,9 +558,9 @@ export const itineraryData: ItineraryDay[] = [
       {
         time: "5:30 PM",
         description:
-          "Old Town Square: the Old Town Hall tower at night. Show your voucher at the \"priority\" checkout, then go to the 3rd floor of the tower. Watch the clock chime on the hour.",
+          "Old Town Hall Tower & Astronomical Clock (Klook general ticket, Dec 23). Show your voucher at the \"priority\" checkout, then go to the 3rd floor of the tower. No re-entry, so watch the clock chime on the hour from the square before or after.",
         location: "Old Town Hall Tower",
-        tags: ["Paid"],
+        tags: ["Booked"],
       },
       {
         time: "7:00 PM",
@@ -708,18 +762,28 @@ export const itineraryData: ItineraryDay[] = [
       {
         time: "10:45 AM",
         description:
-          "Tram to Praha hlavní nádraží. Single ticket + 23 CZK luggage ticket in the app. Be there by ~11:10.",
+          "Tram to the Prague Main Station FlixBus stop on Opletalova Street (moved there for construction). Single ticket + 23 CZK luggage ticket in the app. Be at the stop by ~11:15.",
         tags: ["Transport"],
       },
       {
         time: "11:35 AM",
-        description: "FlixBus Prague Main Station → Vienna Erdberg (VIB), arr. 3:45 PM.",
-        location: "Praha hlavní nádraží",
+        description:
+          "FlixBus 060 (towards Vienna Erdberg VIB), seat 20A. Prague Main Station (Opletalova Street stop) → Vienna Erdberg, arriving 3:45 PM.",
+        location: "Opletalova 1683/41, 110 00 Praha",
         tags: ["Booked", "Transport"],
       },
       {
+        time: "3:45 PM",
+        description:
+          "Arrive at Vienna Erdberg (VIB) bus terminal. Check the link for gate info. Then U3 / short ride to the Ibis.",
+        location: "Erdbergstraße 200A, 1030 Wien",
+        url: "https://vib-wien.at/en/departures",
+        tags: ["Transport"],
+      },
+      {
         time: "4:15 PM",
-        description: "Check in at Ibis.",
+        description:
+          "Check in at Ibis. Your City Card expired on Dec 23, so buy single Wiener Linien tickets in the WienMobil app for today and tomorrow.",
       },
       {
         time: "6:30 PM",
@@ -776,8 +840,9 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "4:30 PM",
-        description: "Depart for the airport (CAT from Wien Mitte, 16 min).",
-        tags: ["Transport"],
+        description:
+          "Depart for the airport on the CAT Bus. This is the return leg of your round-trip ticket, so show the same Klook QR voucher.",
+        tags: ["Booked", "Transport"],
       },
     ],
   },
