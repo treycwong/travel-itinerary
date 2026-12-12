@@ -511,23 +511,36 @@ export const itineraryData: ItineraryDay[] = [
         tags: ["Food"],
       },
       {
-        time: "9:45 AM",
+        time: "9:25 AM",
+        description:
+          "Franz Kafka's rotating head: the giant mirrored sculpture at Quadrio, 5 min from Café Louvre. It turns on the hour and every few minutes.",
+        location: "Franz Kafka Statue, Quadrio",
+        tags: ["Free"],
+      },
+      {
+        time: "9:50 AM",
         description:
           "Walk through the Klementinum courtyards from Mariánské náměstí to Karlova Street. It's free, a nice shortcut, and leads you straight to the bridge.",
         location: "Klementinum",
         tags: ["Free"],
       },
       {
-        time: "10:00 AM",
+        time: "10:05 AM",
         description: "Cross Charles Bridge before the midday crowds.",
         location: "Charles Bridge",
         tags: ["Free"],
       },
       {
         time: "10:20 AM",
-        description: "Malá Strana lanes and Kampa Island along the river (~1 h 15 min).",
+        description: "Malá Strana lanes and Kampa Island along the river (~40 min).",
         location: "Kampa Island",
         tags: ["Free"],
+      },
+      {
+        time: "11:00 AM",
+        description:
+          "Shakespeare and Sons, Prague's best-loved English bookstore, with two floors of new and used books, by the river next to Charles Bridge. Opens 11 AM.",
+        location: "Shakespeare and Sons, U Lužického semináře 10, Praha",
       },
       {
         time: "11:45 AM",
@@ -564,9 +577,8 @@ export const itineraryData: ItineraryDay[] = [
       {
         time: "4:30 PM",
         description:
-          "Christmas tree lights on Old Town Square start animating. Then coffee at Kafe DAMU (Karlova) or Grounds Coffee.",
-        location: "Old Town Square",
-        tags: ["Food"],
+          "Christmas tree lights on Old Town Square start animating. Then walk 5 min to the Franz Kafka Bookshop: Kafka, Prague and Jewish history titles, many in English.",
+        location: "Franz Kafka Bookshop, Prague",
       },
       {
         time: "5:00 PM",
@@ -592,6 +604,9 @@ export const itineraryData: ItineraryDay[] = [
       "Strahov Library: last entry ~4:30 PM. Pay the small photo fee if you want pictures.",
       "Letná Park is in the opposite direction from Petřín. Skip it today, or swap it in instead of Petřín.",
       "Backup dinners if you'd rather sit down: Pivovar Národní, Havelská Koruna or Lokal.",
+      "Bookstores: many shops close at noon on Dec 24 and stay shut Dec 25–26, so today is your bookstore day.",
+      "Book-lover alternative for breakfast: Globe Bookstore & Café (Pstrossova 6), 5 min from Café Louvre. Check its hours first.",
+      "Optional: the Franz Kafka Museum (Cihelná 2b) is a 3 min walk from Shakespeare and Sons if you'd rather swap out Kampa.",
     ],
   },
   {
@@ -603,9 +618,14 @@ export const itineraryData: ItineraryDay[] = [
       {
         time: "9:30 AM",
         description:
-          "Vyšehrad Fortress: ramparts, Vyšehrad Cemetery (Mucha, Dvořák), river views. Close to Czech Inn by tram. ~2 hours.",
-        location: "Vyšehrad",
+          "Self-guided Jewish Quarter (Josefov) walk, no ticket needed: Spanish Synagogue facade and the Kafka statue beside it → Old-New Synagogue (Europe's oldest active synagogue) → Jewish Town Hall with its Hebrew clock that runs backwards → glimpse the Old Jewish Cemetery wall from Široká → Pařížská avenue. ~1.5 hours.",
+        location: "Spanish Synagogue, Vězeňská 1, Praha",
         tags: ["Free"],
+      },
+      {
+        time: "11:00 AM",
+        description: "Coffee break in Josefov or Old Town before lunch.",
+        tags: ["Food"],
       },
       {
         time: "12:00 PM",
@@ -620,11 +640,11 @@ export const itineraryData: ItineraryDay[] = [
         location: "Old Town Square",
       },
       {
-        time: "2:30 PM",
+        time: "2:15 PM",
         description:
-          "Optional: ice skating at Ovocný trh, or the National Gallery. Most museums close on Dec 24, so check before going.",
-        location: "Ovocný trh",
-        tags: ["Optional"],
+          "Metro to Vyšehrad Fortress: ramparts, Vyšehrad Cemetery (Mucha, Dvořák, writer Karel Čapek), river views at sunset (~4 PM). Back to Old Town by 4:20.",
+        location: "Vyšehrad",
+        tags: ["Free"],
       },
       {
         time: "4:30 PM",
