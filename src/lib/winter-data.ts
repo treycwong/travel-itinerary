@@ -627,14 +627,15 @@ export const itineraryData: ItineraryDay[] = [
       {
         time: "11:00 AM",
         description:
-          "Coffee and cake at Grand Café Orient, the world's only Cubist café, in Josef Gočár's House of the Black Madonna. Stick to coffee and cake to keep it budget-friendly; full meals add up. Bring some CZK just in case. Check Christmas Eve hours.",
-        location: "Grand Café Orient, Ovocný trh 19, Praha",
+          "Chlebíčky lunch at Sisters (Dlouhá 39, 5 min from Josefov): modern takes on Czech open-faced sandwiches. Pick 3–4 with a soup. Christmas Eve hours may be short, so get there before noon. Backup: Sisters ve Spálené near the Kafka head on Dec 23.",
+        location: "Sisters bistro, Dlouhá 39, Praha",
         tags: ["Food"],
       },
       {
         time: "12:00 PM",
         description:
-          "Early lunch. Many restaurants close from mid-afternoon today.",
+          "Coffee and cake at Grand Café Orient, the world's only Cubist café, in Josef Gočár's House of the Black Madonna. Stick to coffee and cake to keep it budget-friendly; full meals add up. Bring some CZK just in case. Check Christmas Eve hours.",
+        location: "Grand Café Orient, Ovocný trh 19, Praha",
         tags: ["Food"],
       },
       {
@@ -775,18 +776,26 @@ export const itineraryData: ItineraryDay[] = [
       {
         time: "3:30 PM",
         description:
-          "Eastern terrace overlook by the Old Castle Stairs at sunset (~4 PM), looking over Malá Strana and Old Town. Castle buildings close at 4 PM.",
+          "Eastern terrace overlook by the Old Castle Stairs as the sun sets, looking over Malá Strana and Old Town. Castle buildings close at 4 PM.",
         location: "Old Castle Stairs",
         tags: ["Free"],
       },
       {
-        time: "4:15 PM",
-        description: "Down the Old Castle Stairs to Malostranská, metro to Můstek.",
+        time: "4:00 PM",
+        description: "Down the Old Castle Stairs to Malostranská, then Metro A direct to Muzeum (~10 min).",
         tags: ["Transport"],
       },
       {
-        time: "5:00 PM",
-        description: "Wenceslas Square market at night + dinner.",
+        time: "4:30 PM",
+        description:
+          "National Museum (open 10 AM–6 PM today). Focus on the special exhibition \"The Jewish Museum in Prague: 120 Years\", then the grand staircase and the domed Pantheon hall. If time allows, see the Kinsky Library maps & old travel guides exhibition. Basic ticket 360 CZK. Walk in, or buy online / at the ticket machine to skip the box office.",
+        location: "National Museum, Václavské náměstí 68, Praha",
+        url: "https://www.nm.cz/en",
+        tags: ["Paid"],
+      },
+      {
+        time: "6:00 PM",
+        description: "Walk down Wenceslas Square to the Christmas market. Dinner at the stalls under the lights.",
         location: "Wenceslas Square",
         tags: ["Food"],
       },
