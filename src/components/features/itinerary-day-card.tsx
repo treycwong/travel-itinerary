@@ -5,12 +5,14 @@ import {
 } from "@/components/ui/accordion";
 import { Badge } from "@/components/ui/badge";
 import { MapPin, ExternalLink, Clock, Lightbulb } from "lucide-react";
-import { DayNotes } from "./day-notes";
 import { type ItineraryDay, type ActivityTag } from "@/lib/winter-data";
 import { cn } from "@/lib/utils";
+import { mapsUrl } from "@/lib/maps";
 
 interface ItineraryDayCardProps {
   day: ItineraryDay;
+  /** Index of the next upcoming activity today, or -1 */
+  nextIndex?: number;
 }
 
 const tagStyles: Record<ActivityTag, string> = {
@@ -24,11 +26,12 @@ const tagStyles: Record<ActivityTag, string> = {
   Food: "bg-background text-muted-foreground",
 };
 
-export function ItineraryDayCard({ day }: ItineraryDayCardProps) {
+export function ItineraryDayCard({ day, nextIndex = -1 }: ItineraryDayCardProps) {
   return (
     <AccordionItem
       value={`day-${day.dayNumber}`}
-      className="bg-card border rounded-xl px-4 sm:px-6 shadow-sm data-[state=open]:ring-1 data-[state=open]:ring-primary/20 transition-all mb-4 last:mb-0"
+      id={`day-${day.dayNumber}`}
+      className="scroll-mt-4 bg-card border rounded-xl px-4 sm:px-6 shadow-sm data-[state=open]:ring-1 data-[state=open]:ring-primary/20 transition-all mb-4 last:mb-0"
     >
       <AccordionTrigger className="hover:no-underline py-4">
         <div className="flex flex-col sm:flex-row sm:items-center text-left gap-2 sm:gap-4 w-full pr-4">
@@ -64,12 +67,22 @@ export function ItineraryDayCard({ day }: ItineraryDayCardProps) {
                 {/* Timeline Dot */}
                 <div className="hidden md:flex items-center justify-center w-6 h-6 rounded-full border-2 border-background bg-primary absolute md:left-1/2 md:-translate-x-1/2 shrink-0 shadow"></div>
 
-                <div className="w-full md:w-[calc(50%-2.5rem)] p-4 rounded-xl border bg-background/50 backdrop-blur-sm shadow-sm transition-colors hover:bg-secondary/40">
+                <div
+                  className={cn(
+                    "w-full md:w-[calc(50%-2.5rem)] p-4 rounded-xl border bg-background/50 backdrop-blur-sm shadow-sm transition-colors hover:bg-secondary/40",
+                    index === nextIndex &&
+                      "border-primary/50 ring-2 ring-primary/20 bg-primary/5",
+                    nextIndex > -1 && index < nextIndex && "opacity-60",
+                  )}
+                >
                   <div className="flex flex-wrap items-center gap-2 mb-2">
                     <Clock className="w-4 h-4 text-primary" />
                     <span className="text-sm font-semibold tracking-tight">
                       {activity.time}
                     </span>
+                    {index === nextIndex && (
+                      <Badge className="text-[10px] px-1.5 py-0">Next up</Badge>
+                    )}
                     {activity.tags?.map((tag) => (
                       <Badge
                         key={tag}
@@ -92,15 +105,15 @@ export function ItineraryDayCard({ day }: ItineraryDayCardProps) {
                     <div className="flex flex-wrap gap-2 mt-auto pt-2 border-t border-border/50">
                       {activity.location && (
                         <a
-                          href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(activity.location)}`}
+                          href={mapsUrl(activity.location)}
                           target="_blank"
                           rel="noopener noreferrer"
                         >
                           <Badge
                             variant="outline"
-                            className="gap-1 font-normal bg-background/50 hover:bg-secondary transition-colors"
+                            className="h-8 px-3 gap-1.5 font-normal text-xs bg-background/50 hover:bg-secondary transition-colors whitespace-normal text-left"
                           >
-                            <MapPin className="w-3 h-3 text-muted-foreground" />
+                            <MapPin className="w-3.5 h-3.5 text-primary shrink-0" />
                             {activity.location}
                           </Badge>
                         </a>
@@ -114,9 +127,9 @@ export function ItineraryDayCard({ day }: ItineraryDayCardProps) {
                         >
                           <Badge
                             variant="secondary"
-                            className="gap-1 font-normal bg-primary/10 text-primary hover:bg-primary/20 transition-colors"
+                            className="h-8 px-3 gap-1.5 font-normal text-xs bg-primary/10 text-primary hover:bg-primary/20 transition-colors"
                           >
-                            <ExternalLink className="w-3 h-3" />
+                            <ExternalLink className="w-3.5 h-3.5" />
                             Book / Info
                           </Badge>
                         </a>
@@ -142,7 +155,6 @@ export function ItineraryDayCard({ day }: ItineraryDayCardProps) {
             </div>
           )}
 
-          <DayNotes dayNumber={day.dayNumber} />
         </div>
       </AccordionContent>
     </AccordionItem>

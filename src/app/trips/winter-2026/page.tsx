@@ -6,8 +6,7 @@ import {
   travelGuide,
 } from "@/lib/winter-data";
 import { TravelGuide } from "@/components/features/travel-guide";
-import { ItineraryDayCard } from "@/components/features/itinerary-day-card";
-import { Accordion } from "@/components/ui/accordion";
+import { ItineraryTimeline } from "@/components/features/itinerary-timeline";
 import { Badge } from "@/components/ui/badge";
 import { Plane, Calendar, Wallet, MapPin, ArrowLeft } from "lucide-react";
 
@@ -55,6 +54,23 @@ export default function Home() {
       </header>
 
       <main className="max-w-3xl mx-auto px-6 space-y-12 -mt-4 relative z-10">
+        {/* Itinerary Section */}
+        <section className="space-y-6">
+          <div className="flex items-center justify-between">
+            <h2 className="text-2xl font-bold tracking-tight">
+              Daily Itinerary
+            </h2>
+            <span className="text-sm text-muted-foreground">
+              {itineraryData.length} Days
+            </span>
+          </div>
+
+          <ItineraryTimeline
+            days={itineraryData}
+            tripYear={new Date(tripDetails.startDate).getFullYear()}
+          />
+        </section>
+
         {/* Accommodations Section */}
         <section className="space-y-4">
           <h2 className="text-2xl font-bold tracking-tight">Accommodations</h2>
@@ -82,24 +98,6 @@ export default function Home() {
               </a>
             ))}
           </div>
-        </section>
-
-        {/* Itinerary Section */}
-        <section className="space-y-6">
-          <div className="flex items-center justify-between">
-            <h2 className="text-2xl font-bold tracking-tight">
-              Daily Itinerary
-            </h2>
-            <span className="text-sm text-muted-foreground">
-              {itineraryData.length} Days
-            </span>
-          </div>
-
-          <Accordion type="single" collapsible className="w-full">
-            {itineraryData.map((day) => (
-              <ItineraryDayCard key={day.dayNumber} day={day} />
-            ))}
-          </Accordion>
         </section>
 
         {/* Travel Guide Section */}
