@@ -26,15 +26,6 @@ export const tripsData: TripsByYear[] = [
         image: "/images/winter.png",
         status: "upcoming",
       },
-      {
-        id: "hk-2026",
-        title: "Hong Kong Trip",
-        slug: "hk-2026",
-        dates: "Apr 2 – Apr 7",
-        destination: "Hong Kong",
-        image: "/images/hk.png",
-        status: "upcoming",
-      },
     ],
   },
 ];
