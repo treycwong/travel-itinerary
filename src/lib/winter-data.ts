@@ -891,7 +891,14 @@ export const itineraryData: ItineraryDay[] = [
         tags: ["Food"],
       },
       {
-        time: "9:30 AM",
+        time: "9:05 AM",
+        description:
+          "On the way to Hundertwasser, drop by Jonas Reindl Coffee Roasters to buy a bag of coffee beans to take home (and a quick flat white). Open Sundays from 9 AM. ~10 min walk on to Hundertwasser House.",
+        location: "Jonas Reindl Coffee Roasters, Landstraßer Hauptstraße 21, 1030 Wien",
+        tags: ["Food"],
+      },
+      {
+        time: "9:40 AM",
         description: "Hundertwasser House (exterior) and Hundertwasser Village. Quiet this early.",
         location: "Hundertwasserhaus",
         tags: ["Free"],
@@ -913,6 +920,13 @@ export const itineraryData: ItineraryDay[] = [
           "Last coffee & cake: Café Demel (Kaiserschmarrn, Melange) or Café Landtmann.",
         location: "Café Demel",
         tags: ["Food"],
+      },
+      {
+        time: "12:30 PM",
+        description:
+          "Option instead of coffee & cake: a last Wiener Schnitzel at Kaffee Alt Wien, a classic old-town café a few minutes from Stephansplatz. Check Sunday hours before going.",
+        location: "Kaffee Alt Wien, Bäckerstraße 9, 1010 Wien",
+        tags: ["Optional", "Food"],
       },
       {
         time: "2:30 PM",
