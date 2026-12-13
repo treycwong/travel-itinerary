@@ -1031,6 +1031,30 @@ export const travelGuide: GuideSection[] = [
     ],
   },
   {
+    title: "Souvenirs to Bring Home (Vienna)",
+    items: [
+      { name: "Letterpress & paper goods", detail: "Spittelberg: hand-printed linocut cards, architectural Vienna prints, small-batch stationery. Flat and light to pack" },
+      { name: "Original Wiener Schneekugeln", detail: "Viennese snow globes, invented here by Erwin Perzy in 1900. Look for St. Stephen's or winter scenes. Liquid, so pack in checked luggage" },
+      { name: "Altwiener Christbaumschmuck", detail: "Gold-filigree and pressed-tin ornaments in 19th-century Biedermeier style" },
+      { name: "Kürbiskernöl & Marillen treats", detail: "Styrian pumpkin seed oil (look for the g.g.A. seal) or Wachau apricot jam/chocolate. Buy 100 ml bottles or pack in checked luggage" },
+      { name: "Market mug (Häferl)", detail: "Keep the dated 2026 mug instead of returning it for the €4–5 deposit. Ask for a clean, dry one" },
+      { name: "Also consider", detail: "Manner wafers & Mozartkugeln (supermarket prices, not the gift shops), a bag of Jonas Reindl beans (Dec 27), Demel's candied violets" },
+      { name: "Timing", detail: "Spittelberg is Dec 18 and Maria-Theresien-Platz Dec 18 too. Shops close Sunday Dec 20; markets stay open" },
+    ],
+  },
+  {
+    title: "Souvenirs to Bring Home (Prague)",
+    items: [
+      { name: "Blown-glass ornaments & perličky", detail: "Heirloom hand-painted baubles and UNESCO-listed glass-bead stars and snowflakes from the Krkonoše mountains. Choose stalls using wooden boxes and tissue, not plastic clamshells. Carry on, don't check" },
+      { name: "Modrotisk (blue-print) textiles", detail: "Indigo block-printed tablecloths, tea towels, aprons and pouches, another UNESCO craft. Packs flat" },
+      { name: "Wooden marionettes & toys", detail: "Hand-carved limewood marionettes (jesters, devils, folk characters) or Ore Mountains (Krušné hory) mechanical toys. Skip the plastic-faced ones" },
+      { name: "Beeswax & honey", detail: "Hand-rolled beeswax candles, propolis lip balm, Czech forest honey or a bottle of medovina (honey mead). Liquids in checked luggage" },
+      { name: "Štramberské uši & perníčky", detail: "Cone-shaped honey-anise gingerbread \"ears\" and iced folk gingerbread hearts. Pack in a tin in your carry-on" },
+      { name: "Also consider", detail: "A small bottle of Becherovka (herbal liqueur), Czech wafer tubes (Kolonáda spa wafers) from any supermarket, and books from Shakespeare and Sons" },
+      { name: "Timing", detail: "Do your souvenir shopping Dec 23 or by 2 PM on Dec 24, when the Old Town Square craft stalls close. Shops stay shut Dec 25–26" },
+    ],
+  },
+  {
     title: "Cafés & Food (Vienna)",
     items: [
       { name: "Café Museum", detail: "Historic café, breakfast reserved Dec 19" },
