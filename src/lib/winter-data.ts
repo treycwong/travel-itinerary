@@ -168,6 +168,14 @@ export const itineraryData: ItineraryDay[] = [
         tags: ["Free"],
       },
       {
+        time: "2:30 PM",
+        description:
+          "Option: Austrian National Library State Hall (Prunksaal) on Josefsplatz, at the end of your Hofburg walk. A soaring Baroque library hall with frescoed dome and 200,000 old volumes. ~45 min. Show your Vienna City Card for a reduced ticket. If you go, start the Albertina ~3:15 instead; it's open late on Fridays.",
+        location: "Prunksaal, Austrian National Library, Josefsplatz 1, 1010 Wien",
+        url: "https://www.onb.ac.at/en/museums/state-hall",
+        tags: ["Optional", "City Card", "Not Booked"],
+      },
+      {
         time: "2:45 PM",
         description:
           "Albertina: Monet to Picasso, plus the Habsburg State Rooms. Open late on Fridays, so no rush. Allow ~2 hours.",
