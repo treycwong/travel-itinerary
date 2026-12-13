@@ -829,13 +829,13 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "6:35 PM",
-        description: "Walk from Wenceslas Square through Old Town to the Klementinum (~15 min). Be there by 6:45 for seating.",
+        description: "Walk from Wenceslas Square through Old Town to the Klementinum (~15 min). Arrive by 6:45 when the doors open.",
         tags: ["Transport"],
       },
       {
         time: "7:00 PM",
         description:
-          "Christmas Classical Concert in the Baroque Mirror Chapel, Klementinum (7–8 PM). 1 adult, Category C (rows 13–17), English booklet. Reserved for RM 152.91; your card is charged on Dec 22. Have the ticket ready.",
+          "Christmas Classical Concert in the Baroque Mirror Chapel, Klementinum (7–8 PM). Doors open at 6:45 PM, 15 min before the start. 1 adult, Category C (rows 13–17), English booklet. Reserved for RM 152.91; your card is charged on Dec 22. Have the ticket ready.",
         location: "Mirror Chapel, Klementinum, Mariánské náměstí, Praha",
         tags: ["Booked"],
       },
