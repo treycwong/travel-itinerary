@@ -252,6 +252,13 @@ export const itineraryData: ItineraryDay[] = [
         tags: ["Food"],
       },
       {
+        time: "1:45 PM",
+        description:
+          "Reminder: supermarket stop for tomorrow's Schönbrunn picnic and Monday's Hallstatt breakfast. Shops are closed on Sunday. Quick Billa/Spar stop near Schwedenplatz on the way to Stadtpark. Buy: Semmeln or Kornspitz rolls · sliced Extrawurst or Emmentaler · a tub of Liptauer (paprika cheese spread) · a Brezel · mandarins or apples · Manner wafers · water or Almdudler. Plus breakfast for Monday: a pastry or roll and a drink.",
+        location: "Billa, Schwedenplatz, Wien",
+        tags: ["Food"],
+      },
+      {
         time: "2:00 PM",
         description:
           "Stadtpark: golden Johann Strauss Monument. Beethoven statue on Beethovenplatz at the park's south edge.",
@@ -296,7 +303,6 @@ export const itineraryData: ItineraryDay[] = [
     ],
     tips: [
       "The whole day flows west → east → back south with no backtracking. Every stop is walkable.",
-      "Buy tomorrow's picnic today. Austrian supermarkets are closed on Sundays. At Billa/Spar get: Semmeln or Kornspitz rolls, sliced Extrawurst or Emmentaler, a tub of Liptauer spread, a Brezel, a couple of mandarins/apples, Manner wafers, and water or Almdudler. Also grab Monday's Hallstatt breakfast.",
     ],
   },
   {
@@ -336,8 +342,15 @@ export const itineraryData: ItineraryDay[] = [
         tags: ["Not Booked"],
       },
       {
-        time: "1:15 PM",
-        description: "Lunch at Aufzug Café. Mostly coffee drinks, so pair with something filling.",
+        time: "12:45 PM",
+        description:
+          "Picnic lunch: your Saturday rolls, Extrawurst or cheese and Liptauer on a bench in the Schönbrunn gardens. Add one hot snack from the Schönbrunn Christmas market if you like (Käsekrainer or Lángos). Palace cafés are pricey. Forgot to shop? The Spar/Billa inside Wien Hauptbahnhof and Westbahnhof stations are open on Sundays.",
+        location: "Schönbrunn Palace Gardens",
+        tags: ["Food"],
+      },
+      {
+        time: "1:30 PM",
+        description: "Coffee and Apfelstrudel at Aufzug Café.",
         location: "Aufzug Café",
         tags: ["Food"],
       },
@@ -366,7 +379,6 @@ export const itineraryData: ItineraryDay[] = [
       },
     ],
     tips: [
-      "Packed lunch: eat your Saturday picnic rolls on a bench in the Schönbrunn gardens after the Palm House. Then have coffee and Apfelstrudel at Aufzug Café. Palace-area cafés are pricey. Top up with one hot snack (Käsekrainer or Lángos) from the Schönbrunn market. Forgot to shop? The Spar/Billa inside Wien Hauptbahnhof and Westbahnhof stations are open on Sundays.",
       "Optional free concert: candlelit Advent music at the Augustinerkirche (by the Albertina), 5 PM. After the Belvedere, take tram D to the Opera by ~4:45. Alternative: choir concert at Peterskirche at 3 PM (would cut the Belvedere short). Check dates on the church websites.",
     ],
   },
@@ -1005,6 +1017,17 @@ export const travelGuide: GuideSection[] = [
       { name: "Kartoffelpuffer", detail: "Crispy potato pancakes" },
       { name: "Maroni & Schaumbecher", detail: "Roasted chestnuts; chocolate marshmallow cones" },
       { name: "Glühwein & Punsch", detail: "Mug deposit is refundable, or keep the mug" },
+    ],
+  },
+  {
+    title: "Christmas Market Food (Prague)",
+    items: [
+      { name: "Pražská šunka", detail: "Prague ham roasted on a spit, sliced and sold by weight with bread & mustard. Check the price per 100 g before ordering" },
+      { name: "Klobása", detail: "Grilled Czech sausage with mustard and a slice of rye bread" },
+      { name: "Bramboráky", detail: "Crispy garlic-and-marjoram potato pancakes" },
+      { name: "Trdelník", detail: "Sugar-and-cinnamon chimney cake, plain or filled" },
+      { name: "Langoš", detail: "Fried dough with garlic, ketchup & cheese" },
+      { name: "Svařák & medovina", detail: "Mulled wine and warm honey mead; hot apple cider (jablečný punč) if you want it alcohol-free" },
     ],
   },
   {
