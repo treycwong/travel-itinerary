@@ -61,7 +61,7 @@ export const tripDetails = {
   title: "11-Day Winter Trip: Vienna & Prague",
   dates: "December 17 – December 27, 2026",
   budget: "RM 12,000",
-  flight: "Emirates (Arrival in VIE 12:15 PM | Departure from VIE 9:45 PM)",
+  flight: "Emirates (Arrival in VIE 12:15 PM | Departure from VIE 9:40 PM)",
   startDate: "2026-12-17T12:15:00+01:00",
 };
 

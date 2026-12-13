@@ -2,7 +2,7 @@
 
 **Dates:** December 17 – December 27, 2026  
 **Total Estimated Budget:** RM 12,000  
-**Flight:** Emirates (Arrival in VIE 12:15 PM | Departure from VIE 9:45 PM)
+**Flight:** Emirates (Arrival in VIE 12:15 PM | Departure from VIE 9:40 PM)
 
 ---
 
@@ -75,4 +75,4 @@
 
 - **Morning/Afternoon:** Store luggage at the hostel or train station. Use this free time to visit the Albertina Museum for world-class graphic arts or do some final shopping.
 - **6:30 PM:** Head to Vienna International Airport (VIE).
-- **9:45 PM:** Flight departs for Kuala Lumpur.
+- **9:40 PM:** Flight departs for Kuala Lumpur.
