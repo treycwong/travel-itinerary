@@ -988,24 +988,29 @@ export const itineraryData: ItineraryDay[] = [
 
 export const travelGuide: GuideSection[] = [
   {
-    title: "Getting Around Prague",
+    title: "Cafés & Food (Vienna)",
     items: [
-      {
-        name: "PID Lítačka app",
-        detail:
-          "Cheapest fares, store tickets in advance, live departures. A ticket is valid 1 minute after you tap Activate, so do it before boarding.",
-      },
-      {
-        name: "Contactless backup",
-        detail:
-          "Every tram has an orange tap terminal by the middle doors. Valid immediately, no app or Wi-Fi needed.",
-      },
-      {
-        name: "Luggage ticket",
-        detail:
-          "Suitcase over 25 × 45 × 70 cm needs a 23 CZK luggage ticket. Needed on Dec 22 and Dec 26.",
-      },
-      { name: "Money", detail: "50 CZK ≈ RM 9.20 · 100 CZK ≈ RM 18.40" },
+      { name: "Café Museum", detail: "Historic café, breakfast reserved Dec 19" },
+      { name: "Café Central", detail: "Stunning architecture, long queue" },
+      { name: "Café Demel", detail: "Wiener Melange & Kaiserschmarrn" },
+      { name: "Aufzug Café", detail: "Vintage, Apfelstrudel" },
+      { name: "Kaffee Alt Wien", detail: "Schnitzel" },
+      { name: "Café Landtmann" },
+      { name: "Phil" },
+      { name: "GOTA Coffee Experts", detail: "Filter coffee" },
+      { name: "Jonas Reindl Coffee Roasters", detail: "Filter coffee" },
+    ],
+  },
+  {
+    title: "Cafés & Food (Prague)",
+    items: [
+      { name: "Café Louvre" },
+      { name: "Café Slavia" },
+      { name: "The Miners Coffee Old Town" },
+      { name: "Grounds Coffee – L4" },
+      { name: "Kafe DAMU" },
+      { name: "Pivovar Národní · Havelská Koruna · Lokal", detail: "Local restaurants" },
+      { name: "U Glaubiců", detail: "Good & cheap, Malá Strana" },
     ],
   },
   {
@@ -1073,29 +1078,24 @@ export const travelGuide: GuideSection[] = [
     ],
   },
   {
-    title: "Cafés & Food (Vienna)",
+    title: "Getting Around Prague",
     items: [
-      { name: "Café Museum", detail: "Historic café, breakfast reserved Dec 19" },
-      { name: "Café Central", detail: "Stunning architecture, long queue" },
-      { name: "Café Demel", detail: "Wiener Melange & Kaiserschmarrn" },
-      { name: "Aufzug Café", detail: "Vintage, Apfelstrudel" },
-      { name: "Kaffee Alt Wien", detail: "Schnitzel" },
-      { name: "Café Landtmann" },
-      { name: "Phil" },
-      { name: "GOTA Coffee Experts", detail: "Filter coffee" },
-      { name: "Jonas Reindl Coffee Roasters", detail: "Filter coffee" },
-    ],
-  },
-  {
-    title: "Cafés & Food (Prague)",
-    items: [
-      { name: "Café Louvre" },
-      { name: "Café Slavia" },
-      { name: "The Miners Coffee Old Town" },
-      { name: "Grounds Coffee – L4" },
-      { name: "Kafe DAMU" },
-      { name: "Pivovar Národní · Havelská Koruna · Lokal", detail: "Local restaurants" },
-      { name: "U Glaubiců", detail: "Good & cheap, Malá Strana" },
+      {
+        name: "PID Lítačka app",
+        detail:
+          "Cheapest fares, store tickets in advance, live departures. A ticket is valid 1 minute after you tap Activate, so do it before boarding.",
+      },
+      {
+        name: "Contactless backup",
+        detail:
+          "Every tram has an orange tap terminal by the middle doors. Valid immediately, no app or Wi-Fi needed.",
+      },
+      {
+        name: "Luggage ticket",
+        detail:
+          "Suitcase over 25 × 45 × 70 cm needs a 23 CZK luggage ticket. Needed on Dec 22 and Dec 26.",
+      },
+      { name: "Money", detail: "50 CZK ≈ RM 9.20 · 100 CZK ≈ RM 18.40" },
     ],
   },
   {
