@@ -296,7 +296,7 @@ export const itineraryData: ItineraryDay[] = [
     ],
     tips: [
       "The whole day flows west → east → back south with no backtracking. Every stop is walkable.",
-      "Buy Sunday's snacks today. Austrian supermarkets are closed on Sundays.",
+      "Buy tomorrow's picnic today. Austrian supermarkets are closed on Sundays. At Billa/Spar get: Semmeln or Kornspitz rolls, sliced Extrawurst or Emmentaler, a tub of Liptauer spread, a Brezel, a couple of mandarins/apples, Manner wafers, and water or Almdudler. Also grab Monday's Hallstatt breakfast.",
     ],
   },
   {
@@ -366,6 +366,7 @@ export const itineraryData: ItineraryDay[] = [
       },
     ],
     tips: [
+      "Packed lunch: eat your Saturday picnic rolls on a bench in the Schönbrunn gardens after the Palm House. Then have coffee and Apfelstrudel at Aufzug Café. Palace-area cafés are pricey. Top up with one hot snack (Käsekrainer or Lángos) from the Schönbrunn market. Forgot to shop? The Spar/Billa inside Wien Hauptbahnhof and Westbahnhof stations are open on Sundays.",
       "Optional free concert: candlelit Advent music at the Augustinerkirche (by the Albertina), 5 PM. After the Belvedere, take tram D to the Opera by ~4:45. Alternative: choir concert at Peterskirche at 3 PM (would cut the Belvedere short). Check dates on the church websites.",
     ],
   },
@@ -654,7 +655,7 @@ export const itineraryData: ItineraryDay[] = [
       {
         time: "11:00 AM",
         description:
-          "Chlebíčky lunch at Sisters (Dlouhá 39, 5 min from Josefov): modern takes on Czech open-faced sandwiches. Pick 3–4 with a soup. Christmas Eve hours may be short, so get there before noon. Backup: Sisters ve Spálené near the Kafka head on Dec 23.",
+          "Chlebíčky lunch at Sisters (Dlouhá 39, 5 min from Josefov): modern takes on Czech open-faced sandwiches. Pick 3–4 with a soup. Christmas Eve hours may be short, so get there before noon. Backup: Sisters ve Spálené near the Kafka head on Dec 23. Buy 4–6 extra chlebíčky to take away (keep them in the hostel fridge) for tomorrow's Christmas breakfast and castle lunch.",
         location: "Sisters bistro, Dlouhá 39, Praha",
         tags: ["Food"],
       },
@@ -797,7 +798,8 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "2:00 PM",
-        description: "Late lunch near the castle.",
+        description:
+          "Packed lunch: the chlebíčky from Sisters plus snacks, eaten on a bench in the castle gardens or by the Old Castle Stairs view. Castle cafés are pricey and many places are shut on Christmas Day. Warm up with a coffee or svařák from a castle kiosk if one is open. Save your appetite for Kantýna tonight.",
         tags: ["Food"],
       },
       {
@@ -823,7 +825,7 @@ export const itineraryData: ItineraryDay[] = [
       {
         time: "6:00 PM",
         description:
-          "Walk down Wenceslas Square to the Christmas market. Dinner at the stalls under the lights. Duck into the Lucerna Passage (off the square, Štěpánská/Vodičkova) for David Černý #5: St. Wenceslas riding an upside-down dead horse.",
+          "Walk down Wenceslas Square to the Christmas market. Dinner at the stalls under the lights. Option: instead, eat at Kantýna (Politických vězňů 5, 3 min from the National Museum), the butcher-shop canteen: pick steak tartare, schnitzel or roast meats at the counter, priced by weight, plus a beer. Leave the museum ~5:40, eat 5:45–6:25, then walk down through the market to the concert. Check its Christmas Day hours. Either way, duck into the Lucerna Passage (off the square, Štěpánská/Vodičkova) for David Černý #5: St. Wenceslas riding an upside-down dead horse.",
         location: "Wenceslas Square",
         tags: ["Food"],
       },
