@@ -237,7 +237,14 @@ export const itineraryData: ItineraryDay[] = [
         location: "Gramola, Graben",
       },
       {
-        time: "11:45 AM",
+        time: "11:35 AM",
+        description:
+          "Weihnachtsmarkt Am Hof (5 min walk west of St. Peter's): a small, more local market on one of Vienna's oldest squares, known for crafts and antiques. Get a Glühwein or Punsch (≈ €5–7) and keep the mug as your souvenir instead of returning it for the deposit. Ask for a clean, dry one. Check its opening time; some stalls start late morning.",
+        location: "Weihnachtsmarkt Am Hof, 1010 Wien",
+        tags: ["Food"],
+      },
+      {
+        time: "12:05 PM",
         description:
           "Mozarthaus Vienna, Mozart's apartment, directly behind the cathedral. Allow ~1 hour.",
         location: "Mozarthaus Vienna",
@@ -245,21 +252,21 @@ export const itineraryData: ItineraryDay[] = [
         tags: ["Vienna Pass"],
       },
       {
-        time: "12:50 PM",
+        time: "1:05 PM",
         description:
           "Down to the Danube Canal (8 min). Lunch / coffee: Fenster Café (Griechengasse) or cross the bridge to The Coffee Praterstraße.",
         location: "Danube Canal",
         tags: ["Food"],
       },
       {
-        time: "1:45 PM",
+        time: "1:50 PM",
         description:
           "Reminder: supermarket stop for tomorrow's Schönbrunn picnic and Monday's Hallstatt breakfast. Shops are closed on Sunday. Quick Billa/Spar stop near Schwedenplatz on the way to Stadtpark. Buy: Semmeln or Kornspitz rolls · sliced Extrawurst or Emmentaler · a tub of Liptauer (paprika cheese spread) · a Brezel · mandarins or apples · Manner wafers · water or Almdudler. Plus breakfast for Monday: a pastry or roll and a drink.",
         location: "Billa, Schwedenplatz, Wien",
         tags: ["Food"],
       },
       {
-        time: "2:00 PM",
+        time: "2:05 PM",
         description:
           "Stadtpark: golden Johann Strauss Monument. Beethoven statue on Beethovenplatz at the park's south edge.",
         location: "Stadtpark",
