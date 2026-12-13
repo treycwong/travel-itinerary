@@ -820,9 +820,21 @@ export const itineraryData: ItineraryDay[] = [
         tags: ["Food"],
       },
       {
-        time: "8:00 PM",
+        time: "6:35 PM",
+        description: "Walk from Wenceslas Square through Old Town to the Klementinum (~15 min). Be there by 6:45 for seating.",
+        tags: ["Transport"],
+      },
+      {
+        time: "7:00 PM",
         description:
-          "Pilsner Urquell at U Pinkasů (since 1843), the first pub in Prague to pour it, at the bottom of Wenceslas Square. Christmas Day hours may be shorter, so check before going.",
+          "Christmas Classical Concert in the Baroque Mirror Chapel, Klementinum (7–8 PM). 1 adult, Category C (rows 13–17), English booklet. Reserved for RM 152.91; your card is charged on Dec 22. Have the ticket ready.",
+        location: "Mirror Chapel, Klementinum, Mariánské náměstí, Praha",
+        tags: ["Booked"],
+      },
+      {
+        time: "8:15 PM",
+        description:
+          "Pilsner Urquell at U Pinkasů (since 1843), the first pub in Prague to pour it, at the bottom of Wenceslas Square (~12 min walk from the Klementinum). Christmas Day hours may be shorter, so check before going.",
         location: "U Pinkasů, Jungmannovo náměstí 16, Praha",
         tags: ["Food"],
       },
