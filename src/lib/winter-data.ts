@@ -266,14 +266,13 @@ export const itineraryData: ItineraryDay[] = [
         time: "1:05 PM",
         description:
           "Down to the Danube Canal (8 min). Lunch / coffee: Fenster Café (Griechengasse) or cross the bridge to The Coffee Praterstraße.",
-        location: "Danube Canal",
+        location: "Schwedenplatz",
         tags: ["Food"],
       },
       {
         time: "1:50 PM",
         description:
-          "Reminder: supermarket stop for tomorrow's Schönbrunn picnic and Monday's Hallstatt breakfast. Shops are closed on Sunday. Quick Billa/Spar stop near Schwedenplatz on the way to Stadtpark. Buy: Semmeln or Kornspitz rolls · sliced Extrawurst or Emmentaler · a tub of Liptauer (paprika cheese spread) · a Brezel · mandarins or apples · Manner wafers · water or Almdudler. Plus breakfast for Monday: a pastry or roll and a drink.",
-        location: "Billa, Schwedenplatz, Wien",
+          "Reminder: supermarket stop for tomorrow's Schönbrunn picnic and Monday's Hallstatt breakfast. Shops are closed on Sunday. Quick stop at any Billa or Spar on the way to Stadtpark (there are several around Schwedenplatz). Buy: Semmeln or Kornspitz rolls · sliced Extrawurst or Emmentaler · a tub of Liptauer (paprika cheese spread) · a Brezel · mandarins or apples · Manner wafers · water or Almdudler. Plus breakfast for Monday: a pastry or roll and a drink.",
         tags: ["Food"],
       },
       {
