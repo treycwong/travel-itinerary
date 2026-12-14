@@ -24,7 +24,36 @@ const tagStyles: Record<ActivityTag, string> = {
   Optional: "bg-background text-muted-foreground border-dashed",
   Transport: "bg-background text-muted-foreground",
   Food: "bg-background text-muted-foreground",
+  Rest: "bg-chart-1/15 text-foreground border-chart-1/40",
 };
+
+function EffortMeter({ effort }: { effort: NonNullable<ItineraryDay["effort"]> }) {
+  return (
+    <span className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs mt-1">
+      <span
+        className="inline-flex gap-0.5"
+        role="img"
+        aria-label={`Tiredness ${effort.level} of 5`}
+      >
+        {[1, 2, 3, 4, 5].map((i) => (
+          <span
+            key={i}
+            className={cn(
+              "size-2.5 border",
+              i <= effort.level
+                ? "bg-chart-1 border-chart-1"
+                : "border-foreground/40",
+            )}
+          />
+        ))}
+      </span>
+      <span className="font-semibold text-foreground">{effort.label}</span>
+      <span className="text-muted-foreground font-normal">
+        {effort.distance} on foot{effort.note ? `, ${effort.note}` : ""}
+      </span>
+    </span>
+  );
+}
 
 export function ItineraryDayCard({ day, nextIndex = -1 }: ItineraryDayCardProps) {
   return (
@@ -52,6 +81,7 @@ export function ItineraryDayCard({ day, nextIndex = -1 }: ItineraryDayCardProps)
             <span className="text-sm text-muted-foreground font-normal">
               {day.date}
             </span>
+            {day.effort && <EffortMeter effort={day.effort} />}
           </div>
         </div>
       </AccordionTrigger>
@@ -70,6 +100,8 @@ export function ItineraryDayCard({ day, nextIndex = -1 }: ItineraryDayCardProps)
                 <div
                   className={cn(
                     "w-full md:w-[calc(50%-2.5rem)] p-4 rounded-xl border bg-background/50 backdrop-blur-sm shadow-sm transition-colors hover:bg-secondary/40",
+                    activity.tags?.includes("Rest") &&
+                      "bg-chart-1/10 border-chart-1/30",
                     index === nextIndex &&
                       "border-primary/50 ring-2 ring-primary/20 bg-primary/5",
                     nextIndex > -1 && index < nextIndex && "opacity-60",

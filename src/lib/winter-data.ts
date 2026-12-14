@@ -6,7 +6,8 @@ export type ActivityTag =
   | "Free"
   | "Optional"
   | "Transport"
-  | "Food";
+  | "Food"
+  | "Rest";
 
 export type Activity = {
   time: string;
@@ -26,7 +27,17 @@ export type ItineraryDay = {
   activities: Activity[];
   /** Planner tips shown at the bottom of the day */
   tips?: string[];
+  /** Estimated walking and tiredness for the day (1 = easy, 5 = very hard) */
+  effort?: DayEffort;
   notes?: string;
+};
+
+export type DayEffort = {
+  level: 1 | 2 | 3 | 4 | 5;
+  label: "Easy" | "Moderate" | "Hard" | "Very hard";
+  /** Approximate distance on foot, e.g. "~8 km" */
+  distance: string;
+  note?: string;
 };
 
 export type GuideSection = {
@@ -495,6 +506,7 @@ export const itineraryData: ItineraryDay[] = [
     date: "Tuesday, Dec 22",
     title: "Vienna → Prague",
     city: "Prague",
+    effort: { level: 2, label: "Moderate", distance: "~4 km", note: "plus 4 h on the bus with luggage" },
     activities: [
       {
         time: "8:30 AM",
@@ -554,6 +566,7 @@ export const itineraryData: ItineraryDay[] = [
     date: "Wednesday, Dec 23",
     title: "Charles Bridge, Petřín & Strahov Library",
     city: "Prague",
+    effort: { level: 4, label: "Hard", distance: "~10 km", note: "Petřín hill, tower stairs; on your feet 8:30 AM–8 PM" },
     activities: [
       {
         time: "8:30 AM",
@@ -653,24 +666,21 @@ export const itineraryData: ItineraryDay[] = [
         tags: ["Booked"],
       },
       {
-        time: "4:30 PM",
+        time: "4:15 PM",
         description:
-          "Christmas tree lights on Old Town Square start animating. Then walk 5 min to the Franz Kafka Bookshop: Kafka, Prague and Jewish history titles, many in English.",
+          "Walk 5 min to the Franz Kafka Bookshop: Kafka, Prague and Jewish history titles, many in English.",
         location: "Franz Kafka Bookshop, Prague",
       },
       {
-        time: "5:00 PM",
-        description: "Back on the square to watch the Astronomical Clock chime on the hour.",
-        location: "Prague Astronomical Clock",
-        tags: ["Free"],
+        time: "4:40 PM",
+        remind: "Rest at Czech Inn",
+        description:
+          "Rest at Czech Inn. Metro A from Můstek to Náměstí Míru (2 stops), then tram 22 two stops to Krymská (~20 min door to door). Feet up until 5:55 PM, then tram 22 back two stops to Náměstí Míru (or walk 10 min).",
+        location: "Czech Inn, Francouzská 240/76",
+        tags: ["Rest", "Transport"],
       },
       {
-        time: "5:40 PM",
-        description: "Metro A from Můstek to Náměstí Míru (2 stops, ~5 min).",
-        tags: ["Transport"],
-      },
-      {
-        time: "6:00 PM",
+        time: "6:15 PM",
         remind: "Náměstí Míru Christmas Market",
         description:
           "Christmas market dinner at Náměstí Míru in front of the lit-up St. Ludmila Church. A local Vinohrady market with a more varied menu than Old Town. Stalls close at 8 PM. It's also close to Czech Inn, so the ride home is short.",
@@ -684,6 +694,7 @@ export const itineraryData: ItineraryDay[] = [
       "Letná Park is in the opposite direction from Petřín. Skip it today, or swap it in instead of Petřín.",
       "Backup dinners if you'd rather sit down: Pivovar Národní, Havelská Koruna or Lokal.",
       "Bookstores: many shops close at noon on Dec 24 and stay shut Dec 25–26, so today is your bookstore day.",
+      "Rest break: the 3:30 PM tower ticket leaves no room for a midday break, so the rest comes after it. You'll see the tree lights animate and the Astronomical Clock chime tomorrow (1 PM and from 4:30 PM).",
     ],
   },
   {
@@ -691,6 +702,7 @@ export const itineraryData: ItineraryDay[] = [
     date: "Thursday, Dec 24",
     title: "Christmas Eve",
     city: "Prague",
+    effort: { level: 4, label: "Hard", distance: "~9 km", note: "out until ~10 PM; 7:15 AM start tomorrow" },
     activities: [
       {
         time: "8:15 AM",
@@ -724,29 +736,28 @@ export const itineraryData: ItineraryDay[] = [
         time: "1:00 PM",
         remind: "Old Town Square Market",
         description:
-          "Old Town Square market. Craft stalls close at 2 PM, so do souvenir shopping now.",
+          "Old Town Square market. Craft stalls close at 2 PM, so do souvenir shopping now. Catch the Astronomical Clock chiming at 1 PM.",
         location: "Old Town Square",
       },
       {
-        time: "1:45 PM",
+        time: "1:50 PM",
+        remind: "Rest at Czech Inn",
         description:
-          "Step inside St. Nicholas Church on the square: a white-and-gold Baroque interior with a huge crystal chandelier. ~15 min. Christmas Eve services may limit visiting hours. If it's closed, try again after the 4:30 PM mass or on Dec 25 evening.",
-        location: "St. Nicholas Church, Old Town Square, Praha",
-        tags: ["Free"],
+          "Rest at Czech Inn before the long evening: tomorrow's tram is at 7:15 AM. Metro A from Můstek to Náměstí Míru, then tram 22 two stops to Krymská (~20 min). Put the takeaway chlebíčky in the fridge. Leave again at 3:00 PM.",
+        location: "Czech Inn, Francouzská 240/76",
+        tags: ["Rest", "Transport"],
       },
       {
-        time: "2:15 PM",
+        time: "3:00 PM",
         description:
-          "Metro to Vyšehrad Fortress: ramparts, Vyšehrad Cemetery (Mucha, Dvořák, writer Karel Čapek), river views at sunset (~4 PM). Back to Old Town by 4:20.",
+          "Tram 22 to Náměstí Míru, Metro A to Muzeum, change to Metro C to Vyšehrad (~25 min), then a 10 min walk to the fortress. Reduced holiday service: check live departures.",
+        tags: ["Transport"],
+      },
+      {
+        time: "3:30 PM",
+        description:
+          "Vyšehrad Fortress: ramparts, Vyšehrad Cemetery (Mucha, Dvořák, writer Karel Čapek), river views at sunset (~4 PM). Check the cemetery's Christmas Eve hours. Leave by 4:45 PM: Metro C to Muzeum, A to Můstek, 5 min walk to Old Town Square. The tree lights animate hourly from 4:30 PM.",
         location: "Vyšehrad",
-        tags: ["Free"],
-      },
-      {
-        time: "4:30 PM",
-        remind: "Christmas Mass, Týn Church",
-        description:
-          "Christmas Mass at the Church of Our Lady before Týn. The tree lights on the square start animating hourly from 4:30 PM.",
-        location: "Týn Church",
         tags: ["Free"],
       },
       {
@@ -771,7 +782,8 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "12:00 AM",
-        description: "Optional: Midnight Mass at St. Vitus Cathedral or Strahov Basilica.",
+        description:
+          "Optional: Midnight Mass at St. Vitus Cathedral or Strahov Basilica. Better skipped: tomorrow's tram leaves at 7:15 AM.",
         tags: ["Optional", "Free"],
       },
     ],
@@ -779,6 +791,7 @@ export const itineraryData: ItineraryDay[] = [
       "Most restaurants close on Christmas Eve afternoon. The market food stalls are your dinner. As a backup, buy snacks and water before noon, when shops close.",
       "Prague Castle's visitor buildings are fully closed today, so the castle stays on Dec 25.",
       "Trams run a reduced holiday timetable tonight. Check live departures in the PID Lítačka app.",
+      "Rest break swaps: St. Nicholas Church on the square moves to Dec 25 evening, and the 4:30 PM Týn Church mass is dropped. The 9 PM open-air mass is still on.",
     ],
   },
   {
@@ -786,6 +799,7 @@ export const itineraryData: ItineraryDay[] = [
     date: "Friday, Dec 25",
     title: "Christmas Day: Petřín Sunrise & Prague Castle",
     city: "Prague",
+    effort: { level: 5, label: "Very hard", distance: "~10 km", note: "150 m climb, 5 h standing in the castle; out 7:15 AM–9 PM" },
     activities: [
       {
         time: "7:15 AM",
@@ -857,23 +871,26 @@ export const itineraryData: ItineraryDay[] = [
       {
         time: "2:00 PM",
         description:
-          "Packed lunch: the chlebíčky from Sisters plus snacks, eaten on a bench in the castle gardens or by the Old Castle Stairs view. Castle cafés are pricey and many places are shut on Christmas Day. Warm up with a coffee or svařák from a castle kiosk if one is open. Save your appetite for Kantýna tonight.",
-        tags: ["Food"],
-      },
-      {
-        time: "3:30 PM",
-        description:
-          "Eastern terrace overlook by the Old Castle Stairs as the sun sets, looking over Malá Strana and Old Town. Castle buildings close at 4 PM.",
+          "Eastern terrace overlook by the Old Castle Stairs in daylight, looking over Malá Strana and Old Town. Then walk down the stairs to Malostranská.",
         location: "Old Castle Stairs",
         tags: ["Free"],
       },
       {
-        time: "4:00 PM",
-        description: "Down the Old Castle Stairs to Malostranská, then Metro A direct to Muzeum (~10 min).",
+        time: "2:40 PM",
+        remind: "Rest at Czech Inn",
+        description:
+          "Rest at Czech Inn with your packed lunch (the chlebíčky from Sisters) — almost everything is shut on Christmas Day. Metro A from Malostranská to Náměstí Míru, then tram 22 two stops to Krymská (~25 min, covered by the 72 h pass). Leave again at 3:50 PM.",
+        location: "Czech Inn, Francouzská 240/76",
+        tags: ["Rest", "Food"],
+      },
+      {
+        time: "3:50 PM",
+        description:
+          "Tram 22 from Krymská to Náměstí Míru, then walk 8 min to the National Museum. Your 72 h pass still covers this ride (it expires ~5:20 PM). Sunday holiday timetable: check live departures.",
         tags: ["Transport"],
       },
       {
-        time: "4:30 PM",
+        time: "4:15 PM",
         remind: "National Museum",
         description:
           "National Museum (open 10 AM–6 PM today). Focus on the special exhibition \"The Jewish Museum in Prague: 120 Years\", then the grand staircase and the domed Pantheon hall. If time allows, see the Kinsky Library maps & old travel guides exhibition. Basic ticket 360 CZK. Walk in, or buy online / at the ticket machine to skip the box office.",
@@ -914,6 +931,8 @@ export const itineraryData: ItineraryDay[] = [
       "Reordered so you pick up the ticket before noon. That avoids the post-guard-change rush and backtracking from the 1st courtyard.",
       "St. Vitus opened only 1:00–3:30 PM on Christmas Day last year, so it's slotted at 1 PM. Check hrad.cz closer to the date.",
       "Your 72 h pass expires ~5:20 PM today. Buy single tickets in the PID Lítačka app after that.",
+      "Rest break swaps: the castle sunset (3:30 PM) is traded for a midday rest; you still have the sunrise and the daylight view from the Old Castle Stairs.",
+      "St. Nicholas Church on Old Town Square (moved from Dec 24): look in after the concert if it's open, 5 min from the Klementinum.",
     ],
   },
   {
@@ -921,6 +940,7 @@ export const itineraryData: ItineraryDay[] = [
     date: "Saturday, Dec 26",
     title: "Prague → Vienna",
     city: "Vienna",
+    effort: { level: 2, label: "Moderate", distance: "~3 km", note: "plus 4 h on the bus with luggage" },
     activities: [
       {
         time: "8:30 AM",
