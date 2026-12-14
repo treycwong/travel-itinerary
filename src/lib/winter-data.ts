@@ -14,6 +14,8 @@ export type Activity = {
   location?: string;
   url?: string;
   tags?: ActivityTag[];
+  /** Include in the Calendar / Apple Watch reminder feed, with this short title */
+  remind?: string;
 };
 
 export type ItineraryDay = {
@@ -80,6 +82,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "1:15 PM",
+        remind: "CAT Bus to city",
         description:
           "CAT Bus from the airport's CAT Bus Station to the city centre. This is the first leg of your round-trip ticket, so show the Klook QR voucher. Then continue by U-Bahn to Kettenbrückengasse. Your 7-day Vienna City Card starts today and covers unlimited public transport.",
         location: "Vienna Airport CAT Bus Station",
@@ -94,6 +97,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "3:00 PM",
+        remind: "MuseumsQuartier",
         description:
           "MuseumsQuartier (12 min walk). Pick ONE for ~90 min on day one: mumok (modern art, 20% off with City Card, €14.40) or the Leopold Museum (Schiele & Klimt).",
         location: "MuseumsQuartier",
@@ -109,6 +113,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "5:00 PM",
+        remind: "Rathausplatz Christmas Market",
         description:
           "Rathausplatz Christmas Market under the lit-up City Hall. Make it dinner: a Käsekrainer, Lángos and your first Glühwein.",
         location: "Rathausplatz",
@@ -140,6 +145,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "10:00 AM",
+        remind: "Kunsthistorisches Museum",
         description:
           "Kunsthistorisches Museum at opening. Head straight to the Bruegel room and the Picture Gallery before the crowds. Allow 2.5 hours.",
         location: "Kunsthistorisches Museum",
@@ -177,6 +183,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "2:45 PM",
+        remind: "Albertina",
         description:
           "Albertina: Monet to Picasso, plus the Habsburg State Rooms. Open late on Fridays, so no rush. Allow ~2 hours.",
         location: "Albertina",
@@ -185,6 +192,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "5:00 PM",
+        remind: "Maria-Theresien-Platz Market",
         description:
           "Walk back to Weihnachtsdorf Maria-Theresien-Platz (10 min), between the two museum facades lit up at night.",
         location: "Maria-Theresien-Platz",
@@ -192,6 +200,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "6:15 PM",
+        remind: "Spittelberg Market",
         description:
           "Spittelberg Christmas Market (7 min walk). Narrow Biedermeier lanes and crafts. Dinner here.",
         location: "Spittelberg",
@@ -238,6 +247,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "11:35 AM",
+        remind: "Am Hof Market (get the mug)",
         description:
           "Weihnachtsmarkt Am Hof (5 min walk west of St. Peter's): a small, more local market on one of Vienna's oldest squares, known for crafts and antiques. Get a Glühwein or Punsch (≈ €5–7) and keep the mug as your souvenir instead of returning it for the deposit. Ask for a clean, dry one. Check its opening time; some stalls start late morning.",
         location: "Weihnachtsmarkt Am Hof, 1010 Wien",
@@ -245,6 +255,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "12:05 PM",
+        remind: "Mozarthaus",
         description:
           "Mozarthaus Vienna, Mozart's apartment, directly behind the cathedral. Allow ~1 hour.",
         location: "Mozarthaus Vienna",
@@ -274,6 +285,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "2:45 PM",
+        remind: "MAK",
         description:
           "MAK, Museum of Applied Arts (across the Ring from Stadtpark). Closes 6 PM. Allow ~90 min. 20% off with City Card (€15).",
         location: "MAK",
@@ -290,6 +302,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "5:30 PM",
+        remind: "Art Advent Market, Karlsplatz",
         description:
           "ART ADVENT Christmas Market on Karlsplatz + Brahms Monument in Resselpark. Early market dinner here.",
         location: "Karlsplatz",
@@ -302,6 +315,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "8:00 PM",
+        remind: "Musikverein concert",
         description: "Camerata Clasica: Haydn, Mozart, Vivaldi (8–10 PM).",
         location: "Musikverein",
         url: "https://musikverein.at/konzert/?id=000e0b36",
@@ -337,6 +351,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "10:45 AM",
+        remind: "Schönbrunn Palace tour",
         description: "Schönbrunn Palace tour (~60 min).",
         location: "Schönbrunn Palace",
         url: "https://www.schoenbrunn.at/en/",
@@ -368,6 +383,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "3:00 PM",
+        remind: "Upper Belvedere",
         description:
           "Upper Belvedere: Klimt's The Kiss. Bag storage €2. Allow ~2 hours.",
         location: "Upper Belvedere",
@@ -376,6 +392,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "5:00 PM",
+        remind: "Belvedere Christmas Market",
         description: "Belvedere Christmas market in front of the palace, lit up after dark.",
         location: "Belvedere",
         tags: ["Food"],
@@ -405,6 +422,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "7:00 AM",
+        remind: "Hallstatt bus – State Opera (departs 7:15)",
         description:
           "Be at the Vienna State Opera meeting point. Klook asks you to arrive 15 min before departure.",
         location: "Wiener Staatsoper",
@@ -498,6 +516,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "1:00 PM",
+        remind: "FlixBus 260 to Prague · seat 17A",
         description:
           "FlixBus 260 (towards Berlin Alexanderplatz), seat 17A, platform B3+4 / A4. Vienna Central Station → Prague Main Station, arriving 5:20 PM. Be at the platform by 12:45.",
         location: "Südtiroler Platz 10, 1040 Wien",
@@ -614,6 +633,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "1:45 PM",
+        remind: "Strahov Library",
         description:
           "Walk 10 min along the ridge to Strahov Monastery. Strahov Library: Theological and Philosophical Halls. Buy tickets at the door; no time slot needed. ~45 min. Quick look from the Strahov viewpoint on the way out.",
         location: "Strahov Library",
@@ -627,6 +647,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "3:30 PM",
+        remind: "Old Town Hall Tower",
         description:
           "Old Town Hall Tower & Astronomical Clock (Klook general ticket, Dec 23). Show your voucher at the \"priority\" checkout, then go to the 3rd floor of the tower. Rooftops and castle in daylight, then sunset (~4 PM) as the market lights come on. No re-entry.",
         location: "Old Town Hall Tower",
@@ -651,6 +672,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "6:00 PM",
+        remind: "Náměstí Míru Christmas Market",
         description:
           "Christmas market dinner at Náměstí Míru in front of the lit-up St. Ludmila Church. A local Vinohrady market with a more varied menu than Old Town. Stalls close at 8 PM. It's also close to Czech Inn, so the ride home is short.",
         location: "Náměstí Míru Christmas Market",
@@ -701,6 +723,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "1:00 PM",
+        remind: "Old Town Square Market",
         description:
           "Old Town Square market. Craft stalls close at 2 PM, so do souvenir shopping now.",
         location: "Old Town Square",
@@ -721,6 +744,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "4:30 PM",
+        remind: "Christmas Mass, Týn Church",
         description:
           "Christmas Mass at the Church of Our Lady before Týn. The tree lights on the square start animating hourly from 4:30 PM.",
         location: "Týn Church",
@@ -728,6 +752,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "6:00 PM",
+        remind: "Old Town Square market dinner",
         description:
           "Christmas market dinner on Old Town Square. Craft stalls are shut, but the food & drink stalls stay open until 10 PM. Try Prague ham carved off the spit, klobása sausage, potato pancakes (bramboráky) and trdelník, with a svařák (mulled wine) or hot apple cider under the tree.",
         location: "Old Town Square",
@@ -796,6 +821,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "10:30 AM",
+        remind: "Prague Castle ticket pickup",
         description:
           "Pick up your ticket at the 3rd courtyard next to St. Vitus. Look for the guide with the blue & white umbrella. Pickup window 10:00–12:00.",
         location: "Prague Castle, 3rd courtyard",
@@ -849,6 +875,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "4:30 PM",
+        remind: "National Museum",
         description:
           "National Museum (open 10 AM–6 PM today). Focus on the special exhibition \"The Jewish Museum in Prague: 120 Years\", then the grand staircase and the domed Pantheon hall. If time allows, see the Kinsky Library maps & old travel guides exhibition. Basic ticket 360 CZK. Walk in, or buy online / at the ticket machine to skip the box office.",
         location: "National Museum, Václavské náměstí 68, Praha",
@@ -857,6 +884,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "6:00 PM",
+        remind: "Wenceslas Square Market",
         description:
           "Walk down Wenceslas Square to the Christmas market. Dinner at the stalls under the lights. Option: instead, eat at Kantýna (Politických vězňů 5, 3 min from the National Museum), the butcher-shop canteen: pick steak tartare, schnitzel or roast meats at the counter, priced by weight, plus a beer. Leave the museum ~5:40, eat 5:45–6:25, then walk down through the market to the concert. Check its Christmas Day hours. Either way, duck into the Lucerna Passage (off the square, Štěpánská/Vodičkova) for David Černý #5: St. Wenceslas riding an upside-down dead horse.",
         location: "Wenceslas Square",
@@ -869,6 +897,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "7:00 PM",
+        remind: "Mirror Chapel concert",
         description:
           "Christmas Classical Concert in the Baroque Mirror Chapel, Klementinum (7–8 PM). Doors open at 6:45 PM, 15 min before the start. 1 adult, Category C (rows 13–17), English booklet. Reserved for RM 152.91; your card is charged on Dec 22. Have the ticket ready.",
         location: "Mirror Chapel, Klementinum, Mariánské náměstí, Praha",
@@ -912,6 +941,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "11:35 AM",
+        remind: "FlixBus 060 to Vienna · seat 20A",
         description:
           "FlixBus 060 (towards Vienna Erdberg VIB), seat 20A. Prague Main Station (Opletalova Street stop) → Vienna Erdberg, arriving 3:45 PM.",
         location: "Opletalova 1683/41, 110 00 Praha",
@@ -965,6 +995,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "10:00 AM",
+        remind: "Kunst Haus Wien",
         description: "Kunst Haus Wien – Museum Hundertwasser (5 min walk). ~90 min.",
         location: "Kunst Haus Wien",
         url: "https://www.kunsthauswien.com/en/",
@@ -999,6 +1030,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "4:30 PM",
+        remind: "CAT Bus to airport",
         description:
           "Depart for the airport on the CAT Bus. This is the return leg of your round-trip ticket, so show the same Klook QR voucher.",
         tags: ["Booked", "Transport"],

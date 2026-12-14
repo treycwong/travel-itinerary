@@ -3,7 +3,7 @@ import { parseActivityMinutes, parseDayDate } from "@/lib/trip-time";
 
 /** Minutes before each stop that the Calendar alert fires. */
 const ALERT_MINUTES = 10;
-const DEFAULT_DURATION_MIN = 30;
+const DEFAULT_DURATION_MIN = 90;
 const MAX_DURATION_MIN = 180;
 
 // Europe/Vienna (Vienna & Prague share it), so times stay right whatever
@@ -113,7 +113,9 @@ export function buildItineraryCalendar(
       .filter((x): x is { activity: Activity; index: number; minutes: number } => x !== null)
       .filter((x) => !x.activity.tags?.includes("Optional"));
 
+    // Duration runs until the next stop in the full plan; only key stops get events.
     timed.forEach(({ activity, index, minutes }, i) => {
+      if (!activity.remind) return;
       const next = timed[i + 1];
       const gap = next ? next.minutes - minutes : DEFAULT_DURATION_MIN;
       const duration = Math.min(
@@ -130,13 +132,13 @@ export function buildItineraryCalendar(
         `DTSTAMP:${dtstamp}`,
         `DTSTART;TZID=Europe/Vienna:${localStamp(tripYear, date.month, date.day, minutes)}`,
         `DTEND;TZID=Europe/Vienna:${localStamp(tripYear, date.month, date.day, minutes + duration)}`,
-        `SUMMARY:${escapeText(summaryFor(activity))}`,
+        `SUMMARY:${escapeText(activity.remind || summaryFor(activity))}`,
         `DESCRIPTION:${escapeText(descriptionParts.join("\n\n"))}`,
         ...(activity.location ? [`LOCATION:${escapeText(activity.location)}`] : []),
         ...(activity.url ? [`URL:${activity.url}`] : []),
         "BEGIN:VALARM",
         "ACTION:DISPLAY",
-        `DESCRIPTION:${escapeText(summaryFor(activity))}`,
+        `DESCRIPTION:${escapeText(activity.remind || summaryFor(activity))}`,
         `TRIGGER:-PT${ALERT_MINUTES}M`,
         "END:VALARM",
         "END:VEVENT",
