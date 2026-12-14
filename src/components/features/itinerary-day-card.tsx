@@ -4,10 +4,10 @@ import {
   AccordionTrigger,
 } from "@/components/ui/accordion";
 import { Badge } from "@/components/ui/badge";
-import { MapPin, ExternalLink, Clock, Lightbulb } from "lucide-react";
+import { MapPin, ExternalLink, Clock, Lightbulb, Route } from "lucide-react";
 import { type ItineraryDay, type ActivityTag } from "@/lib/winter-data";
 import { cn } from "@/lib/utils";
-import { mapsUrl } from "@/lib/maps";
+import { mapsUrl, dayRouteUrls } from "@/lib/maps";
 
 interface ItineraryDayCardProps {
   day: ItineraryDay;
@@ -140,6 +140,29 @@ export function ItineraryDayCard({ day, nextIndex = -1 }: ItineraryDayCardProps)
               </div>
             ))}
           </div>
+
+          {(() => {
+            const routes = dayRouteUrls(day);
+            if (routes.length === 0) return null;
+            return (
+              <div className="flex flex-wrap items-center gap-2">
+                {routes.map((url, i) => (
+                  <a
+                    key={url}
+                    href={url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 h-10 px-4 rounded-lg bg-primary text-primary-foreground text-sm font-medium hover:bg-primary/90 transition-colors"
+                  >
+                    <Route className="w-4 h-4" />
+                    {routes.length === 1
+                      ? "View day route on Google Maps"
+                      : `Day route · part ${i + 1} of ${routes.length}`}
+                  </a>
+                ))}
+              </div>
+            );
+          })()}
 
           {day.tips && day.tips.length > 0 && (
             <div className="rounded-xl border border-primary/20 bg-primary/5 p-4">
