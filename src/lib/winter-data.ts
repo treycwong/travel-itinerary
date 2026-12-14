@@ -559,6 +559,13 @@ export const itineraryData: ItineraryDay[] = [
         tags: ["Free"],
       },
       {
+        time: "9:40 AM",
+        description:
+          "Option: pastry and coffee to go at café 11, a small café behind the New Town Hall, on your way from the Hanging Man to the Klementinum courtyards. Opens 9 AM.",
+        location: "café 11, Linhartská 134/2, Praha",
+        tags: ["Optional", "Food"],
+      },
+      {
         time: "9:50 AM",
         description:
           "Walk through the Klementinum courtyards from Mariánské náměstí to Karlova Street. It's free, a nice shortcut, and leads you straight to the bridge.",
@@ -664,6 +671,13 @@ export const itineraryData: ItineraryDay[] = [
     title: "Christmas Eve",
     city: "Prague",
     activities: [
+      {
+        time: "8:15 AM",
+        description:
+          "Breakfast at Antonínovo pekařství, at the Náměstí Míru end of Francouzská, the same street as Czech Inn (~10–15 min walk or a short tram ride). Get a warm kynutá buchta (tvaroh or plum) and a couple of svatební koláčky with coffee. Opens 7 AM; Christmas Eve hours may be shorter. Then tram to Old Town for the Jewish Quarter walk.",
+        location: "Antonínovo pekařství, Francouzská 585/1, Praha",
+        tags: ["Food"],
+      },
       {
         time: "9:30 AM",
         description:
@@ -1018,6 +1032,11 @@ export const travelGuide: GuideSection[] = [
       { name: "Kafe DAMU" },
       { name: "Pivovar Národní · Havelská Koruna · Lokal", detail: "Local restaurants" },
       { name: "U Glaubiců", detail: "Good & cheap, Malá Strana" },
+      { name: "Antonínovo pekařství (Francouzská 1)", detail: "On the same street as Czech Inn. Specialty: kynuté buchty (yeast buns with tvaroh or plum, ~47 CZK) and svatební koláčky (mini wedding kolaches, ~28 CZK); great bread too. Best time: when it opens at 7 AM; queues build and favourites sell out" },
+      { name: "Pekárna Kabát", detail: "Family bakery since 1992 with outlets all over the city, including metro stations. Specialty: Pražský koláč and classic koláče. Best time: morning, for a grab-and-go snack between sights" },
+      { name: "Myšák (Vodičkova 31)", detail: "Historic patisserie open since 1911, near Wenceslas Square. Specialty: větrník (caramel-cream choux puff), widely called Prague's best. Best time: mid-afternoon coffee break; check holiday hours" },
+      { name: "Kolacherie", detail: "Modern koláče shop with Francin specialty coffee, temporarily at Kampus Hybernská (Hybernská 4), near Náměstí Republiky. Specialty: sweet & savoury koláče. Best time: morning (opens 8 AM weekdays, 9 AM weekends)" },
+      { name: "café 11 (Linhartská 2)", detail: "Small café tucked behind the New Town Hall, 2 min from Klementinum and the Astronomical Clock; featured in a Prague pastry video. Specialty: Czech pastries with coffee; ask what's fresh. ~200–300 CZK per person. Best time: right after it opens at 9 AM, before the Old Town crowds" },
     ],
   },
   {
