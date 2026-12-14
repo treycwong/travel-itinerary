@@ -6,6 +6,7 @@ import {
   travelGuide,
 } from "@/lib/winter-data";
 import { TravelGuide } from "@/components/features/travel-guide";
+import { CalendarSyncButton } from "@/components/features/calendar-sync-button";
 import { ItineraryTimeline } from "@/components/features/itinerary-timeline";
 import { Badge } from "@/components/ui/badge";
 import { Plane, Calendar, Wallet, MapPin, ArrowLeft } from "lucide-react";
@@ -50,6 +51,7 @@ export default function Home() {
               </span>
             </div>
           </div>
+          <CalendarSyncButton />
         </div>
       </header>
 

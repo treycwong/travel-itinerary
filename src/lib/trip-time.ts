@@ -9,7 +9,7 @@ const MONTHS: Record<string, number> = {
 };
 
 /** "Thursday, Dec 17" → { month: 11, day: 17 } */
-function parseDayDate(date: string) {
+export function parseDayDate(date: string) {
   const match = date.match(/([A-Z][a-z]{2})[a-z]*\s+(\d{1,2})/);
   if (!match) return null;
   return { month: MONTHS[match[1]], day: Number(match[2]) };
