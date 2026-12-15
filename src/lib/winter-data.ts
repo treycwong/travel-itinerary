@@ -621,6 +621,13 @@ export const itineraryData: ItineraryDay[] = [
         tags: ["Free"],
       },
       {
+        time: "10:00 AM",
+        description:
+          "Budget local stop: Bistro Quido on Platnéřská, 2 min from the Klementinum courtyards. A no-frills Czech bistro with chalkboard menus and a pastry counter, most items under 100 CZK. Grab a cheap snack or pastry to carry for the afternoon.",
+        location: "Bistro Quido, Platnéřská, Praha 1",
+        tags: ["Optional", "Food"],
+      },
+      {
         time: "10:25 AM",
         description:
           "Malá Strana lanes and Kampa Island along the river (~40 min). Find David Černý #3: the giant bronze crawling babies with barcode faces outside Museum Kampa. Then the John Lennon Wall on Velkopřevorské náměstí, a 2 min walk from Kampa: an ever-changing wall of graffiti, lyrics and peace messages. Free; snap a photo and add a message if you like.",
@@ -735,6 +742,13 @@ export const itineraryData: ItineraryDay[] = [
           "Chlebíčky lunch at Sisters (Dlouhá 39, 5 min from Josefov): modern takes on Czech open-faced sandwiches. Pick 3–4 with a soup. Christmas Eve hours may be short, so get there before noon. Backup: Sisters ve Spálené near the Kafka head on Dec 23. Buy 4–6 extra chlebíčky to take away (keep them in the hostel fridge) for tomorrow's Christmas breakfast and castle lunch.",
         location: "Sisters bistro, Dlouhá 39, Praha",
         tags: ["Food"],
+      },
+      {
+        time: "11:00 AM",
+        description:
+          "Budget local option instead of a sit-down at Sisters: Krčma (Kostečná 925/4), a rustic vaulted basement pub in the Jewish Quarter, 2 min off Pařížská. Hearty Czech meat dishes and beer, about 200–600 CZK. Opens 11 AM; check its Christmas Eve hours. Still pick up the takeaway chlebíčky from Sisters for tomorrow's lunch.",
+        location: "Krčma, Kostečná 925/4, Praha",
+        tags: ["Optional", "Food"],
       },
       {
         time: "12:00 PM",
@@ -871,6 +885,13 @@ export const itineraryData: ItineraryDay[] = [
           "Golden Lane (30–45 min): tiny 16th-century houses, Kafka's No. 22, armour corridor upstairs.",
         location: "Golden Lane",
         tags: ["Booked"],
+      },
+      {
+        time: "12:50 PM",
+        description:
+          "Budget local stop inside the castle: Vikárka Jídelna kafeteria on Vikářská lane, beside St. Vitus. A simple self-service canteen with Czech dishes for about 100–200 CZK, much cheaper than the castle cafés. Good for a warm soup before the cathedral. Check its Christmas Day hours; it may be closed.",
+        location: "Vikárka Jídelna kafeteria, Vikářská, Prague Castle",
+        tags: ["Optional", "Food"],
       },
       {
         time: "1:00 PM",
