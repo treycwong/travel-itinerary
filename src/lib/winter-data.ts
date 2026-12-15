@@ -1135,45 +1135,45 @@ export const itineraryData: ItineraryDay[] = [
         description: "Back to Ibis. Check out by 12 PM and leave luggage.",
       },
       {
-        time: "12:05 PM",
+        time: "12:00 PM",
         description:
-          "Tram 71 from St. Marx to Börse/Schottentor (~25 min, single ticket from the WienMobil app). Sunday: most shops are closed, so this afternoon is just cafés and lunch.",
-        tags: ["Transport"],
+          "Choose your afternoon on the day. It's a Sunday, so most shops and many cafés are closed. Option A stays near the hotel with a last schnitzel in the old town; Option B is a café route near Schottentor, further away. Be back at the Ibis by 4 PM either way. Buy single tram tickets in the WienMobil app.",
+      },
+      {
+        time: "12:20 PM",
+        description:
+          "Option A (near the hotel): coffee and a bag of beans to take home at Jonas Reindl Landstraße, the two-floor branch near Wien Mitte (~15 min by tram/bus from the Ibis). Open Sundays 9 AM–5 PM, card only.",
+        location: "Jonas Reindl Coffee Roasters, Landstraßer Hauptstraße 21, 1030 Wien",
+        tags: ["Optional", "Food"],
+      },
+      {
+        time: "1:15 PM",
+        image: "wiener-schnitzel02",
+        description:
+          "Option A: walk ~17 min through Stadtpark into the old town for a last Wiener Schnitzel at Kaffee Alt Wien (Bäckerstraße 9), 5 min from Stephansplatz. Open Sundays from 10 AM; their apfelstrudel with vanilla sauce is also a favourite. Afterwards, a short last look at Stephansplatz, then U3 back toward the Ibis around 3:20.",
+        location: "Kaffee Alt Wien, Bäckerstraße 9, 1010 Wien",
+        tags: ["Optional", "Food"],
       },
       {
         time: "12:30 PM",
         description:
-          "Coffee at Jonas Reindl Coffee Roasters by Schottentor (open Sundays 9 AM–5 PM). Pick up a bag of beans to take home; it's one of the few things you can still buy on a Sunday.",
+          "Option B (Schottentor, further away): tram 71 from St. Marx to Börse/Schottentor (~25 min), then coffee and beans at Jonas Reindl Schottentor (open Sundays 9 AM–5 PM).",
         location: "Jonas Reindl Coffee Roasters, Währinger Straße 2-4, 1090 Wien",
-        tags: ["Food"],
+        tags: ["Optional", "Food"],
       },
       {
         time: "1:00 PM",
         description:
-          "Lunch at Alser Cafe (Alser Straße 29, ~12 min walk west along Alser Straße). Casual all-day café, open Sundays; inexpensive brunch plates and lunch dishes.",
+          "Option B: lunch at Alser Cafe (Alser Straße 29, ~12 min walk), open Sundays with cheap brunch and lunch plates. Or a last schnitzel at Zum Leupold (Schottengasse 7), 2 min from Jonas Reindl, open daily from 10:30 AM.",
         location: "Alser Cafe, Alser Straße 29, 1080 Wien",
-        tags: ["Food"],
-      },
-      {
-        time: "1:00 PM",
-        image: "wiener-schnitzel02",
-        description:
-          "Option for a last proper Wiener Schnitzel: Zum Leupold (Schottengasse 7), a classic Viennese pub-restaurant 2 min from Jonas Reindl. Open daily from 10:30 AM; potato salad comes with the schnitzel.",
-        location: "Zum Leupold, Schottengasse 7, 1010 Wien",
         tags: ["Optional", "Food"],
       },
       {
         time: "2:15 PM",
         description:
-          "Last coffee and a cinnamon bun at CoffeePirates (Spitalgasse 17, ~5 min from Alser Cafe). Big, relaxed space, open Sundays 9 AM–5 PM. People on Caffeine and The Pelican Coffee Company nearby are closed on Sundays.",
+          "Option B: last coffee and a cinnamon bun at CoffeePirates (Spitalgasse 17), open Sundays 9 AM–5 PM. Then tram 43/44 to Schottentor and tram 71 back to St. Marx (~40 min), leaving by ~3:15.",
         location: "CoffeePirates, Spitalgasse 17, 1090 Wien",
-        tags: ["Food"],
-      },
-      {
-        time: "3:15 PM",
-        description:
-          "Head back to Ibis: tram 43/44 to Schottentor, then tram 71 to St. Marx (~40 min total).",
-        tags: ["Transport"],
+        tags: ["Optional", "Food"],
       },
       {
         time: "4:00 PM",
@@ -1202,7 +1202,11 @@ export const travelGuide: GuideSection[] = [
       { name: "Café Landtmann" },
       { name: "Phil" },
       { name: "GOTA Coffee Experts", detail: "Filter coffee" },
-      { name: "Jonas Reindl Coffee Roasters", detail: "Filter coffee" },
+      { name: "Jonas Reindl Coffee Roasters", detail: "Filter coffee; Schottentor and Landstraße branches, both open Sundays" },
+      { name: "CoffeePirates", detail: "Spitalgasse 17, big space, cinnamon buns; open Sundays" },
+      { name: "People on Caffeine", detail: "Schlösselgasse 21, tiny specialty bar; closed Sundays" },
+      { name: "The Pelican Coffee Company", detail: "Pelikangasse 4, cardamom swirls; closed Sundays" },
+      { name: "Kaffee Kultur", detail: "Spitalgasse 1a, saffron latte; closed Sundays" },
     ],
   },
   {
