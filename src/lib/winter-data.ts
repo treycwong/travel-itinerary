@@ -620,7 +620,7 @@ export const itineraryData: ItineraryDay[] = [
       {
         time: "10:20 AM",
         description:
-          "Malá Strana lanes and Kampa Island along the river (~40 min). Find David Černý #3: the giant bronze crawling babies with barcode faces outside Museum Kampa.",
+          "Malá Strana lanes and Kampa Island along the river (~40 min). Find David Černý #3: the giant bronze crawling babies with barcode faces outside Museum Kampa. Then the John Lennon Wall on Velkopřevorské náměstí, a 2 min walk from Kampa: an ever-changing wall of graffiti, lyrics and peace messages. Free; snap a photo and add a message if you like.",
         location: "Kampa Island",
         tags: ["Free"],
       },
