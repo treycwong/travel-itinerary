@@ -1107,18 +1107,11 @@ export const itineraryData: ItineraryDay[] = [
     date: "Sunday, Dec 27",
     title: "Hundertwasser & Departure",
     city: "Vienna",
-    effort: { level: 2, label: "Moderate", distance: "~5 km", note: "checkout and luggage, then a long flight home" },
+    effort: { level: 2, label: "Moderate", distance: "~4 km", note: "checkout and luggage, café-hopping by tram, then a long flight home" },
     activities: [
       {
         time: "8:30 AM",
         description: "Breakfast, then pack everything.",
-        tags: ["Food"],
-      },
-      {
-        time: "9:05 AM",
-        description:
-          "On the way to Hundertwasser, drop by Jonas Reindl Coffee Roasters to buy a bag of coffee beans to take home (and a quick flat white). Open Sundays from 9 AM. ~10 min walk on to Hundertwasser House.",
-        location: "Jonas Reindl Coffee Roasters, Landstraßer Hauptstraße 21, 1030 Wien",
         tags: ["Food"],
       },
       {
@@ -1142,26 +1135,45 @@ export const itineraryData: ItineraryDay[] = [
         description: "Back to Ibis. Check out by 12 PM and leave luggage.",
       },
       {
-        time: "12:30 PM",
-        image: "demel-aussen",
+        time: "12:05 PM",
         description:
-          "Last coffee & cake: Café Demel (Kaiserschmarrn, Melange) or Café Landtmann.",
-        location: "Café Demel",
+          "Tram 71 from St. Marx to Börse/Schottentor (~25 min, single ticket from the WienMobil app). Sunday: most shops are closed, so this afternoon is just cafés and lunch.",
+        tags: ["Transport"],
+      },
+      {
+        time: "12:30 PM",
+        description:
+          "Coffee at Jonas Reindl Coffee Roasters by Schottentor (open Sundays 9 AM–5 PM). Pick up a bag of beans to take home; it's one of the few things you can still buy on a Sunday.",
+        location: "Jonas Reindl Coffee Roasters, Währinger Straße 2-4, 1090 Wien",
         tags: ["Food"],
       },
       {
-        time: "12:30 PM",
+        time: "1:00 PM",
+        description:
+          "Lunch at Alser Cafe (Alser Straße 29, ~12 min walk west along Alser Straße). Casual all-day café, open Sundays; inexpensive brunch plates and lunch dishes.",
+        location: "Alser Cafe, Alser Straße 29, 1080 Wien",
+        tags: ["Food"],
+      },
+      {
+        time: "1:00 PM",
         image: "wiener-schnitzel02",
         description:
-          "Option instead of coffee & cake: a last Wiener Schnitzel at Kaffee Alt Wien, a classic old-town café a few minutes from Stephansplatz. Check Sunday hours before going.",
-        location: "Kaffee Alt Wien, Bäckerstraße 9, 1010 Wien",
+          "Option for a last proper Wiener Schnitzel: Zum Leupold (Schottengasse 7), a classic Viennese pub-restaurant 2 min from Jonas Reindl. Open daily from 10:30 AM; potato salad comes with the schnitzel.",
+        location: "Zum Leupold, Schottengasse 7, 1010 Wien",
         tags: ["Optional", "Food"],
       },
       {
-        time: "2:30 PM",
-        image: "wien-kohlmarkt-43898351574",
-        description: "Final stroll: Graben, Kohlmarkt, Stephansplatz.",
-        tags: ["Free"],
+        time: "2:15 PM",
+        description:
+          "Last coffee and a cinnamon bun at CoffeePirates (Spitalgasse 17, ~5 min from Alser Cafe). Big, relaxed space, open Sundays 9 AM–5 PM. People on Caffeine and The Pelican Coffee Company nearby are closed on Sundays.",
+        location: "CoffeePirates, Spitalgasse 17, 1090 Wien",
+        tags: ["Food"],
+      },
+      {
+        time: "3:15 PM",
+        description:
+          "Head back to Ibis: tram 43/44 to Schottentor, then tram 71 to St. Marx (~40 min total).",
+        tags: ["Transport"],
       },
       {
         time: "4:00 PM",
