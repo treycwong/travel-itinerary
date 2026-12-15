@@ -569,24 +569,32 @@ export const itineraryData: ItineraryDay[] = [
     effort: { level: 4, label: "Hard", distance: "~10 km", note: "Petřín hill, tower stairs; on your feet 8:30 AM–8 PM" },
     activities: [
       {
-        time: "8:30 AM",
-        description: "Breakfast at Café Louvre (or Café Slavia, river views).",
+        time: "8:00 AM",
+        description: "Breakfast at Café Louvre (opens 8 AM) (or Café Slavia, river views).",
         location: "Café Louvre",
         url: "https://www.cafelouvre.cz/en/",
         tags: ["Food"],
       },
       {
-        time: "8:30 AM",
+        time: "8:00 AM",
         description:
           "Option instead of Café Louvre: breakfast at Globe Bookstore & Café, an English-language bookstore with a café, 5 min from Café Louvre. Check its opening hours first.",
         location: "Globe Bookstore & Café, Pstrossova 6, Praha",
         tags: ["Optional", "Food"],
       },
       {
-        time: "9:25 AM",
+        time: "8:45 AM",
         description:
           "David Černý #1: Franz Kafka's rotating head, the giant mirrored sculpture at Quadrio, 5 min from Café Louvre. It turns on the hour and every few minutes. Then walk toward Old Town via Husova street and look up at the corner of Husova & Skořepka for Černý #2, the Hanging Man (Sigmund Freud dangling from a pole).",
         location: "Franz Kafka Statue, Quadrio",
+        tags: ["Free"],
+      },
+      {
+        time: "9:05 AM",
+        description:
+          "Municipal Library of Prague (Mariánské náměstí 1): see Idiom, Matej Krén's tower of 8,000 books with mirrors that make it look endless. Free. Peek inside the opening. Idiom opens 9 AM; at Christmas the queue can reach 2 hours, so be there at opening. Check holiday hours before going.",
+        location: "Municipal Library of Prague, Mariánské náměstí 98/1, Praha",
+        url: "https://microsite.mlp.cz/en/idiom",
         tags: ["Free"],
       },
       {
@@ -918,6 +926,13 @@ export const itineraryData: ItineraryDay[] = [
           "Christmas Classical Concert in the Baroque Mirror Chapel, Klementinum (7–8 PM). Doors open at 6:45 PM, 15 min before the start. 1 adult, Category C (rows 13–17), English booklet. Reserved for RM 152.91; your card is charged on Dec 22. Have the ticket ready.",
         location: "Mirror Chapel, Klementinum, Mariánské náměstí, Praha",
         tags: ["Booked"],
+      },
+      {
+        time: "8:05 PM",
+        description:
+          "Option: Charles Bridge at night. The bridge starts 2–3 min from the Klementinum. Walk out to the middle for the lit-up Prague Castle and St. Vitus over the river, then back (~20–25 min round trip; the bridge is about 500 m long). Then walk ~15 min to U Pinkasů, arriving ~8:45.",
+        location: "Charles Bridge, Prague",
+        tags: ["Optional", "Free"],
       },
       {
         time: "8:15 PM",
