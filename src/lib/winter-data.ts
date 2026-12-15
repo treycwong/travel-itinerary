@@ -569,18 +569,22 @@ export const itineraryData: ItineraryDay[] = [
     effort: { level: 4, label: "Hard", distance: "~10 km", note: "Petřín hill, tower stairs; on your feet 8:30 AM–8 PM" },
     activities: [
       {
-        time: "8:00 AM",
-        description: "Breakfast at Café Louvre (opens 8 AM) (or Café Slavia, river views).",
-        location: "Café Louvre",
-        url: "https://www.cafelouvre.cz/en/",
-        tags: ["Food"],
+        time: "7:15 AM",
+        description:
+          "Tram from Czech Inn to Old Town (~25 min). Grab a small pastry or snack before you go; breakfast is at 9:30.",
+        tags: ["Transport"],
       },
       {
-        time: "8:00 AM",
+        time: "7:45 AM",
         description:
-          "Option instead of Café Louvre: breakfast at Globe Bookstore & Café, an English-language bookstore with a café, 5 min from Café Louvre. Check its opening hours first.",
-        location: "Globe Bookstore & Café, Pstrossova 6, Praha",
-        tags: ["Optional", "Food"],
+          "Charles Bridge at sunrise (~7:55 AM): nearly empty, with soft light on Prague Castle. Walk out to the middle for photos, then back to the Old Town side.",
+        location: "Charles Bridge, Prague",
+        tags: ["Free"],
+      },
+      {
+        time: "8:25 AM",
+        description: "Walk ~15 min through Old Town to Quadrio.",
+        tags: ["Transport"],
       },
       {
         time: "8:45 AM",
@@ -590,7 +594,7 @@ export const itineraryData: ItineraryDay[] = [
         tags: ["Free"],
       },
       {
-        time: "9:05 AM",
+        time: "9:00 AM",
         description:
           "Municipal Library of Prague (Mariánské náměstí 1): see Idiom, Matej Krén's tower of 8,000 books with mirrors that make it look endless. Free. Peek inside the opening. Idiom opens 9 AM; at Christmas the queue can reach 2 hours, so be there at opening. Check holiday hours before going.",
         location: "Municipal Library of Prague, Mariánské náměstí 98/1, Praha",
@@ -598,34 +602,28 @@ export const itineraryData: ItineraryDay[] = [
         tags: ["Free"],
       },
       {
-        time: "9:40 AM",
+        time: "9:30 AM",
         description:
-          "Option: a buchta and coffee to go at café 11, a small café behind the New Town Hall, on your way from the Hanging Man to the Klementinum courtyards. Opens 9 AM.",
+          "Breakfast at café 11: a buchta and coffee, sitting down. A small café behind the New Town Hall, 2 min from the library.",
         location: "café 11, Linhartská 134/2, Praha",
-        tags: ["Optional", "Food"],
+        tags: ["Food"],
       },
       {
-        time: "9:50 AM",
+        time: "10:00 AM",
         description:
-          "Walk through the Klementinum courtyards from Mariánské náměstí to Karlova Street. It's free, a nice shortcut, and leads you straight to the bridge.",
+          "Walk through the Klementinum courtyards from Mariánské náměstí to Karlova Street (free), then cross Charles Bridge again into Malá Strana.",
         location: "Klementinum",
         tags: ["Free"],
       },
       {
-        time: "10:05 AM",
-        description: "Cross Charles Bridge before the midday crowds.",
-        location: "Charles Bridge",
-        tags: ["Free"],
-      },
-      {
-        time: "10:20 AM",
+        time: "10:25 AM",
         description:
           "Malá Strana lanes and Kampa Island along the river (~40 min). Find David Černý #3: the giant bronze crawling babies with barcode faces outside Museum Kampa. Then the John Lennon Wall on Velkopřevorské náměstí, a 2 min walk from Kampa: an ever-changing wall of graffiti, lyrics and peace messages. Free; snap a photo and add a message if you like.",
         location: "Kampa Island",
         tags: ["Free"],
       },
       {
-        time: "10:20 AM",
+        time: "10:25 AM",
         description:
           "Option instead of Kampa: the Franz Kafka Museum, 3 min from Shakespeare and Sons. You'll still see David Černý's \"Piss\" sculpture in its courtyard either way.",
         location: "Franz Kafka Museum, Cihelná 2b, Praha",
