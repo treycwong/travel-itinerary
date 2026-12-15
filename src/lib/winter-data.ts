@@ -913,14 +913,14 @@ export const itineraryData: ItineraryDay[] = [
         time: "6:00 PM",
         remind: "Wenceslas Square Market",
         description:
-          "Walk down Wenceslas Square to the Christmas market. Dinner at the stalls under the lights. Option: instead, eat at Kantýna (Politických vězňů 5, 3 min from the National Museum), the butcher-shop canteen: pick steak tartare, schnitzel or roast meats at the counter, priced by weight, plus a beer. Leave the museum ~5:40, eat 5:45–6:25, then walk down through the market to the concert. Check its Christmas Day hours.",
+          "Walk down Wenceslas Square to the Christmas market. Dinner at the stalls under the lights. Option if it's too cold to eat standing: Kavárna Lucerna, the 1920s café upstairs in Lucerna Palace (your next stop), for a warm sit-down with soup or a light meal and cake. Check its Christmas Day hours.",
         location: "Wenceslas Square",
         tags: ["Food"],
       },
       {
         time: "6:20 PM",
         description:
-          "Quick look inside Lucerna Palace (~10 min): David Černý #5, St. Wenceslas riding an upside-down dead horse, hangs from the glass dome of the shopping passage. Enter from Vodičkova or Štěpánská, 2 min off Wenceslas Square. Free. If you ate at Kantýna, stop here on your way down the square.",
+          "Quick look inside Lucerna Palace (~10 min): David Černý #5, St. Wenceslas riding an upside-down dead horse, hangs from the glass dome of the shopping passage. Enter from Vodičkova or Štěpánská, 2 min off Wenceslas Square. Free.",
         location: "Lucerna Palace, Vodičkova 36, Prague",
         tags: ["Free"],
       },
