@@ -8,6 +8,7 @@ import { MapPin, ExternalLink, Clock, Lightbulb, Route } from "lucide-react";
 import { type ItineraryDay, type ActivityTag } from "@/lib/winter-data";
 import { cn } from "@/lib/utils";
 import { mapsUrl, dayRouteUrls } from "@/lib/maps";
+import { activityPhotos } from "@/lib/activity-photos";
 
 interface ItineraryDayCardProps {
   day: ItineraryDay;
@@ -128,6 +129,33 @@ export function ItineraryDayCard({ day, nextIndex = -1 }: ItineraryDayCardProps)
                       </Badge>
                     ))}
                   </div>
+
+                  {activity.image && activityPhotos[activity.image] && (
+                    <figure className="mb-3 -mx-1">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={activityPhotos[activity.image].src}
+                        alt={activityPhotos[activity.image].alt}
+                        width={640}
+                        height={400}
+                        loading="lazy"
+                        decoding="async"
+                        className="w-full aspect-[8/5] object-cover rounded-lg bg-muted"
+                      />
+                      <figcaption className="mt-1 text-[10px] leading-tight text-muted-foreground/80">
+                        Photo:{" "}
+                        <a
+                          href={activityPhotos[activity.image].source}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="underline-offset-2 hover:underline"
+                        >
+                          {activityPhotos[activity.image].credit}
+                        </a>
+                        , {activityPhotos[activity.image].license}, via Wikimedia Commons
+                      </figcaption>
+                    </figure>
+                  )}
 
                   <p className="text-sm text-foreground/90 leading-relaxed mb-3">
                     {activity.description}

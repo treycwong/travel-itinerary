@@ -17,6 +17,8 @@ export type Activity = {
   tags?: ActivityTag[];
   /** Include in the Calendar / Apple Watch reminder feed, with this short title */
   remind?: string;
+  /** Photo id from activity-photos.ts */
+  image?: string;
 };
 
 export type ItineraryDay = {
@@ -109,6 +111,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "3:00 PM",
+        image: "museumsquartier-wien-sept-2020-1",
         remind: "MuseumsQuartier",
         description:
           "MuseumsQuartier (12 min walk). Pick ONE for ~90 min on day one: mumok (modern art, 20% off with City Card, €14.40) or the Leopold Museum (Schiele & Klimt).",
@@ -118,6 +121,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "4:30 PM",
+        image: "wien-volksgarten-b",
         description:
           "Walk through Volksgarten past the Theseus Temple as the light fades (sunset ~4 PM). The roses are dormant in winter, so it's a quick stroll through, not a stop.",
         location: "Volksgarten",
@@ -125,6 +129,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "5:00 PM",
+        image: "wien-rathaus-hochauflosend",
         remind: "Rathausplatz Christmas Market",
         description:
           "Rathausplatz Christmas Market under the lit-up City Hall. Make it dinner: a Käsekrainer, Lángos and your first Glühwein.",
@@ -158,6 +163,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "10:00 AM",
+        image: "maria-theresien-platz-kunsthistorisches-museum-wie",
         remind: "Kunsthistorisches Museum",
         description:
           "Kunsthistorisches Museum at opening. Head straight to the Bruegel room and the Picture Gallery before the crowds. Allow 2.5 hours.",
@@ -174,6 +180,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "1:30 PM",
+        image: "wien-01-burggarten-n",
         description:
           "Mozart Monument in the Burggarten (5 min walk). Peek into the Palmenhaus next to it.",
         location: "Burggarten",
@@ -181,6 +188,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "1:50 PM",
+        image: "wien-neue-hofburg",
         description:
           "Hofburg walk: Heldenplatz → In der Burg courtyard → Michaelerplatz. Exteriors only, ~40 min.",
         location: "Hofburg",
@@ -196,6 +204,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "2:45 PM",
+        image: "wien-albertina",
         remind: "Albertina",
         description:
           "Albertina: Monet to Picasso, plus the Habsburg State Rooms. Open late on Fridays, so no rush. Allow ~2 hours.",
@@ -236,12 +245,14 @@ export const itineraryData: ItineraryDay[] = [
     activities: [
       {
         time: "8:30 AM",
+        image: "cafe-museum-strasse",
         description: "Breakfast at Café Museum (table reserved).",
         location: "Café Museum",
         tags: ["Booked", "Food"],
       },
       {
         time: "9:45 AM",
+        image: "wien-stephansdom-1",
         description:
           "St. Stephen's Cathedral (walk 12 min from Café Museum). Entrance is free. Take your time inside, then walk around the outside to see the colourful tiled roof. Allow ~45–60 min.",
         location: "Stephansdom",
@@ -250,12 +261,14 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "11:00 AM",
+        image: "wien-peterskirche-1",
         description: "St. Peter's Church (5 min walk). Baroque dome, ~20 min.",
         location: "Peterskirche",
         tags: ["Free"],
       },
       {
         time: "11:20 AM",
+        image: "wien-graben-2",
         description: "Gramola classical record shop on the Graben (next door).",
         location: "Gramola, Graben",
       },
@@ -269,6 +282,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "12:05 PM",
+        image: "wien-mozarthouse02",
         remind: "Mozarthaus",
         description:
           "Mozarthaus Vienna, Mozart's apartment, directly behind the cathedral. Allow ~1 hour.",
@@ -278,6 +292,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "1:05 PM",
+        image: "donaukanal-vom-ringturm-sued",
         description:
           "Down to the Danube Canal (8 min). Lunch / coffee: Fenster Café (Griechengasse) or cross the bridge to The Coffee Praterstraße.",
         location: "Schwedenplatz",
@@ -298,6 +313,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "2:45 PM",
+        image: "wien-01-museum-fur-angewandte-kunst-a",
         remind: "MAK",
         description:
           "MAK, Museum of Applied Arts (across the Ring from Stadtpark). Closes 6 PM. Allow ~90 min. 20% off with City Card (€15).",
@@ -307,6 +323,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "4:30 PM",
+        image: "karlskirche-abendsonne-1",
         description:
           "Walk to Karlsplatz (15 min). St. Charles Church, best just after dusk, inside by ~5 PM. Show your Vienna City Card at the ticket desk for a discount.",
         location: "Karlskirche",
@@ -328,6 +345,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "8:00 PM",
+        image: "wien-haus-des-wiener-musikvereins-1",
         remind: "Musikverein concert",
         description: "Camerata Clasica: Haydn, Mozart, Vivaldi (8–10 PM).",
         location: "Musikverein",
@@ -354,6 +372,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "9:00 AM",
+        image: "gloriette-schonbrunn-wien",
         description:
           "Gardens while they're empty: walk up to the Gloriette for the palace-and-city view (~20 min uphill), then back down.",
         location: "Schönbrunn Gardens",
@@ -365,6 +384,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "10:45 AM",
+        image: "wien-schloss-schonbrunn",
         remind: "Schönbrunn Palace tour",
         description: "Schönbrunn Palace tour (~60 min).",
         location: "Schönbrunn Palace",
@@ -373,12 +393,14 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "12:00 PM",
+        image: "wien-palmenhaus-schonbrunn-b",
         description: "Palm House (€7, ~40 min), then a lap of the palace forecourt Christmas market.",
         location: "Palmenhaus Schönbrunn",
         tags: ["Not Booked"],
       },
       {
         time: "12:45 PM",
+        image: "liptauer",
         description:
           "Picnic lunch: your Saturday rolls, Extrawurst or cheese and Liptauer on a bench in the Schönbrunn gardens. Add one hot snack from the Schönbrunn Christmas market if you like (Käsekrainer or Lángos). Palace cafés are pricey. Forgot to shop? The Spar/Billa inside Wien Hauptbahnhof and Westbahnhof stations are open on Sundays.",
         location: "Schönbrunn Palace Gardens",
@@ -386,6 +408,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "1:30 PM",
+        image: "strudel",
         description: "Coffee and Apfelstrudel at Aufzug Café.",
         location: "Aufzug Café",
         tags: ["Food"],
@@ -397,6 +420,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "3:00 PM",
+        image: "palacio-belvedere-viena-austria-2020-02-01-dd-93-9",
         remind: "Upper Belvedere",
         description:
           "Upper Belvedere: Klimt's The Kiss. Bag storage €2. Allow ~2 hours.",
@@ -437,6 +461,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "7:00 AM",
+        image: "wiener-staatsoper-front",
         remind: "Hallstatt bus – State Opera (departs 7:15)",
         description:
           "Be at the Vienna State Opera meeting point. Klook asks you to arrive 15 min before departure.",
@@ -461,6 +486,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "~10:30 AM",
+        image: "hallstatt-zentrum",
         description:
           "Hallstatt guided walk (~1 h): the old alleys, the market square, and the 16th-century Alpine houses, led by your English-speaking guide.",
         location: "Hallstatt Marktplatz",
@@ -473,6 +499,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "~12:00 PM",
+        image: "hallstatter-see-20210918",
         description:
           "Free time (~1 h 45 min). Have lunch first, then get the classic postcard view from the viewpoint at the north end of the village and browse the souvenir shops.",
         location: "Hallstatt Viewpoint",
@@ -515,12 +542,14 @@ export const itineraryData: ItineraryDay[] = [
     activities: [
       {
         time: "8:30 AM",
+        image: "cafe-sperl-front-2006",
         description: "Breakfast at Café Sperl (classic Viennese, 8 min walk) or Phil.",
         location: "Café Sperl",
         tags: ["Food"],
       },
       {
         time: "9:45 AM",
+        image: "wien-naschmarkt",
         description: "Check out of Wombat's and leave bags. Last stroll through the Naschmarkt.",
         location: "Naschmarkt",
       },
@@ -532,6 +561,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "1:00 PM",
+        image: "wien-hauptbahnhof-2019-01",
         remind: "FlixBus 260 to Prague · seat 17A",
         description:
           "FlixBus 260 (towards Berlin Alexanderplatz), seat 17A, platform B3+4 / A4. Vienna Central Station → Prague Main Station, arriving 5:20 PM. Be at the platform by 12:45.",
@@ -540,6 +570,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "5:20 PM",
+        image: "praha-hlavni-nadrazi-2022",
         description:
           "Arrive at Prague Main Station. Because of construction, the FlixBus stop has moved onto Opletalova Street. Activate the 72 h pass (+ a 23 CZK luggage ticket for a big suitcase). Tram to Czech Inn (~15 min).",
         location: "Opletalova 1683/41, 110 00 Praha",
@@ -581,6 +612,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "7:45 AM",
+        image: "prague-07-2016-view-from-lesser-town-tower-of-char",
         description:
           "Charles Bridge at sunrise (~7:55 AM): nearly empty, with soft light on Prague Castle. Walk out to the middle for photos, then back to the Old Town side.",
         location: "Charles Bridge, Prague",
@@ -593,6 +625,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "8:45 AM",
+        image: "david-cerny-franz-kafka-opposite-orientation-2014",
         description:
           "David Černý #1: Franz Kafka's rotating head, the giant mirrored sculpture at Quadrio, 5 min from Café Louvre. It turns on the hour and every few minutes. Then walk toward Old Town via Husova street and look up at the corner of Husova & Skořepka for Černý #2, the Hanging Man (Sigmund Freud dangling from a pole).",
         location: "Franz Kafka Statue, Quadrio",
@@ -600,6 +633,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "9:00 AM",
+        image: "mestska-knihovna-stare-mesto-praha-1-marianske-nam",
         description:
           "Municipal Library of Prague (Mariánské náměstí 1): see Idiom, Matej Krén's tower of 8,000 books with mirrors that make it look endless. Free. Peek inside the opening. Idiom opens 9 AM; at Christmas the queue can reach 2 hours, so be there at opening. Check holiday hours before going.",
         location: "Municipal Library of Prague, Mariánské náměstí 98/1, Praha",
@@ -615,6 +649,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "10:00 AM",
+        image: "klementinum-z-marianskeho-nam-4",
         description:
           "Walk through the Klementinum courtyards from Mariánské náměstí to Karlova Street (free), then cross Charles Bridge again into Malá Strana.",
         location: "Klementinum",
@@ -629,6 +664,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "10:25 AM",
+        image: "kampa5",
         description:
           "Malá Strana lanes and Kampa Island along the river (~40 min). Find David Černý #3: the giant bronze crawling babies with barcode faces outside Museum Kampa. Then the John Lennon Wall on Velkopřevorské náměstí, a 2 min walk from Kampa: an ever-changing wall of graffiti, lyrics and peace messages. Free; snap a photo and add a message if you like.",
         location: "Kampa Island",
@@ -636,6 +672,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "10:25 AM",
+        image: "kafka-museum-panoramio-1",
         description:
           "Option instead of Kampa: the Franz Kafka Museum, 3 min from Shakespeare and Sons. You'll still see David Černý's \"Piss\" sculpture in its courtyard either way.",
         location: "Franz Kafka Museum, Cihelná 2b, Praha",
@@ -649,6 +686,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "11:45 AM",
+        image: "svickova-na-smetane",
         description:
           "Lunch at Lokál U Bílé kuželky, 3 min from Shakespeare and Sons. Order the svíčková (beef sirloin in creamy vegetable sauce with bread dumplings, cranberries and whipped cream), the house signature, with a tank Pilsner Urquell. Opens 11 AM; go early, it gets busy.",
         location: "Lokál U Bílé kuželky, Míšeňská 12, Praha",
@@ -656,6 +694,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "12:45 PM",
+        image: "petrinska-rozhledna-prague",
         description:
           "Up Petřín Hill (funicular from Újezd if running, or a 25 min walk). Petřín Tower for the city view.",
         location: "Petřín Tower",
@@ -663,6 +702,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "1:45 PM",
+        image: "praha-hradcany-strahovsky-klaster-pohled-z-ulice-u",
         remind: "Strahov Library",
         description:
           "Walk 10 min along the ridge to Strahov Monastery. Strahov Library: Theological and Philosophical Halls. Buy tickets at the door; no time slot needed. ~45 min. Quick look from the Strahov viewpoint on the way out.",
@@ -677,6 +717,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "3:30 PM",
+        image: "astronomical-clock-8341899828",
         remind: "Old Town Hall Tower",
         description:
           "Old Town Hall Tower & Astronomical Clock (Klook general ticket, Dec 23). Show your voucher at the \"priority\" checkout, then go to the 3rd floor of the tower. Rooftops and castle in daylight, then sunset (~4 PM) as the market lights come on. No re-entry.",
@@ -690,6 +731,13 @@ export const itineraryData: ItineraryDay[] = [
         location: "Franz Kafka Bookshop, Prague",
       },
       {
+        time: "4:30 PM",
+        description:
+          "Budget local option on the way to Můstek: Havelská Koruna (Havelská 23), an old-school self-service Czech canteen by the Havel Market. Take a tray and point at goulash, svíčková, fruit dumplings or soups, all cheap and filling. Good for an early dinner if you'd rather sit down than eat at the Náměstí Míru market later. Check its closing time.",
+        location: "Havelská Koruna, Havelská 23, Praha 1",
+        tags: ["Optional", "Food"],
+      },
+      {
         time: "4:40 PM",
         remind: "Rest at Czech Inn",
         description:
@@ -699,6 +747,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "6:15 PM",
+        image: "14-of-15-st-ludmilla-basilica-prague-czech-rep",
         remind: "Náměstí Míru Christmas Market",
         description:
           "Christmas market dinner at Náměstí Míru in front of the lit-up St. Ludmila Church. A local Vinohrady market with a more varied menu than Old Town. Stalls close at 8 PM. It's also close to Czech Inn, so the ride home is short.",
@@ -724,6 +773,7 @@ export const itineraryData: ItineraryDay[] = [
     activities: [
       {
         time: "8:15 AM",
+        image: "makovy-frgal",
         description:
           "Breakfast at Antonínovo pekařství, at the Náměstí Míru end of Francouzská, the same street as Czech Inn (~10–15 min walk or a short tram ride). Get a warm kynutá buchta (tvaroh or plum) and a couple of svatební koláčky with coffee. Opens 7 AM; Christmas Eve hours may be shorter. Then tram to Old Town for the Jewish Quarter walk.",
         location: "Antonínovo pekařství, Francouzská 585/1, Praha",
@@ -731,6 +781,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "9:30 AM",
+        image: "spanish-synagogue",
         description:
           "Self-guided Jewish Quarter (Josefov) walk, no ticket needed: Spanish Synagogue facade and the Kafka statue beside it → Old-New Synagogue (Europe's oldest active synagogue) → Jewish Town Hall with its Hebrew clock that runs backwards → glimpse the Old Jewish Cemetery wall from Široká → Pařížská avenue. ~1.5 hours.",
         location: "Spanish Synagogue, Vězeňská 1, Praha",
@@ -738,6 +789,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "11:00 AM",
+        image: "oblozene-chlebicky",
         description:
           "Chlebíčky lunch at Sisters (Dlouhá 39, 5 min from Josefov): modern takes on Czech open-faced sandwiches. Pick 3–4 with a soup. Christmas Eve hours may be short, so get there before noon. Backup: Sisters ve Spálené near the Kafka head on Dec 23. Buy 4–6 extra chlebíčky to take away (keep them in the hostel fridge) for tomorrow's Christmas breakfast and castle lunch.",
         location: "Sisters bistro, Dlouhá 39, Praha",
@@ -752,6 +804,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "12:00 PM",
+        image: "dum-u-cerne-matky-bozi-03",
         description:
           "Coffee and cake at Grand Café Orient, the world's only Cubist café, in Josef Gočár's House of the Black Madonna. Stick to coffee and cake to keep it budget-friendly; full meals add up. Bring some CZK just in case. Check Christmas Eve hours.",
         location: "Grand Café Orient, Ovocný trh 19, Praha",
@@ -759,6 +812,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "1:00 PM",
+        image: "prague-07-2016-view-from-old-town-hall-tower-img3",
         remind: "Old Town Square Market",
         description:
           "Old Town Square market. Craft stalls close at 2 PM, so do souvenir shopping now. Catch the Astronomical Clock chiming at 1 PM.",
@@ -780,6 +834,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "3:30 PM",
+        image: "vysehrad-hrbitov-cemetery",
         description:
           "Vyšehrad Fortress: ramparts, Vyšehrad Cemetery (Mucha, Dvořák, writer Karel Čapek), river views at sunset (~4 PM). Check the cemetery's Christmas Eve hours. Leave by 4:45 PM: Metro C to Muzeum, A to Můstek, 5 min walk to Old Town Square. The tree lights animate hourly from 4:30 PM.",
         location: "Vyšehrad",
@@ -787,6 +842,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "6:00 PM",
+        image: "trdelnik-basket-20101",
         remind: "Old Town Square market dinner",
         description:
           "Christmas market dinner on Old Town Square. Craft stalls are shut, but the food & drink stalls stay open until 10 PM. Try Prague ham carved off the spit, klobása sausage, potato pancakes (bramboráky) and trdelník, with a svařák (mulled wine) or hot apple cider under the tree.",
@@ -795,12 +851,14 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "8:30 PM",
+        image: "gluhwein-weinnachtsmarkt-os",
         description: "Warm up with another svařák and soak in the lights before the open-air mass.",
         location: "Old Town Square",
         tags: ["Food"],
       },
       {
         time: "9:00 PM",
+        image: "prague-07-2016-view-from-old-town-hall-tower-img2",
         description: "Open-air Christmas Mass and carols on the Old Town Square stage.",
         location: "Old Town Square",
         tags: ["Free"],
@@ -840,6 +898,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "8:30 AM",
+        image: "praha-petrin-hladova-zed",
         description:
           "Walk up through Kinsky Garden, the Hunger Wall gate and the Petřín paths to Strahov (~25–30 min, uphill). Castle views on the way. Backup: walk 5 min down to Újezd and take tram 22 to Pohořelec.",
         location: "Hunger Wall, Petřín",
@@ -854,11 +913,13 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "10:00 AM",
+        image: "praha-hradcanske-namesti",
         description: "Walk via Loreta and Hradčany Square to the castle (~10 min). Allow time for security.",
         location: "Hradčanské náměstí",
       },
       {
         time: "10:30 AM",
+        image: "karluv-most-praha-stare-mesto-20170810-007",
         remind: "Prague Castle ticket pickup",
         description:
           "Pick up your ticket at the 3rd courtyard next to St. Vitus. Look for the guide with the blue & white umbrella. Pickup window 10:00–12:00.",
@@ -868,6 +929,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "10:40 AM",
+        image: "de-grote-zaal-in-het-hradschin-te-praag-rijksmuseu",
         description:
           "Old Royal Palace (30–40 min): Vladislav Hall, Bohemian Chancellery (Defenestration site). Then St. George's Basilica (15–20 min).",
         location: "Old Royal Palace",
@@ -881,6 +943,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "12:20 PM",
+        image: "prague-zlata-ulicka",
         description:
           "Golden Lane (30–45 min): tiny 16th-century houses, Kafka's No. 22, armour corridor upstairs.",
         location: "Golden Lane",
@@ -895,6 +958,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "1:00 PM",
+        image: "praguecathedral03",
         description:
           "St. Vitus Cathedral (45–60 min): Mucha window, St. John of Nepomuk's silver tomb, St. Wenceslas Chapel. On Christmas Day it opens only around 1 PM.",
         location: "St. Vitus Cathedral",
@@ -902,6 +966,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "2:00 PM",
+        image: "19-7-16-prague-castle-12-28395711206",
         description:
           "Eastern terrace overlook by the Old Castle Stairs in daylight, looking over Malá Strana and Old Town. Then walk down the stairs to Malostranská.",
         location: "Old Castle Stairs",
@@ -923,6 +988,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "4:15 PM",
+        image: "museo-nacional-praga-republica-checa-2022-07-02-dd",
         remind: "National Museum",
         description:
           "National Museum (open 10 AM–6 PM today). Focus on the special exhibition \"The Jewish Museum in Prague: 120 Years\", then the grand staircase and the domed Pantheon hall. If time allows, see the Kinsky Library maps & old travel guides exhibition. E-ticket bought: \"The Museum complex\", 1 adult, 360 CZK (ticket no. 10586683004, valid until 14 Jan 2027). Show the e-ticket code on your phone at the entrance; no box office queue.",
@@ -932,6 +998,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "6:00 PM",
+        image: "prague-praha-2014-holmstad-vaclavplassen-i-nybyen-",
         remind: "Wenceslas Square Market",
         description:
           "Walk down Wenceslas Square to the Christmas market. Dinner at the stalls under the lights. Option if it's too cold to eat standing: Kavárna Lucerna, the 1920s café upstairs in Lucerna Palace (your next stop), for a warm sit-down with soup or a light meal and cake. Check its Christmas Day hours.",
@@ -940,6 +1007,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "6:20 PM",
+        image: "palac-lucerna-praha-02",
         description:
           "Quick look inside Lucerna Palace (~10 min): David Černý #5, St. Wenceslas riding an upside-down dead horse, hangs from the glass dome of the shopping passage. Enter from Vodičkova or Štěpánská, 2 min off Wenceslas Square. Free.",
         location: "Lucerna Palace, Vodičkova 36, Prague",
@@ -1055,12 +1123,14 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "9:40 AM",
+        image: "wien-hundertwasserhaus-03",
         description: "Hundertwasser House (exterior) and Hundertwasser Village. Quiet this early.",
         location: "Hundertwasserhaus",
         tags: ["Free"],
       },
       {
         time: "10:00 AM",
+        image: "wien-kunsthauswien-a",
         remind: "Kunst Haus Wien",
         description: "Kunst Haus Wien – Museum Hundertwasser (5 min walk). ~90 min.",
         location: "Kunst Haus Wien",
@@ -1073,6 +1143,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "12:30 PM",
+        image: "demel-aussen",
         description:
           "Last coffee & cake: Café Demel (Kaiserschmarrn, Melange) or Café Landtmann.",
         location: "Café Demel",
@@ -1080,6 +1151,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "12:30 PM",
+        image: "wiener-schnitzel02",
         description:
           "Option instead of coffee & cake: a last Wiener Schnitzel at Kaffee Alt Wien, a classic old-town café a few minutes from Stephansplatz. Check Sunday hours before going.",
         location: "Kaffee Alt Wien, Bäckerstraße 9, 1010 Wien",
@@ -1087,6 +1159,7 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "2:30 PM",
+        image: "wien-kohlmarkt-43898351574",
         description: "Final stroll: Graben, Kohlmarkt, Stephansplatz.",
         tags: ["Free"],
       },

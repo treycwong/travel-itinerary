@@ -8,7 +8,7 @@
  * On install, every trip page is downloaded together with the JS/CSS/fonts it
  * needs, so the whole itinerary opens offline even if a page was never visited.
  */
-const CACHE = "trey-travel-v1";
+const CACHE = "trey-travel-v2";
 const PAGES = ["/", "/trips/winter-2026"];
 const EXTRAS = ["/manifest.webmanifest", "/images/winter.png", "/icons/icon-192.png"];
 
@@ -25,6 +25,13 @@ async function precache() {
     } catch (_) {
       /* offline during install — runtime caching will fill in later */
     }
+  }
+  // Itinerary photos: listed in a small index so they're saved for offline too.
+  try {
+    const res = await fetch("/images/itinerary/index.json", { cache: "no-store" });
+    if (res.ok) for (const url of await res.json()) assets.add(url);
+  } catch (_) {
+    /* offline during install */
   }
   await Promise.all(
     [...assets].map((url) => cache.add(url).catch(() => undefined)),
