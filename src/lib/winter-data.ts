@@ -84,6 +84,7 @@ export const itineraryData: ItineraryDay[] = [
     date: "Thursday, Dec 17",
     title: "Arrival & MuseumsQuartier",
     city: "Vienna",
+    effort: { level: 2, label: "Moderate", distance: "~5 km", note: "after a long-haul flight with jet lag; home by ~8 PM" },
     activities: [
       {
         time: "12:15 PM",
@@ -148,6 +149,7 @@ export const itineraryData: ItineraryDay[] = [
     date: "Friday, Dec 18",
     title: "Old Masters & Imperial Vienna",
     city: "Vienna",
+    effort: { level: 4, label: "Hard", distance: "~7 km", note: "two big museums (~4.5 h on your feet inside), then two markets until ~8 PM" },
     activities: [
       {
         time: "9:00 AM",
@@ -230,6 +232,7 @@ export const itineraryData: ItineraryDay[] = [
     date: "Saturday, Dec 19",
     title: "Mozart, Stadtpark & Musikverein",
     city: "Vienna",
+    effort: { level: 4, label: "Hard", distance: "~9 km", note: "every stop on foot; out 8:30 AM–10 PM, seated at the concert" },
     activities: [
       {
         time: "8:30 AM",
@@ -341,6 +344,7 @@ export const itineraryData: ItineraryDay[] = [
     date: "Sunday, Dec 20",
     title: "Schönbrunn & Belvedere",
     city: "Vienna",
+    effort: { level: 4, label: "Hard", distance: "~8 km", note: "Gloriette hill climb, two palaces; 6 AM start tomorrow" },
     activities: [
       {
         time: "8:30 AM",
@@ -421,6 +425,7 @@ export const itineraryData: ItineraryDay[] = [
     date: "Monday, Dec 21",
     title: "Hallstatt Day Trip",
     city: "Hallstatt",
+    effort: { level: 3, label: "Moderate", distance: "~4 km", note: "6 AM wake-up, ~8 h on the bus, icy lakeside paths; back 8:30 PM" },
     activities: [
       {
         time: "6:00 AM",
@@ -908,13 +913,20 @@ export const itineraryData: ItineraryDay[] = [
         time: "6:00 PM",
         remind: "Wenceslas Square Market",
         description:
-          "Walk down Wenceslas Square to the Christmas market. Dinner at the stalls under the lights. Option: instead, eat at Kantýna (Politických vězňů 5, 3 min from the National Museum), the butcher-shop canteen: pick steak tartare, schnitzel or roast meats at the counter, priced by weight, plus a beer. Leave the museum ~5:40, eat 5:45–6:25, then walk down through the market to the concert. Check its Christmas Day hours. Either way, duck into the Lucerna Passage (off the square, Štěpánská/Vodičkova) for David Černý #5: St. Wenceslas riding an upside-down dead horse.",
+          "Walk down Wenceslas Square to the Christmas market. Dinner at the stalls under the lights. Option: instead, eat at Kantýna (Politických vězňů 5, 3 min from the National Museum), the butcher-shop canteen: pick steak tartare, schnitzel or roast meats at the counter, priced by weight, plus a beer. Leave the museum ~5:40, eat 5:45–6:25, then walk down through the market to the concert. Check its Christmas Day hours.",
         location: "Wenceslas Square",
         tags: ["Food"],
       },
       {
+        time: "6:20 PM",
+        description:
+          "Quick look inside Lucerna Palace (~10 min): David Černý #5, St. Wenceslas riding an upside-down dead horse, hangs from the glass dome of the shopping passage. Enter from Vodičkova or Štěpánská, 2 min off Wenceslas Square. Free. If you ate at Kantýna, stop here on your way down the square.",
+        location: "Lucerna Palace, Vodičkova 36, Prague",
+        tags: ["Free"],
+      },
+      {
         time: "6:35 PM",
-        description: "Walk from Wenceslas Square through Old Town to the Klementinum (~15 min). Arrive by 6:45 when the doors open.",
+        description: "Walk from Lucerna through Old Town to the Klementinum (~20 min). Doors open at 6:45; aim to arrive by ~6:55.",
         tags: ["Transport"],
       },
       {
@@ -1006,6 +1018,7 @@ export const itineraryData: ItineraryDay[] = [
     date: "Sunday, Dec 27",
     title: "Hundertwasser & Departure",
     city: "Vienna",
+    effort: { level: 2, label: "Moderate", distance: "~5 km", note: "checkout and luggage, then a long flight home" },
     activities: [
       {
         time: "8:30 AM",
