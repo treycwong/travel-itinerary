@@ -904,10 +904,10 @@ export const itineraryData: ItineraryDay[] = [
         time: "4:15 PM",
         remind: "National Museum",
         description:
-          "National Museum (open 10 AM–6 PM today). Focus on the special exhibition \"The Jewish Museum in Prague: 120 Years\", then the grand staircase and the domed Pantheon hall. If time allows, see the Kinsky Library maps & old travel guides exhibition. Basic ticket 360 CZK. Walk in, or buy online / at the ticket machine to skip the box office.",
+          "National Museum (open 10 AM–6 PM today). Focus on the special exhibition \"The Jewish Museum in Prague: 120 Years\", then the grand staircase and the domed Pantheon hall. If time allows, see the Kinsky Library maps & old travel guides exhibition. E-ticket bought: \"The Museum complex\", 1 adult, 360 CZK (ticket no. 10586683004, valid until 14 Jan 2027). Show the e-ticket code on your phone at the entrance; no box office queue.",
         location: "National Museum, Václavské náměstí 68, Praha",
         url: "https://www.nm.cz/en",
-        tags: ["Not Booked"],
+        tags: ["Booked"],
       },
       {
         time: "6:00 PM",
