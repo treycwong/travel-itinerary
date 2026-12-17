@@ -111,20 +111,29 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "2:45 PM",
-        description: "Walk from Wombat's along the Naschmarkt to Karlsplatz (~10 min).",
+        description: "Walk from Wombat's to your museum: Karlsplatz for Albertina Modern (~10 min along the Naschmarkt) or MuseumsQuartier for mumok (~12 min).",
       },
       {
         time: "3:00 PM",
         remind: "Albertina Modern",
         description:
-          "Albertina Modern (Karlsplatz 5), modern and contemporary art, ~75 min. Not in the Flexi Pass: buy at the desk and show the City Card in the ivie app for €2 off (~€15.90 instead of €17.90). Open daily 10 AM–6 PM. If jet lag hits hard, skip it; it also fits on Dec 19 next to Karlskirche.",
+          "Option A: Albertina Modern (Karlsplatz 5), modern and contemporary art, ~75 min. Not in the Flexi Pass: buy at the desk and show the City Card in the ivie app for €2 off (~€15.90 instead of €17.90). Open daily 10 AM–6 PM. If jet lag hits hard, skip it; it also fits on Dec 19 next to Karlskirche.",
         location: "Albertina Modern, Karlsplatz 5, 1010 Wien",
         url: "https://www.albertina.at/en/albertina-modern/",
         tags: ["City Card"],
       },
       {
+        time: "3:00 PM",
+        image: "museumsquartier-wien-sept-2020-1",
+        description:
+          "Option B: mumok (Museum of Modern Art, MuseumsQuartier), ~75 min. The dark basalt cube with Warhol, Pop Art and Viennese Actionism. 20% off with the City Card (~€14.40). It's also on the Flexi Pass list, so use a spare Flexi entry if you have one. Closer to Volksgarten afterwards.",
+        location: "mumok, Museumsplatz 1, 1070 Wien",
+        url: "https://www.mumok.at/en",
+        tags: ["Optional", "City Card"],
+      },
+      {
         time: "4:15 PM",
-        description: "Walk past the State Opera and along the Ring to Volksgarten (~20 min).",
+        description: "Walk to Volksgarten: ~20 min from Albertina Modern past the State Opera and along the Ring, or ~5 min from mumok across the Ring.",
       },
       {
         time: "4:30 PM",
