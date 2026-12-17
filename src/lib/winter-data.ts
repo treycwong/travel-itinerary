@@ -110,14 +110,21 @@ export const itineraryData: ItineraryDay[] = [
         url: "https://www.wombats-hostels.com/vienna/naschmarkt",
       },
       {
+        time: "2:45 PM",
+        description: "Walk from Wombat's along the Naschmarkt to Karlsplatz (~10 min).",
+      },
+      {
         time: "3:00 PM",
-        image: "museumsquartier-wien-sept-2020-1",
-        remind: "MuseumsQuartier",
+        remind: "Albertina Modern",
         description:
-          "MuseumsQuartier (12 min walk). Pick ONE for ~90 min on day one: mumok (modern art, 20% off with City Card, €14.40) or the Leopold Museum (Schiele & Klimt).",
-        location: "MuseumsQuartier",
-        url: "https://www.mqw.at/en",
-        tags: ["City Card", "Not Booked"],
+          "Albertina Modern (Karlsplatz 5), modern and contemporary art, ~75 min. Not in the Flexi Pass: buy at the desk and show the City Card in the ivie app for €2 off (~€15.90 instead of €17.90). Open daily 10 AM–6 PM. If jet lag hits hard, skip it; it also fits on Dec 19 next to Karlskirche.",
+        location: "Albertina Modern, Karlsplatz 5, 1010 Wien",
+        url: "https://www.albertina.at/en/albertina-modern/",
+        tags: ["City Card"],
+      },
+      {
+        time: "4:15 PM",
+        description: "Walk past the State Opera and along the Ring to Volksgarten (~20 min).",
       },
       {
         time: "4:30 PM",
