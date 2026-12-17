@@ -145,8 +145,16 @@ export const itineraryData: ItineraryDay[] = [
         tags: ["Food"],
       },
       {
-        time: "7:30 PM",
-        description: "U2 / walk back to the hostel. Early night to reset your body clock.",
+        time: "7:15 PM",
+        description:
+          "Café Landtmann (Universitätsring 4, 3 min across the Ring from Rathausplatz, next to the Burgtheater). Order the house apfelstrudel with whipped cream and a Melange as a set, ~€14.80 (Melange alone ~€6.90). City Card: 20% off food and drinks, once only, so show the ivie QR when you order, not when you pay (~€11.85 after discount). Open until midnight Mon–Sat.",
+        location: "Café Landtmann, Universitätsring 4, 1010 Wien",
+        url: "https://www.landtmann.at/en/",
+        tags: ["Food", "City Card"],
+      },
+      {
+        time: "8:30 PM",
+        description: "U2 from Rathaus or Schottentor back to the hostel. Early night to reset your body clock.",
       },
     ],
     tips: [
