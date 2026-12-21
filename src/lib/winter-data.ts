@@ -635,7 +635,7 @@ export const itineraryData: ItineraryDay[] = [
     date: "Wednesday, Dec 23",
     title: "Kafka Trail, Malá Strana & Rudolfinum Concert",
     city: "Prague",
-    effort: { level: 3, label: "Moderate", distance: "~6 km", note: "tower stairs; rest at Czech Inn 2:30–5 PM before the concert" },
+    effort: { level: 3, label: "Moderate", distance: "~6 km", note: "tower stairs; rest at Czech Inn ~3:45–5:15 PM before the concert" },
     activities: [
       {
         time: "8:00 AM",
@@ -716,10 +716,29 @@ export const itineraryData: ItineraryDay[] = [
         tags: ["Food"],
       },
       {
+        time: "2:00 PM",
+        description:
+          "Tram 22 from Malá Strana (Malostranská or Újezd) to Národní třída (~10 min). The same tram runs on to Czech Inn later.",
+        tags: ["Transport"],
+      },
+      {
         time: "2:15 PM",
+        description:
+          "Phono.cz record shop: records across all genres, plus old Czech and foreign turntables and rare hi-fi gear it sells and services. Normally open Tue–Fri 1–7 PM; check pre-Christmas hours.",
+        location: "Phono.cz, Opatovická 156/24, Praha 1",
+      },
+      {
+        time: "2:55 PM",
+        image: "palac-lucerna-praha-02",
+        description:
+          "Walk ~10 min to Happy Feet inside Lucerna Palace: a small, high-quality record selection with a separate soul, funk and jazz section. Normally open Mon–Thu 12–7 PM. (It's closed when you pass Lucerna again on Christmas Day.)",
+        location: "Happy Feet, Vodičkova 36, Praha 1",
+      },
+      {
+        time: "3:30 PM",
         remind: "Rest at Czech Inn",
         description:
-          "Back to Czech Inn: Metro A from Malostranská to Náměstí Míru (~10 min), then tram 22 two stops to Krymská. Rest, shower and get ready for the concert.",
+          "Back to Czech Inn: Metro A from Můstek to Náměstí Míru (2 stops), then tram 22 two stops to Krymská (~15–20 min). Rest, shower and get ready for the concert.",
         location: "Czech Inn, Francouzská 240/76",
         tags: ["Rest", "Transport"],
       },
