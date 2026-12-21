@@ -624,168 +624,125 @@ export const itineraryData: ItineraryDay[] = [
   {
     dayNumber: 7,
     date: "Wednesday, Dec 23",
-    title: "Charles Bridge, Petřín & Strahov Library",
+    title: "Kafka Trail, Malá Strana & Rudolfinum Concert",
     city: "Prague",
-    effort: { level: 4, label: "Hard", distance: "~10 km", note: "Petřín hill, tower stairs; on your feet 8:30 AM–8 PM" },
+    effort: { level: 3, label: "Moderate", distance: "~6 km", note: "tower stairs; rest at Czech Inn 2:30–5 PM before the concert" },
     activities: [
       {
-        time: "7:15 AM",
-        description:
-          "Tram from Czech Inn to Old Town (~25 min). Grab a small pastry or snack before you go; breakfast is at 9:30.",
+        time: "8:00 AM",
+        description: "Tram from Czech Inn to Národní třída (~25 min).",
         tags: ["Transport"],
       },
       {
-        time: "7:45 AM",
-        image: "prague-07-2016-view-from-lesser-town-tower-of-char",
+        time: "8:30 AM",
         description:
-          "Charles Bridge at sunrise (~7:55 AM): nearly empty, with soft light on Prague Castle. Walk out to the middle for photos, then back to the Old Town side.",
-        location: "Charles Bridge, Prague",
-        tags: ["Free"],
+          "Breakfast at Café Louvre (Národní 22), the grand first-floor café where Kafka himself came. Backup: Café Slavia across the street, facing the river and the castle.",
+        location: "Café Louvre, Národní 22, Praha",
+        tags: ["Food"],
       },
       {
-        time: "8:25 AM",
-        description: "Walk ~15 min through Old Town to Quadrio.",
-        tags: ["Transport"],
-      },
-      {
-        time: "8:45 AM",
+        time: "9:15 AM",
         image: "david-cerny-franz-kafka-opposite-orientation-2014",
         description:
-          "David Černý #1: Franz Kafka's rotating head, the giant mirrored sculpture at Quadrio, 5 min from Café Louvre. It turns on the hour and every few minutes. Then walk toward Old Town via Husova street and look up at the corner of Husova & Skořepka for Černý #2, the Hanging Man (Sigmund Freud dangling from a pole).",
+          "David Černý #1: Franz Kafka's rotating head, the giant mirrored sculpture at Quadrio, 5 min from Café Louvre. Then walk toward Old Town via Husova street and look up at the corner of Husova & Skořepka for Černý #2, the Hanging Man (Sigmund Freud dangling from a pole).",
         location: "Franz Kafka Statue, Quadrio",
         tags: ["Free"],
       },
       {
-        time: "9:00 AM",
-        image: "mestska-knihovna-stare-mesto-praha-1-marianske-nam",
+        time: "9:45 AM",
         description:
-          "Municipal Library of Prague (Mariánské náměstí 1): see Idiom, Matej Krén's tower of 8,000 books with mirrors that make it look endless. Free. Peek inside the opening. Idiom opens 9 AM; at Christmas the queue can reach 2 hours, so be there at opening. Check holiday hours before going.",
-        location: "Municipal Library of Prague, Mariánské náměstí 98/1, Praha",
-        url: "https://microsite.mlp.cz/en/idiom",
-        tags: ["Free"],
-      },
-      {
-        time: "9:30 AM",
-        description:
-          "Breakfast at café 11: a buchta and coffee, sitting down. A small café behind the New Town Hall, 2 min from the library.",
-        location: "café 11, Linhartská 134/2, Praha",
-        tags: ["Food"],
-      },
-      {
-        time: "10:00 AM",
-        image: "klementinum-z-marianskeho-nam-4",
-        description:
-          "Walk through the Klementinum courtyards from Mariánské náměstí to Karlova Street (free), then cross Charles Bridge again into Malá Strana.",
-        location: "Klementinum",
+          "Kafka's birthplace on náměstí Franze Kafky, next to St. Nicholas Church at the corner of Old Town Square. Look for the bust of Kafka on the building.",
+        location: "náměstí Franze Kafky, Praha",
         tags: ["Free"],
       },
       {
         time: "10:00 AM",
-        description:
-          "Budget local stop: Bistro Quido on Platnéřská, 2 min from the Klementinum courtyards. A no-frills Czech bistro with chalkboard menus and a pastry counter, most items under 100 CZK. Grab a cheap snack or pastry to carry for the afternoon.",
-        location: "Bistro Quido, Platnéřská, Praha 1",
-        tags: ["Optional", "Food"],
-      },
-      {
-        time: "10:25 AM",
-        image: "kampa5",
-        description:
-          "Malá Strana lanes and Kampa Island along the river (~40 min). Find David Černý #3: the giant bronze crawling babies with barcode faces outside Museum Kampa. Then the John Lennon Wall on Velkopřevorské náměstí, a 2 min walk from Kampa: an ever-changing wall of graffiti, lyrics and peace messages. Free; snap a photo and add a message if you like.",
-        location: "Kampa Island",
-        tags: ["Free"],
-      },
-      {
-        time: "10:25 AM",
-        image: "kafka-museum-panoramio-1",
-        description:
-          "Option instead of Kampa: the Franz Kafka Museum, 3 min from Shakespeare and Sons. You'll still see David Černý's \"Piss\" sculpture in its courtyard either way.",
-        location: "Franz Kafka Museum, Cihelná 2b, Praha",
-        tags: ["Optional", "Not Booked"],
-      },
-      {
-        time: "11:00 AM",
-        description:
-          "Shakespeare and Sons, Prague's best-loved English bookstore, with two floors of new and used books, by the river next to Charles Bridge. Opens 11 AM. On the way, pop into the Franz Kafka Museum courtyard (Cihelná 2b, 2 min) for David Černý #4: \"Piss\", two mechanical figures peeing on a map of Czechia.",
-        location: "Shakespeare and Sons, U Lužického semináře 10, Praha",
-      },
-      {
-        time: "11:45 AM",
-        image: "svickova-na-smetane",
-        description:
-          "Lunch at Lokál U Bílé kuželky, 3 min from Shakespeare and Sons. Order the svíčková (beef sirloin in creamy vegetable sauce with bread dumplings, cranberries and whipped cream), the house signature, with a tank Pilsner Urquell. Opens 11 AM; go early, it gets busy.",
-        location: "Lokál U Bílé kuželky, Míšeňská 12, Praha",
-        tags: ["Food"],
-      },
-      {
-        time: "12:45 PM",
-        image: "petrinska-rozhledna-prague",
-        description:
-          "Up Petřín Hill (funicular from Újezd if running, or a 25 min walk). Petřín Tower for the city view.",
-        location: "Petřín Tower",
-        tags: ["Not Booked"],
-      },
-      {
-        time: "1:45 PM",
-        image: "praha-hradcany-strahovsky-klaster-pohled-z-ulice-u",
-        remind: "Strahov Library",
-        description:
-          "Walk 10 min along the ridge to Strahov Monastery. Strahov Library: Theological and Philosophical Halls. Buy tickets at the door; no time slot needed. ~45 min. Quick look from the Strahov viewpoint on the way out.",
-        location: "Strahov Library",
-        url: "https://www.strahovskyklaster.cz/en",
-        tags: ["Not Booked"],
-      },
-      {
-        time: "2:45 PM",
-        description: "Tram 22 from Pohořelec down to Old Town (~25 min).",
-        tags: ["Transport"],
-      },
-      {
-        time: "3:30 PM",
         image: "astronomical-clock-8341899828",
         remind: "Old Town Hall Tower",
         description:
-          "Old Town Hall Tower & Astronomical Clock (Klook general ticket, Dec 23). Show your voucher at the \"priority\" checkout, then go to the 3rd floor of the tower. Rooftops and castle in daylight, then sunset (~4 PM) as the market lights come on. No re-entry.",
+          "Old Town Hall Tower & Astronomical Clock (Klook general ticket, Dec 23). Show your voucher at the \"priority\" checkout, then go to the 3rd floor of the tower. Opening time means the shortest queue and clear morning views of the rooftops and castle. ~40 min. No re-entry.",
         location: "Old Town Hall Tower",
         tags: ["Booked"],
       },
       {
-        time: "4:15 PM",
+        time: "10:45 AM",
         description:
-          "Walk 5 min to the Franz Kafka Bookshop: Kafka, Prague and Jewish history titles, many in English.",
+          "Franz Kafka Bookshop, a few minutes away: Kafka, Prague and Jewish history titles, many in English. Be back below the clock for the 11 AM show.",
         location: "Franz Kafka Bookshop, Prague",
       },
       {
-        time: "4:30 PM",
-        description:
-          "Budget local option on the way to Můstek: Havelská Koruna (Havelská 23), an old-school self-service Czech canteen by the Havel Market. Take a tray and point at goulash, svíčková, fruit dumplings or soups, all cheap and filling. Good for an early dinner if you'd rather sit down than eat at the Náměstí Míru market later. Check its closing time.",
-        location: "Havelská Koruna, Havelská 23, Praha 1",
-        tags: ["Optional", "Food"],
+        time: "11:00 AM",
+        description: "Astronomical Clock show on the hour, from the square below the tower.",
+        location: "Prague Astronomical Clock",
+        tags: ["Free"],
       },
       {
-        time: "4:40 PM",
+        time: "11:15 AM",
+        description:
+          "Cross Charles Bridge into Malá Strana. Shakespeare and Sons, Prague's best-loved English bookstore, with two floors of new and used books, by the river next to the bridge. Opens 11 AM.",
+        location: "Shakespeare and Sons, U Lužického semináře 10, Praha",
+      },
+      {
+        time: "12:00 PM",
+        image: "kafka-museum-panoramio-1",
+        description:
+          "Franz Kafka Museum, 3 min from Shakespeare and Sons: first editions, letters, diaries, manuscripts and photos. ~1 hour. Open daily 10 AM–6 PM, 300 CZK at the door. In the courtyard, David Černý #3: \"Piss\" (Proudy), two mechanical figures peeing on a map of Czechia.",
+        location: "Franz Kafka Museum, Cihelná 2b, Praha",
+        tags: ["Not Booked"],
+      },
+      {
+        time: "1:00 PM",
+        image: "kampa5",
+        description:
+          "Kampa Island along the river (~30 min). Find David Černý #4: the giant bronze crawling babies with barcode faces outside Museum Kampa. The John Lennon Wall on Velkopřevorské náměstí is a 2 min walk away.",
+        location: "Kampa Island",
+        tags: ["Free"],
+      },
+      {
+        time: "1:30 PM",
+        image: "svickova-na-smetane",
+        description:
+          "Lunch at Lokál U Bílé kuželky (Míšeňská 12), near the Malá Strana end of Charles Bridge: svíčková with a tank Pilsner Urquell. Lighter option: coffee and a bite at Kafe Damu or Grounds coffee.",
+        location: "Lokál U Bílé kuželky, Míšeňská 12, Praha",
+        tags: ["Food"],
+      },
+      {
+        time: "2:15 PM",
         remind: "Rest at Czech Inn",
         description:
-          "Rest at Czech Inn. Metro A from Můstek to Náměstí Míru (2 stops), then tram 22 two stops to Krymská (~20 min door to door). Feet up until 5:55 PM, then tram 22 back two stops to Náměstí Míru (or walk 10 min).",
+          "Back to Czech Inn: Metro A from Malostranská to Náměstí Míru (~10 min), then tram 22 two stops to Krymská. Rest, shower and get ready for the concert.",
         location: "Czech Inn, Francouzská 240/76",
         tags: ["Rest", "Transport"],
       },
       {
-        time: "6:15 PM",
-        image: "14-of-15-st-ludmilla-basilica-prague-czech-rep",
-        remind: "Náměstí Míru Christmas Market",
+        time: "5:15 PM",
         description:
-          "Christmas market dinner at Náměstí Míru in front of the lit-up St. Ludmila Church. A local Vinohrady market with a more varied menu than Old Town. Stalls close at 8 PM. It's also close to Czech Inn, so the ride home is short.",
-        location: "Náměstí Míru Christmas Market",
+          "Leave for the Rudolfinum: tram 22 to Náměstí Míru, then Metro A to Staroměstská (~25 min door to door). Aim to arrive by 5:30 PM to leave your coat at the cloakroom.",
+        tags: ["Transport"],
+      },
+      {
+        time: "6:00 PM",
+        remind: "Rudolfinum Christmas Concert",
+        description:
+          "Christmas Concert of the Prague Philharmonic Chamber Orchestra in Dvořák Hall: Vivaldi's Winter, Bach's Toccata & Fugue, Handel, Pachelbel's Canon, Mozart, Adeste Fideles and Widor's organ Toccata to finish. Ground floor, Row 16, Seat 20 (Category D). eTicket on your phone.",
+        location: "Rudolfinum, Alšovo nábřeží 12, Praha",
+        url: "https://www.concertsofprague.com/",
+        tags: ["Booked"],
+      },
+      {
+        time: "~7:30 PM",
+        description:
+          "Dinner after the concert: Lokál Dlouhá (~10 min walk) or Pivovar Národní. Then tram home.",
+        location: "Lokál Dlouhá, Dlouhá 33, Praha",
         tags: ["Food"],
       },
     ],
     tips: [
-      "Klementinum tours are sold out. Strahov Library replaces it, and today is your only chance: it's closed on Dec 24 & 25.",
-      "Strahov Library: last entry ~4:30 PM. Pay the small photo fee if you want pictures.",
-      "Letná Park is in the opposite direction from Petřín. Skip it today, or swap it in instead of Petřín.",
-      "Backup dinners if you'd rather sit down: Pivovar Národní, Havelská Koruna or Lokal.",
+      "The Old Town Hall Tower ticket is for Dec 23 only and can't be rescheduled. Last admission is 6:20 PM, but the morning slot keeps the afternoon free to rest.",
+      "Skipped today to save energy: Petřín Tower, Strahov Library, the Municipal Library's Idiom and the Klementinum courtyards. Strahov Library is closed Dec 24 & 25, so it's off the trip this time.",
       "Bookstores: many shops close at noon on Dec 24 and stay shut Dec 25–26, so today is your bookstore day.",
-      "Rest break: the 3:30 PM tower ticket leaves no room for a midday break, so the rest comes after it. You'll see the tree lights animate and the Astronomical Clock chime tomorrow (1 PM and from 4:30 PM).",
+      "Concert dress: smart casual is fine. Applause between movements is common, but waiting for the bow is safest.",
+      "You'll see the Kafka statue by the Spanish Synagogue tomorrow on the Jewish Quarter walk.",
     ],
   },
   {
@@ -931,7 +888,7 @@ export const itineraryData: ItineraryDay[] = [
       {
         time: "9:00 AM",
         description:
-          "Strahov Monastery courtyard and viewpoint. Free, no ticket needed. The library is closed today; you visited it on Dec 23.",
+          "Strahov Monastery courtyard and viewpoint. Free, no ticket needed. The library is closed today.",
         location: "Strahov Monastery",
         tags: ["Free"],
       },
