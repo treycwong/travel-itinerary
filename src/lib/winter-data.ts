@@ -991,7 +991,7 @@ export const itineraryData: ItineraryDay[] = [
         image: "prague-praha-2014-holmstad-vaclavplassen-i-nybyen-",
         remind: "Wenceslas Square Market",
         description:
-          "Walk down Wenceslas Square to the Christmas market. Dinner at the stalls under the lights. Option if it's too cold to eat standing: Kavárna Lucerna, the 1920s café upstairs in Lucerna Palace (your next stop), for a warm sit-down with soup or a light meal and cake. Check its Christmas Day hours.",
+          "Walk down Wenceslas Square to the Christmas market. Browse the stalls under the lights with a svařák (mulled wine), but save your appetite for Christmas dinner.",
         location: "Wenceslas Square",
         tags: ["Food"],
       },
@@ -1004,31 +1004,26 @@ export const itineraryData: ItineraryDay[] = [
         tags: ["Free"],
       },
       {
-        time: "6:35 PM",
-        description: "Walk from Lucerna through Old Town to the Klementinum (~20 min). Doors open at 6:45; aim to arrive by ~6:55.",
-        tags: ["Transport"],
+        time: "6:45 PM",
+        remind: "Christmas dinner",
+        description:
+          "Christmas dinner at Café Imperial (Na Poříčí 15, ~15 min walk from Lucerna): a grand 1914 Art Deco café with ceramic-tiled walls and ceiling. Roast goose is on the menu for Dec 24 & 25, a classic Czech Christmas dish. Book a table ahead. Backup: Červený Jelen (Hybernská 5, 5 min from Café Imperial), open from Christmas Eve through New Year. Budget backup: Lokál Dlouhá.",
+        location: "Café Imperial, Na Poříčí 15, Praha",
+        tags: ["Food", "Not Booked"],
       },
       {
-        time: "7:00 PM",
-        remind: "Mirror Chapel concert",
+        time: "8:30 PM",
         description:
-          "Christmas Classical Concert in the Baroque Mirror Chapel, Klementinum (7–8 PM). Doors open at 6:45 PM, 15 min before the start. 1 adult, Category C (rows 13–17), English booklet. Reserved for RM 152.91; your card is charged on Dec 22. Have the ticket ready. Trio: soprano Eva Müllerová, piano Stanislav Gallin, violin Viktor Mazáček. Programme: Adeste Fideles, Vivaldi Spring & Winter, Beethoven Emperor Concerto (Adagio), Smetana's Moldau, Bizet's Habanera, Chopin Nocturne in C♯ minor, Ave Maria, Beethoven 5 (Allegro), Czech & European carols, Silent Night. Listen for how the very live Baroque room carries the soprano and the carols.",
-        location: "Mirror Chapel, Klementinum, Mariánské náměstí, Praha",
-        tags: ["Booked"],
-      },
-      {
-        time: "8:05 PM",
-        description:
-          "Option: Charles Bridge at night. The bridge starts 2–3 min from the Klementinum. Walk out to the middle for the lit-up Prague Castle and St. Vitus over the river, then back (~20–25 min round trip; the bridge is about 500 m long). Then walk ~15 min to U Pinkasů, arriving ~8:45.",
+          "Walk off dinner (~15 min) to Old Town Square for the lit-up Christmas tree, then on to Charles Bridge. Walk out to the middle for Prague Castle and St. Vitus lit up over the river, then back (~20–25 min round trip).",
         location: "Charles Bridge, Prague",
         tags: ["Optional", "Free"],
       },
       {
-        time: "8:15 PM",
+        time: "9:30 PM",
         description:
-          "Pilsner Urquell at U Pinkasů (since 1843), the first pub in Prague to pour it, at the bottom of Wenceslas Square (~12 min walk from the Klementinum). Christmas Day hours may be shorter, so check before going.",
+          "Nightcap option: Pilsner Urquell at U Pinkasů (since 1843), the first pub in Prague to pour it, at the bottom of Wenceslas Square. Christmas Day hours may be shorter, so check before going. Otherwise, head back to Czech Inn and pack for tomorrow's 11:35 AM bus.",
         location: "U Pinkasů, Jungmannovo náměstí 16, Praha",
-        tags: ["Food"],
+        tags: ["Optional", "Food"],
       },
     ],
     tips: [
@@ -1036,7 +1031,8 @@ export const itineraryData: ItineraryDay[] = [
       "St. Vitus opened only 1:00–3:30 PM on Christmas Day last year, so it's slotted at 1 PM. Check hrad.cz closer to the date.",
       "Your 72 h pass expires ~5:20 PM today. Buy single tickets in the PID Lítačka app after that.",
       "Rest break swaps: the castle sunset (3:30 PM) is traded for a midday rest; you still have the sunrise and the daylight view from the Old Castle Stairs.",
-      "St. Nicholas Church on Old Town Square (moved from Dec 24): look in after the concert if it's open, 5 min from the Klementinum.",
+      "St. Nicholas Church on Old Town Square (moved from Dec 24): look in on the way to Charles Bridge if it's open.",
+      "Christmas Day dinner: many restaurants close over the holidays, so book Café Imperial (or a backup) before you go. Mirror Chapel concert cancelled.",
     ],
   },
   {
