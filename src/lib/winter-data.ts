@@ -607,11 +607,20 @@ export const itineraryData: ItineraryDay[] = [
         url: "https://czech-inn.com/",
       },
       {
-        time: "7:00 PM",
+        time: "6:30 PM",
+        image: "14-of-15-st-ludmilla-basilica-prague-czech-rep",
+        remind: "Náměstí Míru Christmas Market",
         description:
-          "Krymská street bars, Lya Beer café. Dinner and Pilsner Urquell at Pivnice Na Tržišti.",
-        location: "Krymská, Vršovice",
+          "Christmas market dinner at Náměstí Míru in front of the lit-up St. Ludmila Church: a local Vinohrady market with a more varied menu than Old Town. Try svařák (mulled wine), klobása and trdelník. Stalls close around 8 PM. It's ~10 min walk or two stops on tram 22 from Czech Inn.",
+        location: "Náměstí Míru Christmas Market",
         tags: ["Food"],
+      },
+      {
+        time: "8:00 PM",
+        description:
+          "If you still have energy: Krymská street bars, Lya Beer café, or Pilsner Urquell at Pivnice Na Tržišti. Otherwise, straight back to rest.",
+        location: "Krymská, Vršovice",
+        tags: ["Optional", "Food"],
       },
     ],
     tips: [
