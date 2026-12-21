@@ -1012,7 +1012,7 @@ export const itineraryData: ItineraryDay[] = [
         time: "7:00 PM",
         remind: "Mirror Chapel concert",
         description:
-          "Christmas Classical Concert in the Baroque Mirror Chapel, Klementinum (7–8 PM). Doors open at 6:45 PM, 15 min before the start. 1 adult, Category C (rows 13–17), English booklet. Reserved for RM 152.91; your card is charged on Dec 22. Have the ticket ready.",
+          "Christmas Classical Concert in the Baroque Mirror Chapel, Klementinum (7–8 PM). Doors open at 6:45 PM, 15 min before the start. 1 adult, Category C (rows 13–17), English booklet. Reserved for RM 152.91; your card is charged on Dec 22. Have the ticket ready. Trio: soprano Eva Müllerová, piano Stanislav Gallin, violin Viktor Mazáček. Programme: Adeste Fideles, Vivaldi Spring & Winter, Beethoven Emperor Concerto (Adagio), Smetana's Moldau, Bizet's Habanera, Chopin Nocturne in C♯ minor, Ave Maria, Beethoven 5 (Allegro), Czech & European carols, Silent Night. Listen for how the very live Baroque room carries the soprano and the carols.",
         location: "Mirror Chapel, Klementinum, Mariánské náměstí, Praha",
         tags: ["Booked"],
       },
