@@ -778,76 +778,64 @@ export const itineraryData: ItineraryDay[] = [
     date: "Thursday, Dec 24",
     title: "Christmas Eve",
     city: "Prague",
-    effort: { level: 4, label: "Hard", distance: "~9 km", note: "out until ~10 PM; 7:15 AM start tomorrow" },
+    effort: { level: 4, label: "Hard", distance: "~9 km", note: "Vyšehrad ramparts and Nerudova uphill; out until ~10 PM; 7:15 AM start tomorrow" },
     activities: [
       {
-        time: "8:15 AM",
+        time: "7:45 AM",
         image: "makovy-frgal",
         description:
-          "Breakfast at Antonínovo pekařství, at the Náměstí Míru end of Francouzská, the same street as Czech Inn (~10–15 min walk or a short tram ride). Get a warm kynutá buchta (tvaroh or plum) and a couple of svatební koláčky with coffee. Opens 7 AM; Christmas Eve hours may be shorter. Then tram to Old Town for the Jewish Quarter walk.",
+          "Buchta breakfast at Antonínovo pekařství, at the Náměstí Míru end of Francouzská, the same street as Czech Inn (~10–15 min walk or a short tram ride). Get a warm kynutá buchta (tvaroh or plum) and a couple of svatební koláčky with coffee. Opens 7 AM; Christmas Eve hours may be shorter, so go early.",
         location: "Antonínovo pekařství, Francouzská 585/1, Praha",
         tags: ["Food"],
       },
       {
-        time: "9:30 AM",
-        image: "spanish-synagogue",
+        time: "8:30 AM",
         description:
-          "Self-guided Jewish Quarter (Josefov) walk, no ticket needed: Spanish Synagogue facade and the Kafka statue beside it → Old-New Synagogue (Europe's oldest active synagogue) → Jewish Town Hall with its Hebrew clock that runs backwards → glimpse the Old Jewish Cemetery wall from Široká → Pařížská avenue. ~1.5 hours.",
-        location: "Spanish Synagogue, Vězeňská 1, Praha",
+          "Metro A from Náměstí Míru to Muzeum, change to Metro C to Vyšehrad (~15 min), then a 10 min walk to the fortress. Reduced holiday service: check live departures in the PID Lítačka app.",
+        tags: ["Transport"],
+      },
+      {
+        time: "9:00 AM",
+        image: "vysehrad-hrbitov-cemetery",
+        description:
+          "Vyšehrad Fortress in the quiet morning (~1.5 h): walk the ramparts for views up the Vltava to Prague Castle, the twin-spired Basilica of St. Peter and St. Paul, and Vyšehrad Cemetery (Mucha, Dvořák, Karel Čapek). Free to walk around. Check the cemetery's Christmas Eve hours.",
+        location: "Vyšehrad",
         tags: ["Free"],
       },
       {
-        time: "11:00 AM",
-        image: "oblozene-chlebicky",
+        time: "10:30 AM",
         description:
-          "Chlebíčky lunch at Sisters (Dlouhá 39, 5 min from Josefov): modern takes on Czech open-faced sandwiches. Pick 3–4 with a soup. Christmas Eve hours may be short, so get there before noon. Backup: Sisters ve Spálené near the Kafka head on Dec 23. Buy 4–6 extra chlebíčky to take away (keep them in the hostel fridge) for tomorrow's Christmas breakfast and castle lunch.",
-        location: "Sisters bistro, Dlouhá 39, Praha",
-        tags: ["Food"],
+          "Walk down to the river at Výtoň (~10 min), then tram 17 to Národní divadlo (~8 min). Cross Most Legií (Legion Bridge) to the steps down to Kampa (~10 min).",
+        tags: ["Transport"],
       },
       {
         time: "11:00 AM",
+        image: "kampa5",
         description:
-          "Budget local option instead of a sit-down at Sisters: Krčma (Kostečná 925/4), a rustic vaulted basement pub in the Jewish Quarter, 2 min off Pařížská. Hearty Czech meat dishes and beer, about 200–600 CZK. Opens 11 AM; check its Christmas Eve hours. Still pick up the takeaway chlebíčky from Sisters for tomorrow's lunch.",
-        location: "Krčma, Kostečná 925/4, Praha",
-        tags: ["Optional", "Food"],
+          "Kampa Island (~45 min): David Černý's giant crawling babies outside Museum Kampa, the Čertovka mill wheel, the riverside park with views of Charles Bridge, then the Lennon Wall across the little bridge. All free.",
+        location: "Kampa Island",
+        tags: ["Free"],
       },
       {
-        time: "12:00 PM",
-        image: "dum-u-cerne-matky-bozi-03",
+        time: "11:45 AM",
         description:
-          "Coffee and cake at Grand Café Orient, the world's only Cubist café, in Josef Gočár's House of the Black Madonna. Stick to coffee and cake to keep it budget-friendly; full meals add up. Bring some CZK just in case. Check Christmas Eve hours.",
-        location: "Grand Café Orient, Ovocný trh 19, Praha",
-        tags: ["Food"],
+          "Malá Strana (~1 h): Malostranské náměstí and the green-domed St. Nicholas Church (step inside if it's open; Christmas Eve hours vary), then up Nerudova street with its old house signs as far as you like. Shops and cafés close around noon today, so this is a walk, not a shopping stop.",
+        location: "Malostranské náměstí, Praha",
+        tags: ["Free"],
       },
       {
         time: "1:00 PM",
-        image: "prague-07-2016-view-from-old-town-hall-tower-img3",
-        remind: "Old Town Square Market",
-        description:
-          "Old Town Square market. Craft stalls close at 2 PM, so do souvenir shopping now. Catch the Astronomical Clock chiming at 1 PM.",
-        location: "Old Town Square",
-      },
-      {
-        time: "1:50 PM",
         remind: "Rest at Czech Inn",
         description:
-          "Rest at Czech Inn before the long evening: tomorrow's tram is at 7:15 AM. Metro A from Můstek to Náměstí Míru, then tram 22 two stops to Krymská (~20 min). Put the takeaway chlebíčky in the fridge. Leave again at 3:00 PM.",
+          "Tram 22 from Malostranské náměstí straight to Krymská for Czech Inn (~30 min, no change). Rest before the long evening: tomorrow's tram is at 7:15 AM. Leave again at 5:15 PM.",
         location: "Czech Inn, Francouzská 240/76",
         tags: ["Rest", "Transport"],
       },
       {
-        time: "3:00 PM",
+        time: "5:15 PM",
         description:
-          "Tram 22 to Náměstí Míru, Metro A to Muzeum, change to Metro C to Vyšehrad (~25 min), then a 10 min walk to the fortress. Reduced holiday service: check live departures.",
+          "Tram 22 to Náměstí Míru, Metro A to Můstek, then a 5 min walk to Old Town Square (~25 min). The tree lights animate hourly.",
         tags: ["Transport"],
-      },
-      {
-        time: "3:30 PM",
-        image: "vysehrad-hrbitov-cemetery",
-        description:
-          "Vyšehrad Fortress: ramparts, Vyšehrad Cemetery (Mucha, Dvořák, writer Karel Čapek), river views at sunset (~4 PM). Check the cemetery's Christmas Eve hours. Leave by 4:45 PM: Metro C to Muzeum, A to Můstek, 5 min walk to Old Town Square. The tree lights animate hourly from 4:30 PM.",
-        location: "Vyšehrad",
-        tags: ["Free"],
       },
       {
         time: "6:00 PM",
@@ -883,7 +871,7 @@ export const itineraryData: ItineraryDay[] = [
       "Most restaurants close on Christmas Eve afternoon. The market food stalls are your dinner. As a backup, buy snacks and water before noon, when shops close.",
       "Prague Castle's visitor buildings are fully closed today, so the castle stays on Dec 25.",
       "Trams run a reduced holiday timetable tonight. Check live departures in the PID Lítačka app.",
-      "Rest break swaps: St. Nicholas Church on the square moves to Dec 25 evening, and the 4:30 PM Týn Church mass is dropped. The 9 PM open-air mass is still on.",
+      "Shops close around noon today. Buy snacks and water on the way to Vyšehrad if you want something between breakfast and the market stalls.",
     ],
   },
   {
