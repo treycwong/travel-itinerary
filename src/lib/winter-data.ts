@@ -910,7 +910,7 @@ export const itineraryData: ItineraryDay[] = [
         location: "Prague Castle, North Gate",
       },
       {
-        time: "10:30 AM",
+        time: "10:00 AM",
         image: "karluv-most-praha-stare-mesto-20170810-007",
         remind: "Prague Castle ticket pickup",
         description:
@@ -978,7 +978,7 @@ export const itineraryData: ItineraryDay[] = [
       {
         time: "3:50 PM",
         description:
-          "Tram 22 from Krymská to Náměstí Míru, then walk 8 min to the National Museum. Your 72 h pass still covers this ride (it expires ~5:20 PM). Sunday holiday timetable: check live departures.",
+          "Tram 22 from Krymská to Náměstí Míru (skip this if you got off there), then walk 8 min to the National Museum. Your 72 h pass still covers this ride (it expires ~5:20 PM). Sunday holiday timetable: check live departures.",
         tags: ["Transport"],
       },
       {
