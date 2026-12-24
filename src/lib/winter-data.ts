@@ -994,9 +994,9 @@ export const itineraryData: ItineraryDay[] = [
       {
         time: "6:00 PM",
         image: "prague-praha-2014-holmstad-vaclavplassen-i-nybyen-",
-        remind: "Wenceslas Square Market",
+        remind: "Wenceslas Sq: medovina + Candy Miners",
         description:
-          "Short stop at the Wenceslas Square Christmas market (~20 min; open 10 AM–10 PM, including Christmas Day). Browse the stalls under the lights with a svařák (mulled wine), but save your appetite for Christmas dinner.",
+          "Short stop at the Wenceslas Square Christmas market (~20 min; open 10 AM–10 PM, including Christmas Day). Browse the stalls under the lights with a svařák (mulled wine), but save your appetite for Christmas dinner. Shopping: small bottles of medovina from a market stall, and candy at Candy Miners (Na Můstku 7, at the bottom of the square, normally open until 10 PM).",
         location: "Wenceslas Square",
         tags: ["Food"],
       },
