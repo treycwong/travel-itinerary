@@ -781,35 +781,35 @@ export const itineraryData: ItineraryDay[] = [
     effort: { level: 4, label: "Hard", distance: "~9 km", note: "Vyšehrad ramparts and Nerudova uphill; out until ~10 PM; 7:15 AM start tomorrow" },
     activities: [
       {
-        time: "7:45 AM",
+        time: "9:15 AM",
         image: "makovy-frgal",
         description:
-          "Buchta breakfast at Antonínovo pekařství, at the Náměstí Míru end of Francouzská, the same street as Czech Inn (~10–15 min walk or a short tram ride). Get a warm kynutá buchta (tvaroh or plum) and a couple of svatební koláčky with coffee. Opens 7 AM; Christmas Eve hours may be shorter, so go early.",
+          "Buchta breakfast at Antonínovo pekařství, at the Náměstí Míru end of Francouzská, the same street as Czech Inn (~10–15 min walk or a short tram ride). Get a warm kynutá buchta (tvaroh or plum) and a couple of svatební koláčky with coffee. Opens 7 AM; Christmas Eve hours may be shorter. Buy an extra buchta or two to carry as lunch: shops and cafés close around noon today.",
         location: "Antonínovo pekařství, Francouzská 585/1, Praha",
         tags: ["Food"],
       },
       {
-        time: "8:30 AM",
+        time: "10:00 AM",
         description:
           "Metro A from Náměstí Míru to Muzeum, change to Metro C to Vyšehrad (~15 min), then a 10 min walk to the fortress. Reduced holiday service: check live departures in the PID Lítačka app.",
         tags: ["Transport"],
       },
       {
-        time: "9:00 AM",
+        time: "10:30 AM",
         image: "vysehrad-hrbitov-cemetery",
         description:
-          "Vyšehrad Fortress in the quiet morning (~1.5 h): walk the ramparts for views up the Vltava to Prague Castle, the twin-spired Basilica of St. Peter and St. Paul, and Vyšehrad Cemetery (Mucha, Dvořák, Karel Čapek). Free to walk around. Check the cemetery's Christmas Eve hours.",
+          "Vyšehrad Fortress (~1 h 15): walk the ramparts for views up the Vltava to Prague Castle, the twin-spired Basilica of St. Peter and St. Paul, and Vyšehrad Cemetery (Mucha, Dvořák, Karel Čapek). Free to walk around. Check the cemetery's Christmas Eve hours.",
         location: "Vyšehrad",
         tags: ["Free"],
       },
       {
-        time: "10:30 AM",
+        time: "11:45 AM",
         description:
           "Walk down to the river at Výtoň (~10 min), then tram 17 to Národní divadlo (~8 min). Cross Most Legií (Legion Bridge) to the steps down to Kampa (~10 min).",
         tags: ["Transport"],
       },
       {
-        time: "11:00 AM",
+        time: "12:15 PM",
         image: "kampa5",
         description:
           "Kampa Island (~45 min): David Černý's giant crawling babies outside Museum Kampa, the Čertovka mill wheel, the riverside park with views of Charles Bridge, then the Lennon Wall across the little bridge. All free.",
@@ -817,14 +817,14 @@ export const itineraryData: ItineraryDay[] = [
         tags: ["Free"],
       },
       {
-        time: "11:45 AM",
+        time: "1:00 PM",
         description:
-          "Malá Strana (~1 h): Malostranské náměstí and the green-domed St. Nicholas Church (step inside if it's open; Christmas Eve hours vary), then up Nerudova street with its old house signs as far as you like. Shops and cafés close around noon today, so this is a walk, not a shopping stop.",
+          "Malá Strana (~1 h): Malostranské náměstí and the green-domed St. Nicholas Church (step inside if it's open; Christmas Eve hours vary), then up Nerudova street with its old house signs as far as you like. Shops and cafés are closed by now, so this is a walk, not a shopping stop.",
         location: "Malostranské náměstí, Praha",
         tags: ["Free"],
       },
       {
-        time: "1:00 PM",
+        time: "2:00 PM",
         remind: "Rest at Czech Inn",
         description:
           "Tram 22 from Malostranské náměstí straight to Krymská for Czech Inn (~30 min, no change). Rest before the long evening: tomorrow's tram is at 7:15 AM. Leave again at 5:15 PM.",
@@ -832,10 +832,24 @@ export const itineraryData: ItineraryDay[] = [
         tags: ["Rest", "Transport"],
       },
       {
+        time: "2:45 PM",
+        description:
+          "Option during your rest: Kafka's grave at the New Jewish Cemetery, by Želivského metro (~15 min from Czech Inn by tram/metro). Free; open until 4 PM, last entry 3:30. Turn right inside the gate and follow the wall ~90 m: his slim white tombstone, shared with his parents, is in the first row. Then back to rest.",
+        location: "New Jewish Cemetery, Izraelská 1, Praha",
+        tags: ["Optional", "Free"],
+      },
+      {
         time: "5:15 PM",
         description:
           "Tram 22 to Náměstí Míru, Metro A to Můstek, then a 5 min walk to Old Town Square (~25 min). The tree lights animate hourly.",
         tags: ["Transport"],
+      },
+      {
+        time: "5:40 PM",
+        description:
+          "On the way to dinner: Jaroslav Róna's Kafka statue (Kafka riding on the shoulders of an empty suit) beside the Spanish Synagogue, 5 min from Old Town Square. Outdoors, free, any time.",
+        location: "Franz Kafka Monument, Dušní, Praha",
+        tags: ["Free"],
       },
       {
         time: "6:00 PM",
