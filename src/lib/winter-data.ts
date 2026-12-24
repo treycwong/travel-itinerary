@@ -990,7 +990,7 @@ export const itineraryData: ItineraryDay[] = [
         time: "2:40 PM",
         remind: "Rest at Czech Inn",
         description:
-          "Rest at Czech Inn with your packed lunch (the chlebíčky from Sisters) — almost everything is shut on Christmas Day. Metro A from Malostranská to Náměstí Míru, then tram 22 two stops to Krymská (~25 min, covered by the 72 h pass). Leave again at 3:50 PM.",
+          "Rest at Czech Inn with your packed lunch (pastries or snacks bought before shops closed at noon on Dec 24); almost everything is shut on Christmas Day. Metro A from Malostranská to Náměstí Míru, then tram 22 two stops to Krymská (~25 min, covered by the 72 h pass). Leave again at 3:50 PM.",
         location: "Czech Inn, Francouzská 240/76",
         tags: ["Rest", "Food"],
       },
@@ -1015,7 +1015,7 @@ export const itineraryData: ItineraryDay[] = [
         image: "prague-praha-2014-holmstad-vaclavplassen-i-nybyen-",
         remind: "Wenceslas Square Market",
         description:
-          "Walk down Wenceslas Square to the Christmas market. Browse the stalls under the lights with a svařák (mulled wine), but save your appetite for Christmas dinner.",
+          "Short stop at the Wenceslas Square Christmas market (~20 min; open 10 AM–10 PM, including Christmas Day). Browse the stalls under the lights with a svařák (mulled wine), but save your appetite for Christmas dinner.",
         location: "Wenceslas Square",
         tags: ["Food"],
       },
@@ -1038,8 +1038,8 @@ export const itineraryData: ItineraryDay[] = [
       {
         time: "8:30 PM",
         description:
-          "Walk off dinner (~15 min) to Old Town Square for the lit-up Christmas tree, then on to Charles Bridge. Walk out to the middle for Prague Castle and St. Vitus lit up over the river, then back (~20–25 min round trip).",
-        location: "Charles Bridge, Prague",
+          "Walk back toward Wenceslas Square (~15 min). The market stalls stay open until 10 PM, so one last svařák under the lights if you like, then Můstek metro back to Czech Inn.",
+        location: "Wenceslas Square",
         tags: ["Optional", "Free"],
       },
       {
@@ -1055,7 +1055,6 @@ export const itineraryData: ItineraryDay[] = [
       "St. Vitus opened only 1:00–3:30 PM on Christmas Day last year, so it's slotted at 1 PM. Check hrad.cz closer to the date.",
       "Your 72 h pass expires ~5:20 PM today. Buy single tickets in the PID Lítačka app after that.",
       "Rest break swaps: the castle sunset (3:30 PM) is traded for a midday rest; you still have the sunrise and the daylight view from the Old Castle Stairs.",
-      "St. Nicholas Church on Old Town Square (moved from Dec 24): look in on the way to Charles Bridge if it's open.",
       "Christmas Day dinner: many restaurants close over the holidays, so book Café Imperial (or a backup) before you go. Mirror Chapel concert cancelled.",
     ],
   },
