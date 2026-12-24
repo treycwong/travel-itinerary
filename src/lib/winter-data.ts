@@ -894,42 +894,20 @@ export const itineraryData: ItineraryDay[] = [
   {
     dayNumber: 9,
     date: "Friday, Dec 25",
-    title: "Christmas Day: Petřín Sunrise & Prague Castle",
+    title: "Christmas Day: Prague Castle & National Museum",
     city: "Prague",
-    effort: { level: 5, label: "Very hard", distance: "~10 km", note: "150 m climb, 5 h standing in the castle; out 7:15 AM–9 PM" },
+    effort: { level: 4, label: "Hard", distance: "~7 km", note: "4 h on your feet in the castle; out ~9 AM–9 PM" },
     activities: [
-      {
-        time: "7:15 AM",
-        description:
-          "Tram to Švandovo divadlo (Kinského náměstí, the main Kinsky Garden entrance), ~25 min. Bring breakfast with you. Almost nothing is open this early on Christmas morning.",
-        tags: ["Transport"],
-      },
-      {
-        time: "7:55 AM",
-        description: "Sunrise (~7:58 AM) in Kinsky Garden on Petřín's south slope.",
-        location: "Kinského zahrada",
-        tags: ["Free"],
-      },
-      {
-        time: "8:30 AM",
-        image: "praha-petrin-hladova-zed",
-        description:
-          "Walk up through Kinsky Garden, the Hunger Wall gate and the Petřín paths to Strahov (~25–30 min, uphill). Castle views on the way. Backup: walk 5 min down to Újezd and take tram 22 to Pohořelec.",
-        location: "Hunger Wall, Petřín",
-        tags: ["Free"],
-      },
       {
         time: "9:00 AM",
         description:
-          "Strahov Monastery courtyard and viewpoint. Free, no ticket needed. The library is closed today.",
-        location: "Strahov Monastery",
-        tags: ["Free"],
+          "Tram 22 from Krymská (direction Bílá Hora) straight to the Pražský hrad stop, ~35–40 min, no change. Holiday timetable: check live departures in the PID Lítačka app. Your 72 h pass still covers it. Eat breakfast first: almost nothing opens early on Christmas Day.",
+        tags: ["Transport"],
       },
       {
-        time: "10:00 AM",
-        image: "praha-hradcanske-namesti",
-        description: "Walk via Loreta and Hradčany Square to the castle (~10 min). Allow time for security.",
-        location: "Hradčanské náměstí",
+        time: "9:45 AM",
+        description: "Walk over the Powder Bridge into the castle through the north gate (~5 min). Allow a few minutes for security.",
+        location: "Prague Castle, North Gate",
       },
       {
         time: "10:30 AM",
@@ -942,7 +920,7 @@ export const itineraryData: ItineraryDay[] = [
         tags: ["Booked"],
       },
       {
-        time: "10:40 AM",
+        time: "10:15 AM",
         image: "de-grote-zaal-in-het-hradschin-te-praag-rijksmuseu",
         description:
           "Old Royal Palace (30–40 min): Vladislav Hall, Bohemian Chancellery (Defenestration site). Then St. George's Basilica (15–20 min).",
@@ -980,19 +958,22 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "2:00 PM",
-        image: "19-7-16-prague-castle-12-28395711206",
         description:
-          "Eastern terrace overlook by the Old Castle Stairs in daylight, looking over Malá Strana and Old Town. Then walk down the stairs to Malostranská.",
-        location: "Old Castle Stairs",
+          "Walk west from St. Vitus via Hradčany Square and Loreta to Strahov Monastery (~15 min, gently uphill).",
+        location: "Hradčanské náměstí",
+      },
+      {
+        time: "2:15 PM",
+        description:
+          "Strahov Monastery courtyard and the viewpoint beside it, looking over Malá Strana and the whole city. Free, no ticket needed. The library is closed today.",
+        location: "Strahov Monastery",
         tags: ["Free"],
       },
       {
-        time: "2:40 PM",
-        remind: "Rest at Czech Inn",
+        time: "2:50 PM",
         description:
-          "Rest at Czech Inn with your packed lunch (pastries or snacks bought before shops closed at noon on Dec 24); almost everything is shut on Christmas Day. Metro A from Malostranská to Náměstí Míru, then tram 22 two stops to Krymská (~25 min, covered by the 72 h pass). Leave again at 3:50 PM.",
-        location: "Czech Inn, Francouzská 240/76",
-        tags: ["Rest", "Food"],
+          "Tram 22 from Pohořelec (2 min from Strahov) back across the river. Stay on to Krymská (~35 min) for a short rest at Czech Inn with your snacks, or get off at Náměstí Míru if you'd rather keep going. Almost everything is shut on Christmas Day.",
+        tags: ["Transport"],
       },
       {
         time: "3:50 PM",
@@ -1051,10 +1032,9 @@ export const itineraryData: ItineraryDay[] = [
       },
     ],
     tips: [
-      "Reordered so you pick up the ticket before noon. That avoids the post-guard-change rush and backtracking from the 1st courtyard.",
+      "Ticket pickup at 10 AM, right at the start of the window, before the post-guard-change rush.",
       "St. Vitus opened only 1:00–3:30 PM on Christmas Day last year, so it's slotted at 1 PM. Check hrad.cz closer to the date.",
       "Your 72 h pass expires ~5:20 PM today. Buy single tickets in the PID Lítačka app after that.",
-      "Rest break swaps: the castle sunset (3:30 PM) is traded for a midday rest; you still have the sunrise and the daylight view from the Old Castle Stairs.",
       "Christmas Day dinner: many restaurants close over the holidays, so book Café Imperial (or a backup) before you go. Mirror Chapel concert cancelled.",
     ],
   },
