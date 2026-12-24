@@ -825,27 +825,30 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "2:00 PM",
-        remind: "Rest at Czech Inn",
+        image: "praha-petrin-hladova-zed",
         description:
-          "Tram 22 from Malostranské náměstí straight to Krymská for Czech Inn (~30 min, no change). Rest before the long evening: tomorrow's tram is at 7:15 AM. Leave again at 5:15 PM.",
-        location: "Czech Inn, Francouzská 240/76",
-        tags: ["Rest", "Transport"],
+          "Walk up Petřín Hill from Újezd (~25–30 min) through the winter orchards and past the Hunger Wall. Free and open all day, and quiet on Christmas Eve. Most cafés are closed this afternoon, so bring a flask or snacks.",
+        location: "Petřín, Praha",
+        tags: ["Free"],
       },
       {
-        time: "2:45 PM",
+        time: "3:45 PM",
+        image: "petrinska-rozhledna-prague",
         description:
-          "Option during your rest: Kafka's grave at the New Jewish Cemetery, by Želivského metro (~15 min from Czech Inn by tram/metro). Free; open until 4 PM, last entry 3:30. Turn right inside the gate and follow the wall ~90 m: his slim white tombstone, shared with his parents, is in the first row. Then back to rest.",
-        location: "New Jewish Cemetery, Izraelská 1, Praha",
-        tags: ["Optional", "Free"],
+          "Sunset (~4 PM) over the red roofs and Prague Castle from the top of Petřín. The lookout tower may be closed for the holiday; the paths around it still have views.",
+        location: "Petřín Lookout Tower, Praha",
+        tags: ["Free"],
       },
       {
-        time: "5:15 PM",
+        time: "4:30 PM",
+        image: "prague-07-2016-view-from-lesser-town-tower-of-char",
         description:
-          "Tram 22 to Náměstí Míru, Metro A to Můstek, then a 5 min walk to Old Town Square (~25 min). The tree lights animate hourly.",
-        tags: ["Transport"],
+          "Walk down through Malá Strana and cross Charles Bridge at dusk as the lights come on, then on into Old Town.",
+        location: "Charles Bridge",
+        tags: ["Free"],
       },
       {
-        time: "5:40 PM",
+        time: "5:30 PM",
         description:
           "On the way to dinner: Jaroslav Róna's Kafka statue (Kafka riding on the shoulders of an empty suit) beside the Spanish Synagogue, 5 min from Old Town Square. Outdoors, free, any time.",
         location: "Franz Kafka Monument, Dušní, Praha",
