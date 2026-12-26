@@ -1099,70 +1099,49 @@ export const itineraryData: ItineraryDay[] = [
     effort: { level: 2, label: "Moderate", distance: "~4 km", note: "checkout and luggage, café-hopping by tram, then a long flight home" },
     activities: [
       {
-        time: "8:30 AM",
-        description: "Breakfast, then pack everything.",
-        tags: ["Food"],
+        time: "9:00 AM",
+        description: "Sleep in, breakfast, then pack everything.",
       },
       {
-        time: "9:40 AM",
+        time: "11:30 AM",
+        description: "Check out of the Ibis and leave your luggage at reception until 4 PM.",
+        location: "ibis budget Wien Sankt Marx, Franzosengraben 15",
+      },
+      {
+        time: "12:00 PM",
+        description: "Walk or take the tram to Hundertwasser (~20–25 min). Sunday: buy a single ticket in the WienMobil app.",
+        tags: ["Transport"],
+      },
+      {
+        time: "12:15 PM",
+        image: "wien-kunsthauswien-a",
+        remind: "Kunst Haus Wien",
+        description: "Kunst Haus Wien – Museum Hundertwasser, ~90 min. Wavy floors, colourful façade and the Hundertwasser collection.",
+        location: "Kunst Haus Wien",
+      },
+      {
+        time: "1:45 PM",
         image: "wien-hundertwasserhaus-03",
-        description: "Hundertwasser House (exterior) and Hundertwasser Village. Quiet this early.",
+        description: "Hundertwasser House (exterior) and Hundertwasser Village across the street, 5 min from Kunst Haus Wien. ~30 min.",
         location: "Hundertwasserhaus",
         tags: ["Free"],
       },
       {
-        time: "10:00 AM",
-        image: "wien-kunsthauswien-a",
-        remind: "Kunst Haus Wien",
-        description: "Kunst Haus Wien – Museum Hundertwasser (5 min walk). ~90 min.",
-        location: "Kunst Haus Wien",
-        url: "https://www.kunsthauswien.com/en/",
-        tags: ["Not Booked"],
-      },
-      {
-        time: "11:45 AM",
-        description: "Back to Ibis. Check out by 12 PM and leave luggage.",
-      },
-      {
-        time: "12:00 PM",
-        description:
-          "Choose your afternoon on the day. It's a Sunday, so most shops and many cafés are closed. Option A stays near the hotel with a last schnitzel in the old town; Option B is a café route near Schottentor, further away. Be back at the Ibis by 4 PM either way. Buy single tram tickets in the WienMobil app.",
-      },
-      {
-        time: "12:20 PM",
-        description:
-          "Option A (near the hotel): coffee and a bag of beans to take home at Jonas Reindl Landstraße, the two-floor branch near Wien Mitte (~15 min by tram/bus from the Ibis). Open Sundays 9 AM–5 PM, card only.",
-        location: "Jonas Reindl Coffee Roasters, Landstraßer Hauptstraße 21, 1030 Wien",
-        tags: ["Optional", "Food"],
-      },
-      {
-        time: "1:15 PM",
-        image: "wiener-schnitzel02",
-        description:
-          "Option A: walk ~17 min through Stadtpark into the old town for a last Wiener Schnitzel at Kaffee Alt Wien (Bäckerstraße 9), 5 min from Stephansplatz. Open Sundays from 10 AM; their apfelstrudel with vanilla sauce is also a favourite. Afterwards, a short last look at Stephansplatz, then U3 back toward the Ibis around 3:20.",
-        location: "Kaffee Alt Wien, Bäckerstraße 9, 1010 Wien",
-        tags: ["Optional", "Food"],
-      },
-      {
-        time: "12:30 PM",
-        description:
-          "Option B (Schottentor, further away): tram 71 from St. Marx to Börse/Schottentor (~25 min), then coffee and beans at Jonas Reindl Schottentor (open Sundays 9 AM–5 PM).",
-        location: "Jonas Reindl Coffee Roasters, Währinger Straße 2-4, 1090 Wien",
-        tags: ["Optional", "Food"],
-      },
-      {
-        time: "1:00 PM",
-        description:
-          "Option B: lunch at Alser Cafe (Alser Straße 29, ~12 min walk), open Sundays with cheap brunch and lunch plates. Or a last schnitzel at Zum Leupold (Schottengasse 7), 2 min from Jonas Reindl, open daily from 10:30 AM.",
-        location: "Alser Cafe, Alser Straße 29, 1080 Wien",
-        tags: ["Optional", "Food"],
-      },
-      {
         time: "2:15 PM",
-        description:
-          "Option B: last coffee and a cinnamon bun at CoffeePirates (Spitalgasse 17), open Sundays 9 AM–5 PM. Then tram 43/44 to Schottentor and tram 71 back to St. Marx (~40 min), leaving by ~3:15.",
-        location: "CoffeePirates, Spitalgasse 17, 1090 Wien",
-        tags: ["Optional", "Food"],
+        description: "Walk ~25 min into the old town (or tram 1 toward the centre) for a late lunch.",
+        tags: ["Transport"],
+      },
+      {
+        time: "2:40 PM",
+        image: "wiener-schnitzel02",
+        description: "Last Wiener Schnitzel at Kaffee Alt Wien (Bäckerstraße 9), 5 min from Stephansplatz. Open Sundays from 10 AM; their apfelstrudel with vanilla sauce is a favourite too.",
+        location: "Kaffee Alt Wien, Bäckerstraße 9, 1010 Wien",
+        tags: ["Food"],
+      },
+      {
+        time: "3:30 PM",
+        description: "Head back to the Ibis (~25–30 min by U3 from Stephansplatz or tram).",
+        tags: ["Transport"],
       },
       {
         time: "4:00 PM",
