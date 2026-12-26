@@ -1136,13 +1136,20 @@ export const itineraryData: ItineraryDay[] = [
         tags: ["Food"],
       },
       {
-        time: "1:15 PM",
+        time: "1:30 PM",
+        description:
+          "Grab a takeaway lunch at Wien Mitte (The Mall), 3 min from Jonas Reindl: Interspar Pronto for sandwiches, salads and snacks, or Chi Chi Shop & Eat for Asian bites. One of the few places open on a Sunday, so expect queues.",
+        location: "Wien Mitte The Mall, Landstraßer Hauptstraße 1b, 1030 Wien",
+        tags: ["Food"],
+      },
+      {
+        time: "1:45 PM",
         description: "Tram or bus back to the Ibis (~15 min on your 24-hour ticket).",
         tags: ["Transport"],
       },
       {
-        time: "1:30 PM",
-        description: "Back at the Ibis around 1:30 PM. Rest, shower and pack at your own pace.",
+        time: "2:00 PM",
+        description: "Back at the Ibis around 2 PM. Eat lunch, rest, shower and pack at your own pace.",
         location: "ibis budget Wien Sankt Marx, Franzosengraben 15",
         tags: ["Rest"],
       },
