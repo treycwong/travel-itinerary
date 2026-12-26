@@ -1130,12 +1130,19 @@ export const itineraryData: ItineraryDay[] = [
       },
       {
         time: "12:30 PM",
-        description: "Head back to the Ibis (~25–30 min by tram or U-Bahn on your 24-hour ticket).",
+        description:
+          "Walk ~12 min from the MAK through Stadtpark to Jonas Reindl Landstraße (Landstraßer Hauptstraße 21), the two-floor branch near Wien Mitte, on the way back toward the Ibis. Filter coffee from their own light roasts. Normally open Sundays 9 AM–5 PM, card only; check holiday hours. (The Schottentor branch is the same coffee but ~25 min further out of your way.)",
+        location: "Jonas Reindl Coffee Roasters, Landstraßer Hauptstraße 21, 1030 Wien",
+        tags: ["Food"],
+      },
+      {
+        time: "1:15 PM",
+        description: "Tram or bus back to the Ibis (~15 min on your 24-hour ticket).",
         tags: ["Transport"],
       },
       {
-        time: "1:00 PM",
-        description: "Back at the Ibis around 1 PM. Rest, shower and pack at your own pace.",
+        time: "1:30 PM",
+        description: "Back at the Ibis around 1:30 PM. Rest, shower and pack at your own pace.",
         location: "ibis budget Wien Sankt Marx, Franzosengraben 15",
         tags: ["Rest"],
       },
